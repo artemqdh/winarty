@@ -20,6 +20,17 @@ const CRYPTO = {
   trx:  { code: 'TRX',  name: 'Tron',      geckoId: 'tron',        icon: 'T', color: '#eb0029' },
   ton:  { code: 'TON',  name: 'Toncoin',   geckoId: 'the-open-network', icon: '◈', color: '#0098ea' },
   ltc:  { code: 'LTC',  name: 'Litecoin',  geckoId: 'litecoin',    icon: 'Ł', color: '#345d9d' },
+  matic:{ code: 'MATIC', name: 'Polygon',  geckoId: 'polygon-ecosystem-token', icon: '⬡', color: '#8247e5' },
+  dot:  { code: 'DOT',  name: 'Polkadot',  geckoId: 'polkadot',    icon: '⬤', color: '#e6007a' },
+  avax: { code: 'AVAX', name: 'Avalanche', geckoId: 'avalanche-2', icon: '▲', color: '#e84142' },
+  link: { code: 'LINK', name: 'Chainlink', geckoId: 'chainlink',   icon: '⛓', color: '#2a5ada' },
+  uni:  { code: 'UNI',  name: 'Uniswap',   geckoId: 'uniswap',     icon: 'U', color: '#ff007a' },
+  atom: { code: 'ATOM', name: 'Cosmos',    geckoId: 'cosmos',      icon: '⚛', color: '#7b61ff' },
+  xlm:  { code: 'XLM',  name: 'Stellar',   geckoId: 'stellar',     icon: '✦', color: '#60a5fa' },
+  near: { code: 'NEAR', name: 'Near',      geckoId: 'near',        icon: '◔', color: '#00ec97' },
+  shib: { code: 'SHIB', name: 'Shiba Inu', geckoId: 'shiba-inu',   icon: '🐕', color: '#ffa409' },
+  pepe: { code: 'PEPE', name: 'Pepe',      geckoId: 'pepe',        icon: '🐸', color: '#4ade80' },
+  apt:  { code: 'APT',  name: 'Aptos',     geckoId: 'aptos',       icon: 'A', color: '#38bdf8' },
 };
 
 const METALS = {
@@ -131,6 +142,12 @@ function buildSelects() {
 
   fromSelect.value = 'usd';
   toSelect.value   = 'btc';
+
+  /* SEO sub-pages can preselect a pair via <body data-def-from data-def-to> */
+  const df = document.body.dataset.defFrom;
+  const dt = document.body.dataset.defTo;
+  if (df && ALL[df]) fromSelect.value = df;
+  if (dt && ALL[dt]) toSelect.value = dt;
 }
 
 /* ---------- UI update ---------- */

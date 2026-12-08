@@ -438,3 +438,8 @@ select optgroup { color: #64748b; font-size: 0.72rem; font-weight: 800; letter-s
   font-size: 0.82rem;
 }
 .footer-links a:hover { color: #c4b5fd; text-decoration: underline; }
+
+/* ===== Programmatic SEO pages — even spacing between stacked sections ===== */
+main > section.card { margin-bottom: 40px; }
+main > section.card:last-of-type { margin-bottom: 0; }
+.faq-card { margin-top: 0; }
