@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Daily Planner - Hourly Schedule Template | Winarty</title>
+  <link rel="icon" type="image/png" href="../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../site.webmanifest" />
+  <meta name="description" content="Plan your day hour-by-hour with our free online daily planner. Auto-saves in your browser. No sign-up or account required. 100% private." />
+  <link rel="canonical" href="https://winarty.com/daily-planner/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Daily Planner",
+    "url": "https://winarty.com/daily-planner/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Plan your day hour-by-hour with our free online daily planner. Auto-saves in your browser. No sign-up or account required. 100% private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I use a daily planner?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Scroll through the hourly timeline from 6 AM to 11 PM, click into any time slot, and type your task or appointment. Everything saves automatically as you type — no buttons needed." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my schedule saved?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every keystroke is saved instantly to your browser's localStorage under 'winarty_daily_planner'. Your plan persists between visits and survives page refreshes — nothing is sent to a server." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it reset every day?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes — the planner stores today's date alongside your tasks. When you open it on a new day, yesterday's entries are automatically cleared so you always start with a fresh schedule." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Productivity", "item": "https://winarty.com/productivity/" },
+      { "@type": "ListItem", "position": 3, "name": "Daily Planner", "item": "https://winarty.com/daily-planner/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Daily Planner</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../productivity/index.html">Productivity</a>
+        <span class="sep">/</span>
+        <span class="current">Daily Planner</span>
+      </nav>
+<h1 class="page-title">Free Daily Planner &amp; Schedule</h1>
+      <p class="page-subtitle">Map out your day hour by hour — auto-saves as you type and resets fresh every morning.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="Daily planner">
+
+        <div class="planner-header">
+          <span class="today-label" id="today-label"></span>
+          <button id="clear-day" class="btn btn-secondary" type="button">Clear Day</button>
+        </div>
+
+        <div class="timeline" id="timeline"></div>
+
+        <div class="planner-footer">
+          <p class="tool-status" id="status" role="status" style="margin:0;"></p>
+          <span style="font-size:0.75rem;color:#475569;">Saves automatically · resets daily</span>
+        </div>
+
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I use a daily planner?</h3>
+        <p>Scroll through the hourly timeline from 6 AM to 11 PM, click into any time slot, and type your task or appointment. Everything saves automatically as you type — no buttons needed.</p>
+        <h3>Is my schedule saved?</h3>
+        <p>Yes. Every keystroke is saved instantly to your browser's localStorage under 'winarty_daily_planner'. Your plan persists between visits and survives page refreshes — nothing is sent to a server.</p>
+        <h3>Does it reset every day?</h3>
+        <p>Yes — the planner stores today's date alongside your tasks. When you open it on a new day, yesterday's entries are automatically cleared so you always start with a fresh schedule.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../flashcard-maker/index.html">Flashcard Maker</a></li>
+      <li><a href="../flowstate-pomodoro/index.html">FlowState Pomodoro</a></li>
+      <li><a href="../habit-tracker/index.html">Habit Tracker</a></li>
+      <li><a href="../word-counter/index.html">Word Counter</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../games/index.html">Games</a>
+        <a href="../developer-tools/index.html">Developer Tools</a>
+        <a href="../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../text-tools/index.html">Text Tools</a>
+        <a href="../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../terms-of-service/index.html">Terms of Service</a>
+        <a href="../about/index.html">About</a>
+        <a href="../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

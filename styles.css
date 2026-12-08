@@ -1,0 +1,248 @@
+/* ==========================================================================
+   Winarty Global Theme — 60-30-10 palette
+   60% Background: #0f172a (deep navy)
+   30% Containers: #1e293b (dark slate)
+   10% Accent:     #06b6d4 (bright cyan) with black text
+   ========================================================================== */
+
+:root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --accent: #06b6d4;
+    --win-bg: #0f172a;
+    --win-card: #1e293b;
+    --win-card-hover: #273549;
+    --win-accent: #06b6d4;
+    --win-accent-soft: #67e8f9;
+    --win-ink: #000000;
+    --win-text: #f1f5f9;
+    --win-muted: #94a3b8;
+    --win-border: rgba(148, 163, 184, 0.16);
+}
+
+/* ---------- 60% — page background ---------- */
+body {
+    background: #0f172a !important;
+    color: #e2e8f0;
+}
+
+/* ---------- 30% — cards / containers ---------- */
+.card,
+.tool-card,
+.guide-card,
+.faq-card,
+.market-card,
+.panel,
+.glass,
+.status-panel,
+.modal,
+.stat-card,
+.result-card,
+.input-card,
+.section-card {
+    background: #1e293b;
+    border-color: rgba(148, 163, 184, 0.16);
+}
+
+/* Homepage category cards keep their gradients (higher-specificity rules win) */
+
+/* ---------- Inputs / text areas ---------- */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+textarea,
+select,
+.text-area {
+    background-color: #1e293b !important;
+    border-color: rgba(148, 163, 184, 0.22) !important;
+    color: #f1f5f9 !important;
+}
+input::placeholder,
+textarea::placeholder {
+    color: #64748b;
+}
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: rgba(6, 182, 212, 0.55) !important;
+    box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.12) !important;
+}
+
+/* ---------- 10% — primary actions: lime with black text ---------- */
+.btn-primary,
+.btn.btn-primary,
+.button-primary,
+.button.button-primary,
+.btn-go,
+.primary-btn,
+.cta-primary {
+    background: #06b6d4 !important;
+    background-image: none !important;
+    color: #000000 !important;
+    border-color: #06b6d4 !important;
+    box-shadow: 0 10px 26px rgba(6, 182, 212, 0.22) !important;
+}
+.btn-primary:hover,
+.btn.btn-primary:hover,
+.button-primary:hover,
+.button.button-primary:hover,
+.btn-go:hover,
+.primary-btn:hover,
+.cta-primary:hover {
+    background: #0891b2 !important;
+    color: #000000 !important;
+    transform: translateY(-1px);
+}
+
+/* ---------- Links ---------- */
+main a,
+.content a,
+.page a,
+.tool-page a,
+.guide-card a {
+    color: #06b6d4;
+}
+main a:hover,
+.content a:hover {
+    color: #67e8f9;
+}
+/* keep nav/footer/category-card links readable */
+nav a,
+.site-footer a,
+.footer-links a,
+.breadcrumb a,
+.related-tools a,
+.cat-card a,
+.tool-card-top a {
+    color: #94a3b8;
+}
+.cat-card a {
+    color: rgba(255, 255, 255, 0.9);
+}
+.cat-card a:hover {
+    color: #ffffff;
+}
+
+/* ---------- Misc polish ---------- */
+h1, h2, h3, h4 {
+    color: #f8fafc;
+}
+p, li, span, div, td, th {
+    color: inherit;
+}
+::selection {
+    background: rgba(6, 182, 212, 0.3);
+    color: #fff;
+}
+
+/* ---------- Header brand: pure white wordmark ---------- */
+.brand-text strong,
+.brand-name,
+.brand-logo-text {
+    color: #ffffff !important;
+}
+.brand-text small {
+    color: #64748b !important;
+}
+
+/* ==========================================================================
+   UI Polish - info pages, premium footer, back-link button
+   ========================================================================== */
+
+/* 1. Breathing room below the fixed header on info pages */
+main:has(.trust-article) {
+    padding-top: 96px;
+}
+
+/* 2. Premium footer */
+.site-footer,
+footer.site-footer,
+div > footer {
+    background: transparent;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 36px;
+    max-width: 1080px;
+    margin: 0 auto 30px;
+    text-align: left;
+}
+
+.footer-col h4 {
+    margin: 0 0 14px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #64748b;
+}
+
+.footer-brand strong {
+    display: block;
+    font-family: 'Sora', sans-serif;
+    font-size: 1.15rem;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.footer-brand p {
+    margin: 0;
+    font-size: 0.82rem;
+    line-height: 1.6;
+    color: #64748b;
+    max-width: 260px;
+}
+
+.footer-col nav,
+.footer-col div.footer-links-col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-col a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.15s ease;
+}
+.footer-col a:hover {
+    color: #06b6d4;
+}
+
+.footer-copy {
+    text-align: center;
+    margin: 0;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    font-size: 0.75rem;
+    color: #475569;
+}
+
+@media (max-width: 720px) {
+    .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+    .footer-brand p { max-width: none; }
+}
+
+/* 3. 'Back to Winarty home' as a styled outline button */
+.back-link,
+.related-tools > p > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border: 1px solid #06b6d4;
+    border-radius: 10px;
+    background: transparent;
+    color: #06b6d4 !important;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+.back-link:hover,
+.related-tools > p > a:hover {
+    background: #06b6d4;
+    color: #0f172a !important;
+}

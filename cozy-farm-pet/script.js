@@ -77,24 +77,57 @@
 
   const state = load();
 
-  // One-time migration: old saves kept coins inside the state blob
-  if (localStorage.getItem(COINS_KEY) === null && typeof state.coins === 'number') {
-    localStorage.setItem(COINS_KEY, String(state.coins));
-    delete state.coins;
-    save();
-  }
-
-  /* ---------- Coins: single source of truth = 'farm_coins' ---------- */
+  /* ---------- Coins: single source of truth = cozyPet_sim_state_v3 ----------
+     game.js owns this blob; we read/write ONLY its `coins` field.
+     The legacy `farm_coins` key is intentionally ignored — it was seeded
+     with the old game's default of 50 and caused the phantom balance. */
+  const SIM_STATE_KEY = 'cozyPet_sim_state_v3'; // must match game.js SAVE_KEY
   function getCoins() {
-    const v = parseFloat(localStorage.getItem(COINS_KEY));
-    return isNaN(v) ? 50 : v; // seed new players with 50
+    try {
+      const s = JSON.parse(localStorage.getItem(SIM_STATE_KEY));
+      if (s && typeof s.coins === 'number') return s.coins;
+    } catch (e) { /* fall through */ }
+    return 0; // no phantom seed — the real balance lives in the v3 blob
   }
-  function setCoins(v) { localStorage.setItem(COINS_KEY, String(Math.max(0, v))); }
+  function setCoins(v) {
+    let s = {};
+    try { s = JSON.parse(localStorage.getItem(SIM_STATE_KEY)) || {}; } catch (e) { /* fresh */ }
+    s.coins = Math.max(0, v);
+    localStorage.setItem(SIM_STATE_KEY, JSON.stringify(s));
+    updateCoinUI();
+  }
   function addCoins(v) { setCoins(getCoins() + v); }
   function spendCoins(v) {
     if (getCoins() < v) return false;
     setCoins(getCoins() - v);
     return true;
+  }
+
+  /* ---------- Coin UI: one function updates every coin display ---------- */
+  function updateCoinUI() {
+    const c = Math.floor(getCoins());
+    ['shop-coin-display', 'coins', 'coinsVal'].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = c;
+    });
+  }
+  window.updateCoinUI = updateCoinUI;
+
+  /* ---------- Unlocked hats (stored in the v3 game save) ---------- */
+  function readSimState() {
+    try { return JSON.parse(localStorage.getItem(SIM_STATE_KEY)) || {}; }
+    catch (e) { return {}; }
+  }
+  function writeSimState(s) { localStorage.setItem(SIM_STATE_KEY, JSON.stringify(s)); }
+  function isHatUnlocked(id) {
+    const s = readSimState();
+    return Array.isArray(s.unlockedHats) && s.unlockedHats.indexOf(id) !== -1;
+  }
+  function unlockHat(id) {
+    const s = readSimState();
+    if (!Array.isArray(s.unlockedHats)) s.unlockedHats = [];
+    if (s.unlockedHats.indexOf(id) === -1) s.unlockedHats.push(id);
+    writeSimState(s);
   }
 
   /* ---------- Collection ---------- */
@@ -112,9 +145,7 @@
   }
 
   /* ---------- Page detection ---------- */
-  const page = $('shopGrid') ? 'shop.html'
-    : $('adoptBtn') ? 'graveyard.html'
-    : 'index.html';
+  const page = $('shopGrid') ? 'shop.html' : 'index.html';
 
   /* ---------- Helpers ---------- */
   function $(id) { return document.getElementById(id); }
@@ -219,8 +250,8 @@
       s.clean     = clamp(s.clean     - 0.4);
     }
 
-    // Passive coins while affection stays high (~1 coin / min)
-    if (s.affection >= 70) addCoins(0.05);
+    // NOTE: passive coin income was removed — game.js owns the coin balance
+    // now, and a second writer here caused save races / phantom balances.
 
     state.stage = stageFor(ageDays());
     save();
@@ -230,7 +261,7 @@
     if (warmedUp && checkPetStatus()) {
       state.retired = true;
       save();
-      if (page === 'index.html') window.location.href = 'graveyard.html';
+      // graveyard page removed — pet simply retires in place
       return;
     }
 
@@ -252,10 +283,7 @@
     setBar('barClean', s.clean);         const nc = $('numClean');    if (nc) nc.textContent = s.clean;
   }
 
-  function renderCoins() {
-    const el = $('coins');
-    if (el) el.textContent = Math.floor(getCoins()); // always read live from localStorage
-  }
+  function renderCoins() { updateCoinUI(); }
 
   function renderPet() {
     const sprite = $('petSprite');
@@ -356,12 +384,24 @@
     if (overlay) overlay.classList.remove('hidden');
   }
 
+  /* ---------- Sleeping-pet tip popup ---------- */
+  function showSleepTip() {
+    const modal = $('sleepTipModal');
+    if (!modal) return flash('Shh… ' + state.name + ' is sleeping.');
+    const title = $('sleepTipTitle');
+    if (title) title.textContent = 'Shh… ' + state.name + ' is fast asleep!';
+    modal.classList.remove('hidden');
+    const close = $('sleepTipClose');
+    if (close) close.onclick = () => modal.classList.add('hidden');
+    modal.onclick = (e) => { if (e.target === modal) modal.classList.add('hidden'); };
+  }
+
   /* ---------- Index page: action buttons ---------- */
   function bindActions() {
     const s = () => state.stats;
 
     $('btnFeed') && $('btnFeed').addEventListener('click', () => {
-      if (state.sleeping) return flash('Shh… ' + state.name + ' is sleeping.');
+      if (state.sleeping) return showSleepTip();
       s().hunger = clamp(s().hunger + 30);
       s().affection = clamp(s().affection + 5);
       petAnimate('feed');
@@ -370,7 +410,7 @@
     });
 
     $('btnPet') && $('btnPet').addEventListener('click', () => {
-      if (state.sleeping) return flash('Shh… ' + state.name + ' is sleeping.');
+      if (state.sleeping) return showSleepTip();
       s().affection = clamp(s().affection + 20);
       s().energy = clamp(s().energy - 5);
       petAnimate('pet');
@@ -387,7 +427,7 @@
     });
 
     $('btnWash') && $('btnWash').addEventListener('click', () => {
-      if (state.sleeping) return flash('Shh… ' + state.name + ' is sleeping.');
+      if (state.sleeping) return showSleepTip();
       s().clean = clamp(s().clean + 35);
       s().affection = clamp(s().affection + 4);
       petAnimate('wash');
@@ -439,6 +479,7 @@
 
   /* ---------- Seed Shop ---------- */
   const ITEMS = [
+    { id: 'egg_lucky',    name: 'Mystery Lucky Egg',     icon: '🥚', price: 100, type: 'egg' },
     { id: 'seed_corn',    name: 'Premium Corn Seed',     icon: '🌽', price: 40,  type: 'seed',  effect: { hunger: 25 } },
     { id: 'treat_straw',  name: 'Cozy Strawberry Treat', icon: '🍓', price: 80,  type: 'treat', effect: { hunger: 20, affection: 15 } },
     { id: 'treat_honey',  name: 'Honey Oat Cake',        icon: '🍯', price: 150, type: 'treat', effect: { hunger: 25, affection: 30, energy: 15 } },
@@ -449,7 +490,10 @@
     { id: 'deco_lantern', name: 'Garden Lantern',        icon: '🏮', price: 350, type: 'deco' },
     { id: 'deco_wheel',   name: 'Windmill Charm',        icon: '🌬️', price: 500, type: 'deco' },
     { id: 'deco_pond',    name: 'Koi Pond',              icon: '🎏', price: 800, type: 'deco' },
-    { id: 'egg_lucky',    name: 'Mystery Lucky Egg',     icon: '🥚', price: 100, type: 'egg' },
+    // Farmer accessories — unlock into the game's Inventory
+    { id: 'acc_tophat', name: 'Top Hat',      icon: '🎩', price: 50,  type: 'accessory', hat: 'tophat' },
+    { id: 'acc_crown',  name: 'Crown',        icon: '👑', price: 100, type: 'accessory', hat: 'crown'  },
+    { id: 'acc_straw',  name: 'Straw Hat',    icon: '👒', price: 150, type: 'accessory', hat: 'straw'  },
   ];
 
   const HAT_ICONS = {};
@@ -461,6 +505,7 @@
       treat: 'Instant stat boost for your pet',
       hat:   'Wearable hat — auto-equips on your pet',
       deco:  'Farm decoration collectible',
+      accessory: 'Farmer accessory — equip it in your Inventory on the Farm page',
       egg:   'Hatch a random companion! 70% Common · 25% Rare · 5% Ultra-Rare',
     }[t] || '';
   }
@@ -473,7 +518,8 @@
 
     ITEMS.forEach((it) => {
       const isEgg = it.type === 'egg';
-      const owned = !isEgg && !!state.items[it.id];
+      const owned = it.type === 'accessory' ? isHatUnlocked(it.hat)
+        : !isEgg && !!state.items[it.id];
       const afford = coins >= it.price;
 
       const card = document.createElement('div');
@@ -513,6 +559,17 @@
   }
 
   function buy(it) {
+    // Accessories unlock hats in the game's Inventory (v3 save)
+    if (it.type === 'accessory') {
+      if (isHatUnlocked(it.hat)) return flash(it.name + ' is already unlocked!');
+      if (!spendCoins(it.price)) return flash('Not enough Farm Coins!');
+      unlockHat(it.hat);
+      renderShop();
+      render();
+      flash('🎉 ' + it.name + ' unlocked! Equip it from your Inventory on the Farm page.');
+      return;
+    }
+
     // Eggs are consumables: no inventory slot, instant hatch
     if (it.type === 'egg') {
       if (!spendCoins(it.price)) return flash('Not enough Farm Coins!');
@@ -600,42 +657,14 @@
     if (close) close.addEventListener('click', () => panel.classList.remove('open'));
   }
 
-  /* ---------- Graveyard / Memorial ---------- */
-  function renderMemorial() {
-    const nameEl = $('memorialName');
-    if (!nameEl) return;
-    const age = ageDays();
-    const sp = SPECIES[state.species] || SPECIES.chick;
-    nameEl.textContent = state.name + ' ' + petIconSafe();
-
-    const ms = $('memorialStats');
-    if (ms) ms.textContent = 'A ' + sp.name + ' (' + STAGES[state.stage].name + ') who lived ' +
-      age + ' day' + (age === 1 ? '' : 's') + ' on your farm and retired peacefully in the greenhouse.';
-
-    const pn = $('plaqueName');
-    if (pn) pn.textContent = state.name;
-    const pa = $('plaqueAge');
-    if (pa) pa.textContent = 'Lived ' + age + ' day' + (age === 1 ? '' : 's') + ' · Final stage: ' + STAGES[state.stage].name;
-  }
-
-  function petIconSafe() {
-    const icons = STAGE_ICONS[state.species] || STAGE_ICONS.chick;
-    return icons[state.stage] || icons[0];
-  }
-
-  function adoptNew() {
-    state.species = null; // force the adoption overlay on next visit
-    state.stats = freshStats();
-    state.bornAt = Date.now();
-    state.sleeping = false;
-    state.stage = 0;
-    state.retired = false;
-    save();
-  }
+  // Refresh coin display right before the player navigates to the shop
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('a[href$="shop.html"]');
+    if (a) updateCoinUI();
+  });
 
   /* ---------- Boot ---------- */
-  if (/[?&]adopt=1/.test(location.search)) adoptNew();
-
+  updateCoinUI();
   render();
   setupAdoption();
   showAdoptionIfNeeded();   // skipped entirely when a pet already exists in LocalStorage
@@ -648,7 +677,5 @@
   } else if (page === 'shop.html') {
     renderShop();
     setInterval(tick, TICK_MS);
-  } else if (page === 'graveyard.html') {
-    renderMemorial();
   }
 })();

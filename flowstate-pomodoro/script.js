@@ -6,8 +6,8 @@
 ============================================================ */
 (function initHeader() {
   const now = new Date();
-  document.getElementById('dateLabel').textContent = now.toLocaleDateString(undefined, {
-    weekday: 'long', month: 'long', day: 'numeric',
+  document.getElementById('dateLabel').textContent = now.toLocaleDateString('en-US', {
+    weekday: 'long', month: 'short', day: 'numeric',
   });
   const h = now.getHours();
   const greet = h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening';
@@ -55,7 +55,7 @@ function renderDots() {
   for (let i = 0; i < 4; i++) {
     const dot = document.createElement('span');
     dot.className = 'w-2 h-2 rounded-full transition-colors duration-500 ' +
-      (i < completedSessions % 4 ? 'bg-indigo-400' : 'bg-slate-600/50');
+      (i < completedSessions % 4 ? 'bg-violet-400' : 'bg-slate-600/50');
     sessionDots.appendChild(dot);
   }
 }
@@ -249,8 +249,8 @@ SOUNDS.forEach(s => {
   card.className = 'sound-card';
   card.innerHTML = `
     <div class="flex items-center gap-3">
-      <div class="w-10 h-10 rounded-xl bg-indigo-500/15 border border-indigo-400/20 flex items-center justify-center shrink-0">
-        <svg class="w-5 h-5 text-indigo-300" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+      <div class="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-400/20 flex items-center justify-center shrink-0">
+        <svg class="w-5 h-5 text-violet-300" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="${s.icon}" />
         </svg>
       </div>

@@ -338,6 +338,187 @@ body {
 /* ---------- Responsive ---------- */
 @media (max-width: 640px) {
   .history-who { max-width: 84px; font-size: 11px; }
-  .tile { font-size: 9px; padding: 4px 1px; }
+  .tile { font-size: 10px; padding: 6px 1px; min-height: 30px; display: flex; align-items: center; justify-content: center; }
   .poster-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; }
+  .search-wrap input { font-size: 16px; } /* prevents iOS zoom-on-focus */
+}
+
+/* ===== Internal linking: breadcrumb & footer nav ===== */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-bottom: 14px;
+}
+.breadcrumb a { color: #a5b4fc; text-decoration: none; }
+.breadcrumb a:hover { color: #c4b5fd; text-decoration: underline; }
+.breadcrumb .sep { color: #475569; }
+.breadcrumb .current { color: #94a3b8; }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+.footer-links a {
+  color: #a5b4fc;
+  text-decoration: none;
+  font-size: 0.82rem;
+}
+.footer-links a:hover { color: #c4b5fd; text-decoration: underline; }
+
+/* ==========================================================================
+   Related games grid + theme harmonization
+   ========================================================================== */
+
+.related-games-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.rel-game-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 22px 14px;
+  background: #1e293b;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 16px;
+  text-decoration: none;
+  transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+.rel-game-card:hover {
+  border-color: rgba(6, 182, 212, 0.6);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+.rel-game-icon { font-size: 1.9rem; line-height: 1; }
+.rel-game-name {
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: #f1f5f9;
+  text-align: center;
+}
+.rel-game-card:hover .rel-game-name { color: #06b6d4; }
+.rel-game-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+@media (max-width: 720px) {
+  .related-games-grid { grid-template-columns: 1fr; }
+}
+
+/* Harmonize panels with navy/slate theme */
+.glass-panel {
+  background: rgba(30, 41, 59, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+/* ==========================================================================
+   Leaderboard page — centered dashboard layout
+   ========================================================================== */
+
+.arcade-frame {
+  width: min(800px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0 56px;
+}
+
+.arcade-frame .page-title {
+  margin: 0 0 10px;
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(1.7rem, 5vw, 2.3rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #f8fafc;
+  text-align: center;
+}
+
+.arcade-frame .page-sub {
+  margin: 0 auto 20px;
+  max-width: 560px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.lb-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #1e293b;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.lb-table th {
+  padding: 14px 12px;
+  background: #0f172a;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #64748b;
+  text-align: center;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.lb-table td {
+  padding: 13px 12px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.lb-table tbody tr:nth-child(even) td {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.lb-table tbody tr:last-child td { border-bottom: none; }
+.lb-table tbody tr:hover td { background: rgba(6, 182, 212, 0.07); }
+
+.menu-buttons {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.wood-sign {
+  display: inline-block;
+  padding: 14px 34px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #e50914, #b00610);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  box-shadow: 0 8px 26px rgba(229, 9, 20, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+.wood-sign:hover {
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 34px rgba(229, 9, 20, 0.5);
+}
+
+@media (max-width: 560px) {
+  .arcade-frame { width: calc(100% - 24px); padding-top: 24px; }
+  .lb-table th, .lb-table td { padding: 10px 8px; font-size: 0.78rem; }
 }

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reaction Time Test - Test Your Reflexes Online | Winarty</title>
+  <link rel="icon" type="image/png" href="../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../site.webmanifest" />
+  <meta name="description" content="Test your reaction time in milliseconds. Click when the screen turns green and see how your reflexes compare. 100% free, no sign-up required." />
+  <link rel="canonical" href="https://winarty.com/reaction-time-test/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Reaction Time Test",
+    "url": "https://winarty.com/reaction-time-test/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Test your reaction time in milliseconds. Click when the screen turns green and see how your reflexes compare. 100% free, no sign-up required.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a good reaction time?",
+        "acceptedAnswer": { "@type": "Answer", "text": "For most people, an average visual reaction time is around 200–250 ms. Under 200 ms is excellent, under 170 ms is elite-level, and over 300 ms is on the slower side — though practice and alertness matter a lot." }
+      },
+      {
+        "@type": "Question",
+        "name": "How is reaction time measured?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The test records the exact moment the box turns green using performance.now(), then measures the delay until your click. The difference is your reaction time in milliseconds — accurate to a fraction of a millisecond." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I play on mobile?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes — the click area responds to both mouse clicks and touch taps, so it works the same on phones and tablets." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Games", "item": "https://winarty.com/games/" },
+      { "@type": "ListItem", "position": 3, "name": "Reaction Time Test", "item": "https://winarty.com/reaction-time-test/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Reaction Time</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../games/index.html">Games</a>
+        <span class="sep">/</span>
+        <span class="current">Reaction Time Test</span>
+      </nav>
+<h1 class="page-title">Reaction Time Test</h1>
+      <p class="page-subtitle">Click the moment the box turns green. Five rounds — how fast are your reflexes?</p>
+
+      <!-- ===== Game ===== -->
+      <section class="card tool-card" aria-label="Reaction time test">
+
+        <div class="stats-bar">
+          <div class="stat-box">
+            <span class="stat-label">Round</span>
+            <span class="stat-value" id="round">1/5</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Last Time</span>
+            <span class="stat-value" id="last-time">—</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Average</span>
+            <span class="stat-value" id="avg-time">—</span>
+          </div>
+        </div>
+
+        <div class="rt-area state-start" id="rt-area" role="button" tabindex="0" aria-label="Reaction test area">
+          <span class="rt-main" id="rt-main">Click to Start</span>
+          <span class="rt-sub" id="rt-sub">The box turns red, then green. Click only when it's green!</span>
+          <div class="rt-times" id="rt-times"></div>
+        </div>
+
+        <button id="retry-btn" class="btn btn-primary retry-btn" type="button">Try Again</button>
+
+        <!-- ===== Benchmark Table ===== -->
+        <div class="benchmark-wrap">
+          <h3 class="benchmark-title">Reaction Time Benchmark</h3>
+          <table class="benchmark-table" id="benchmark-table">
+            <thead>
+              <tr>
+                <th>Score (ms)</th>
+                <th>Tier</th>
+                <th>Emoji</th>
+                <th class="meaning-col">Real-life meaning</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-tier="superhuman"><td>&lt; 150 ms</td><td>Superhuman</td><td>⚡</td><td class="meaning-col">Faster than a blink of an eye. (Top 1%)</td></tr>
+              <tr data-tier="pro"><td>150 - 200 ms</td><td>Pro Gamer</td><td>🎮</td><td class="meaning-col">Esports level reflexes. (Top 10%)</td></tr>
+              <tr data-tier="excellent"><td>200 - 250 ms</td><td>Excellent</td><td>🚀</td><td class="meaning-col">Faster than 75% of people.</td></tr>
+              <tr data-tier="average"><td>250 - 300 ms</td><td>Average</td><td>🧍</td><td class="meaning-col">Perfectly normal human speed.</td></tr>
+              <tr data-tier="slow"><td>300 - 400 ms</td><td>Slow</td><td>🐢</td><td class="meaning-col">You might be tired or distracted.</td></tr>
+              <tr data-tier="veryslow"><td>&gt; 400 ms</td><td>Very Slow</td><td>🦥</td><td class="meaning-col">Did you fall asleep?</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is a good reaction time?</h3>
+        <p>For most people, an average visual reaction time is around 200–250 ms. Under 200 ms is excellent, under 170 ms is elite-level, and over 300 ms is on the slower side — though practice and alertness matter a lot.</p>
+        <h3>How is reaction time measured?</h3>
+        <p>The test records the exact moment the box turns green using performance.now(), then measures the delay until your click. The difference is your reaction time in milliseconds — accurate to a fraction of a millisecond.</p>
+        <h3>Can I play on mobile?</h3>
+        <p>Yes — the click area responds to both mouse clicks and touch taps, so it works the same on phones and tablets.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../2048-game/index.html">2048 Game</a></li>
+<li><a href="../celebrity-arena/index.html">Celebrity Arena</a></li>
+      <li><a href="../cozy-farm-pet/index.html">Cozy Farm Pet</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../games/index.html">Games</a>
+        <a href="../developer-tools/index.html">Developer Tools</a>
+        <a href="../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../text-tools/index.html">Text Tools</a>
+        <a href="../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../terms-of-service/index.html">Terms of Service</a>
+        <a href="../about/index.html">About</a>
+        <a href="../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,35 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Celebrity Arena — Collector Notebook | Your Discovered Creators</title>
-  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="shortcut icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
   <meta name="apple-mobile-web-app-title" content="Winarty" />
-  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="manifest" href="../site.webmanifest" />
   <meta name="description" content="Your celebrity & streamer collector notebook. See which creators you've decoded, which ones beat you, and which remain shrouded in mystery." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body class="bg-[#141414] text-white min-h-screen flex flex-col">
 
-<script>
-  atOptions = {
-    'key' : 'f6d8687f577e6dd22ceca2baae56e77b',
-    'format' : 'iframe',
-    'height' : 90,
-    'width' : 728,
-    'params' : {}
-  };
-</script>
-<script src="https://bauval.org"></script>
-
-  <main class="flex-1 w-full max-w-5xl mx-auto px-4 py-8">
+<main class="flex-1 w-full max-w-5xl mx-auto px-4 py-8">
     <div class="text-center">
-      <a href="index.html" class="text-xs text-neutral-500 hover:text-red-400 transition-colors">← Main Menu</a>
+      <a href="index.html" class="back-link">← Main Menu</a>
       <h1 class="text-3xl sm:text-4xl font-black tracking-tight mt-1">🗂️ COLLECTOR <span class="text-red-500">NOTEBOOK</span></h1>
       <p class="text-neutral-400 text-sm mt-2">Decoded creators glow green. Defeated ones burn red. The rest stay in the dark.</p>
       <div id="collectionStats" class="mt-3 text-xs text-neutral-500"></div>
@@ -47,26 +41,75 @@
   </main>
 
   <!-- Footer -->
-  <footer class="footer-wrap w-full max-w-5xl mx-auto px-4 pb-10 text-center">
-    <a class="nav-pill" href="game.html">⚡ Play Again</a>
-    <a class="nav-pill" href="index.html">🏠 Main Menu</a>
-    <br />
-<script>
-  atOptions = {
-    'key' : 'b76668dfa47f54dfa134580d5c51658d',
-    'format' : 'iframe',
-    'height' : 250,
-    'width' : 300,
-    'params' : {}
-  };
-</script>
-<script src="https://bauval.org"></script>
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../games/index.html">Games</a>
+        <a href="../developer-tools/index.html">Developer Tools</a>
+        <a href="../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../text-tools/index.html">Text Tools</a>
+        <a href="../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../terms-of-service/index.html">Terms of Service</a>
+        <a href="../about/index.html">About</a>
+        <a href="../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
   </footer>
 
   <!-- game.js exposes window.starDatabase + formatFollowers; boot() no-ops without game DOM -->
   <script src="core-wallet.js"></script>
   <script src="game.js"></script>
   <script src="archive.js"></script>
-<script data-cfasync="false" src="https://bauval.org"></script>
+<div style="display:flex;justify-content:center;margin:30px auto;max-width:100%;overflow:hidden;">
+  <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+      'key' : 'b76668dfa47f54dfa134580d5c51658d',
+      'format' : 'iframe',
+      'height' : 250,
+      'width' : 300,
+      'params' : {}
+    }"></script>
+</div>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
 </body>
 </html>

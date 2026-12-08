@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Math Blitz Game - Fast-Paced Mental Math Practice | Winarty</title>
+  <link rel="icon" type="image/png" href="../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../site.webmanifest" />
+  <meta name="description" content="Test your mental math speed with Math Blitz! Solve as many addition, subtraction, and multiplication problems as you can in 60 seconds. 100% free." />
+  <link rel="canonical" href="https://winarty.com/math-blitz/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Math Blitz",
+    "url": "https://winarty.com/math-blitz/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Test your mental math speed with Math Blitz! Solve as many addition, subtraction, and multiplication problems as you can in 60 seconds. 100% free.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does Math Blitz work?",
+        "acceptedAnswer": { "@type": "Answer", "text": "You get 60 seconds to solve as many math problems as possible. Each correct answer earns 10 points and builds your streak — a wrong answer resets the streak to zero but lets you retry the same problem." }
+      },
+      {
+        "@type": "Question",
+        "name": "What math operations are included?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Addition, subtraction, multiplication, and division. Problems start simple with single digits and get harder as your score climbs — bigger numbers and new operations unlock along the way." }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I improve my score?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Practice mental math daily, memorize multiplication tables up to 12×12, and play consistently — your high score is saved locally so you can track your progress over time." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Games", "item": "https://winarty.com/games/" },
+      { "@type": "ListItem", "position": 3, "name": "Math Blitz", "item": "https://winarty.com/math-blitz/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Math Blitz</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../games/index.html">Games</a>
+        <span class="sep">/</span>
+        <span class="current">Math Blitz</span>
+      </nav>
+<h1 class="page-title">Math Blitz - 60 Second Mental Math Challenge</h1>
+      <p class="page-subtitle">Solve as many problems as you can before the clock hits zero. +10 points per correct answer!</p>
+
+      <!-- ===== Start screen ===== -->
+      <section class="card tool-card" id="start-screen">
+        <div class="start-screen">
+          <h2 class="tool-heading">Ready to blitz?</h2>
+          <p>60 seconds. How many can you solve?</p>
+          <p class="result-label" style="text-align:center;">Game Mode</p>
+          <div class="mode-row" id="mode-row" role="group" aria-label="Game mode">
+            <button type="button" class="mode-pick active" data-mode="mixed">Mixed</button>
+            <button type="button" class="mode-pick" data-mode="add">Addition (+)</button>
+            <button type="button" class="mode-pick" data-mode="sub">Subtraction (−)</button>
+            <button type="button" class="mode-pick" data-mode="mul">Multiplication (×)</button>
+            <button type="button" class="mode-pick" data-mode="div">Division (÷)</button>
+          </div>
+          <button id="btn-start" class="btn btn-primary" type="button" style="font-size:1.1rem;padding:14px 32px;">Start Game</button>
+          <p id="high-score-note"></p>
+        </div>
+      </section>
+
+      <!-- ===== Game UI (hidden until start) ===== -->
+      <div id="game-ui" style="display:none;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+          <button id="btn-main-menu" class="btn btn-secondary" type="button" style="padding:6px 14px; font-size:0.8rem;">← Main Menu</button>
+        </div>
+        <div class="stats-bar">
+          <div class="stat-box"><div class="stat-num" id="stat-time">60</div><div class="stat-lbl">Time (s)</div></div>
+          <div class="stat-box"><div class="stat-num" id="stat-score">0</div><div class="stat-lbl">Score</div></div>
+          <div class="stat-box"><div class="stat-num" id="stat-streak">0</div><div class="stat-lbl">🔥 Streak</div></div>
+        </div>
+
+        <section class="card tool-card">
+          <div class="equation" id="equation">7 × 8 = ?</div>
+          <input id="answer-input" class="answer-input" type="text" inputmode="numeric" pattern="-?[0-9]*" placeholder="?" aria-label="Your answer" autocomplete="off" />
+          <div class="numpad" id="numpad">
+            <button type="button" data-key="1">1</button>
+            <button type="button" data-key="2">2</button>
+            <button type="button" data-key="3">3</button>
+            <button type="button" data-key="4">4</button>
+            <button type="button" data-key="5">5</button>
+            <button type="button" data-key="6">6</button>
+            <button type="button" data-key="7">7</button>
+            <button type="button" data-key="8">8</button>
+            <button type="button" data-key="9">9</button>
+            <button type="button" class="key-del" data-key="del">⌫</button>
+            <button type="button" data-key="0">0</button>
+            <button type="button" class="key-enter" data-key="enter">Enter</button>
+          </div>
+          <p class="tool-status" id="status" role="status" style="margin-top:12px;"></p>
+        </section>
+      </div>
+
+      <!-- ===== Game Over modal ===== -->
+      <div class="modal-overlay" id="game-over-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-card">
+          <h2 id="modal-title">Game Over!</h2>
+          <p class="modal-sub">Time's up — here's your blitz:</p>
+          <div class="modal-stats">
+            <div class="stat-box"><div class="stat-num" id="modal-score">0</div><div class="stat-lbl">Score</div></div>
+            <div class="stat-box"><div class="stat-num" id="modal-streak">0</div><div class="stat-lbl">🔥 Best Streak</div></div>
+            <div class="stat-box"><div class="stat-num" id="modal-high">0</div><div class="stat-lbl">High Score</div></div>
+          </div>
+          <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+            <button id="btn-again" class="btn btn-primary" type="button">Play Again</button>
+            <button id="btn-menu" class="btn btn-secondary" type="button">Back to Main Menu</button>
+          </div>
+          <p style="margin:16px 0 0;"><a href="https://winarty.com/" style="color:#64748b; font-size:0.8rem; text-decoration:none;">← Back to Winarty Home</a></p>
+        </div>
+      </div>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How does Math Blitz work?</h3>
+        <p>You get 60 seconds to solve as many math problems as possible. Each correct answer earns 10 points and builds your streak — a wrong answer resets the streak to zero but lets you retry the same problem.</p>
+        <h3>What math operations are included?</h3>
+        <p>Addition, subtraction, multiplication, and division. Problems start simple with single digits and get harder as your score climbs — bigger numbers and new operations unlock along the way.</p>
+        <h3>How can I improve my score?</h3>
+        <p>Practice mental math daily, memorize multiplication tables up to 12×12, and play consistently — your high score is saved locally so you can track your progress over time.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../2048-game/index.html">2048 Game</a></li>
+<li><a href="../celebrity-arena/index.html">Celebrity Arena</a></li>
+      <li><a href="../cozy-farm-pet/index.html">Cozy Farm Pet</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../games/index.html">Games</a>
+        <a href="../developer-tools/index.html">Developer Tools</a>
+        <a href="../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../text-tools/index.html">Text Tools</a>
+        <a href="../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../terms-of-service/index.html">Terms of Service</a>
+        <a href="../about/index.html">About</a>
+        <a href="../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

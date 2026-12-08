@@ -1,61 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Seed Shop — Cozy Farm Pet | Spend Farm Coins on Decorations & Treats</title>
-  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="shortcut icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
   <meta name="apple-mobile-web-app-title" content="Winarty" />
-  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="manifest" href="../site.webmanifest" />
   <meta name="description" content="Visit the Town Seed Shop in Cozy Farm Pet. Spend Farm Coins earned from your virtual pet on cozy farm decorations, cute hats, and premium treats.">
   <meta name="keywords" content="cozy farm pet shop, virtual pet game coins, farm decorations game, cute pet hats, tamagotchi game items">
 <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body class="bg-[#f4ead7] text-[#4a3b2a]">
 
-<script>
-  atOptions = {
-    'key' : 'f6d8687f577e6dd22ceca2baae56e77b',
-    'format' : 'iframe',
-    'height' : 90,
-    'width' : 728,
-    'params' : {}
-  };
-</script>
-<script src="https://bauval.org"></script>
-
-  <header class="w-full max-w-6xl mx-auto px-4 pt-8 pb-2 text-center">
+<header class="w-full max-w-6xl mx-auto px-4 pt-8 pb-2 text-center">
     <h1 class="font-pixel text-xl sm:text-3xl text-[#7a5a34] drop-shadow-sm">🌻 Cozy Farm Pet 🌻</h1>
     <p class="font-body text-sm sm:text-base text-[#8a7458] mt-2">Town Seed Shop — decorate your farm & spoil your pet!</p>
     <nav class="mt-4 flex justify-center gap-3">
       <a href="index.html" class="nav-chip">🏡 Farm</a>
       <a href="shop.html" class="nav-chip active">🛒 Seed Shop</a>
-      <a href="graveyard.html" class="nav-chip">🌷 Memorial</a>
     </nav>
-    <div class="coin-pill mt-5 inline-flex">🪙 Farm Coins: <span id="coins" class="font-pixel text-sm">0</span></div>
+    <div class="coin-pill mt-5 inline-flex">🪙 Farm Coins: <span id="shop-coin-display" class="font-pixel text-sm">0</span></div>
     <p id="statusMsg" class="font-body text-sm text-[#8a7458] mt-2 h-5"></p>
   </header>
 
   <main class="w-full max-w-6xl mx-auto px-4 pb-16 mt-4 grid md:grid-cols-3 gap-6">
 
-<script>
-  atOptions = {
-    'key' : 'b76668dfa47f54dfa134580d5c51658d',
-    'format' : 'iframe',
-    'height' : 250,
-    'width' : 300,
-    'params' : {}
-  };
-</script>
-<script src="https://bauval.org"></script>
-
-    <section id="shopGrid" class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+<section id="shopGrid" class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
       <!-- items injected by script.js -->
     </section>
 
@@ -73,8 +55,30 @@
     </aside>
   </main>
 
-  <footer class="text-center font-body text-xs text-[#a08a6a] pb-8">
-    Cozy Farm Pet · Earn Farm Coins by keeping your pet happy on the Farm page.
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../games/index.html">Games</a>
+        <a href="../developer-tools/index.html">Developer Tools</a>
+        <a href="../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../text-tools/index.html">Text Tools</a>
+        <a href="../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../terms-of-service/index.html">Terms of Service</a>
+        <a href="../about/index.html">About</a>
+        <a href="../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
   </footer>
 
   <!-- Adoption overlay: pick a species & name your pet -->
@@ -111,7 +115,46 @@
     <div id="notebookList" class="space-y-2"></div>
   </aside>
 
-  <script src="script.js"></script>
-<script data-cfasync="false" src="https://bauval.org"></script>
+  <script src="script.js?v=4"></script>
+<div style="display:flex;justify-content:center;margin:30px auto;max-width:100%;overflow:hidden;">
+  <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+      'key' : 'b76668dfa47f54dfa134580d5c51658d',
+      'format' : 'iframe',
+      'height' : 250,
+      'width' : 300,
+      'params' : {}
+    }"></script>
+</div>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
 </body>
 </html>

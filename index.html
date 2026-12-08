@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
     <script>
@@ -14,12 +18,12 @@
     <meta name="description" content="Winarty is a curated collection of fast, private browser tools, games, and productivity utilities.">
     <meta name="theme-color" content="#080b12">
     <title>Winarty | Premium Web Utilities & Games</title>
-  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="shortcut icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <meta name="apple-mobile-web-app-title" content="Winarty" />
-  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="manifest" href="site.webmanifest" />
     <link rel="canonical" href="https://winarty.com/" />
     <!-- Trigger redeploy: repo made public -->
     <script type="application/ld+json">
@@ -33,17 +37,17 @@
     </script>
     <style>
         :root {
-            --bg: #080b12;
-            --surface: rgba(17, 24, 39, 0.72);
-            --surface-strong: #111827;
-            --surface-hover: #1a2436;
-            --border: rgba(148, 163, 184, 0.14);
+            --bg: #0f172a;
+            --surface: #1e293b;
+            --surface-strong: #1e293b;
+            --surface-hover: #273549;
+            --border: rgba(148, 163, 184, 0.16);
             --border-strong: rgba(148, 163, 184, 0.28);
             --text: #f8fafc;
             --muted: #94a3b8;
             --subtle: #64748b;
-            --accent: #8b5cf6;
-            --accent-2: #22d3ee;
+            --accent: #06b6d4;
+            --accent-2: #67e8f9;
             --accent-3: #f472b6;
             --green: #34d399;
             --radius-lg: 24px;
@@ -395,21 +399,6 @@
             font-size: 0.8rem;
         }
 
-        .ad-banner-top {
-            width: min(728px, 100%);
-            min-height: 90px;
-            margin: 0 auto 54px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border: 1px solid rgba(148, 163, 184, 0.13);
-            border-radius: 18px;
-            background: rgba(17, 24, 39, 0.5);
-            color: #64748b;
-            font-size: 0.75rem;
-            overflow: hidden;
-        }
-
         .section-heading {
             display: flex;
             align-items: end;
@@ -661,21 +650,6 @@
             font-size: 0.72rem;
         }
 
-        .ad-banner-bottom {
-            width: min(300px, 100%);
-            min-height: 250px;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border: 1px solid rgba(148, 163, 184, 0.13);
-            border-radius: 18px;
-            background: rgba(17, 24, 39, 0.5);
-            color: #64748b;
-            font-size: 0.75rem;
-            overflow: hidden;
-        }
-
         footer {
             display: flex;
             align-items: center;
@@ -692,6 +666,13 @@
 
         footer a:hover {
             color: var(--text);
+        }
+
+        .footer-links {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 18px;
         }
 
         @media (max-width: 980px) {
@@ -798,8 +779,43 @@
                 transition-duration: 0.01ms !important;
             }
         }
+        /* ===== Category cards — vibrant app-directory gradients ===== */
+        .tool-card[href="developer-tools/index.html"].cat-card { background: linear-gradient(135deg, #1e3a8a, #3b82f6); border-color: rgba(147,197,253,0.35); }
+        .tool-card[href="file-tools/index.html"].cat-card { background: linear-gradient(135deg, #064e3b, #10b981); border-color: rgba(110,231,183,0.35); }
+        .tool-card[href="crypto-tools/index.html"].cat-card { background: linear-gradient(135deg, #78350f, #f59e0b); border-color: rgba(252,211,77,0.35); }
+        .tool-card[href="text-tools/index.html"].cat-card { background: linear-gradient(135deg, #4c1d95, #8b5cf6); border-color: rgba(196,181,253,0.35); }
+        .tool-card[href="calculators/index.html"].cat-card { background: linear-gradient(135deg, #831843, #ec4899); border-color: rgba(249,168,212,0.35); }
+        .tool-card[href="design-tools/index.html"].cat-card { background: linear-gradient(135deg, #164e63, #06b6d4); border-color: rgba(103,232,249,0.35); }
+        .tool-card[href="productivity/index.html"].cat-card { background: linear-gradient(135deg, #7f1d1d, #ef4444); border-color: rgba(252,165,165,0.35); }
+        .tool-card[href="games/index.html"].cat-card { background: linear-gradient(135deg, #3b0764, #d946ef); border-color: rgba(240,171,252,0.35); }
+
+        .cat-card {
+            color: #fff;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .cat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+        }
+        .cat-card .tool-icon {
+            font-size: 2.5rem !important;
+            filter: drop-shadow(0 3px 6px rgba(0,0,0,0.45));
+        }
+        .cat-card .tool-category {
+            color: rgba(255,255,255,0.85);
+            background: rgba(255,255,255,0.14);
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+        .cat-card h3 { color: #fff; }
+        .cat-card p { color: rgba(255,255,255,0.88); }
+        .cat-card .tool-card-footer {
+            border-top-color: rgba(255,255,255,0.2);
+            color: rgba(255,255,255,0.75);
+        }
     </style>
-</head>
+    <link rel="stylesheet" href="styles.css">
+  </head>
 <body>
     <div class="page-shell">
         <nav class="top-nav" aria-label="Primary navigation">
@@ -814,21 +830,22 @@
                 <span></span>
             </button>
             <ul class="nav-links" id="primary-menu">
-                <li><a href="#utilities">Utilities</a></li>
-                <li><a href="#web-utilities">Text tools</a></li>
-                <li><a href="#games">Games</a></li>
+                <li><a href="calculators/index.html">Calculators</a></li>
+                <li><a href="text-tools/index.html">Text tools</a></li>
+                <li><a href="developer-tools/index.html">Dev tools</a></li>
+                <li><a href="games/index.html">Games</a></li>
                 <li><a href="#trust">Why Winarty</a></li>
-                <li><a class="nav-cta" href="#utilities">Browse tools</a></li>
+                <li><a class="nav-cta" href="#categories">Browse tools</a></li>
             </ul>
         </nav>
 
         <header class="hero" id="top">
             <div>
                 <div class="eyebrow"><span class="eyebrow-dot"></span>Private browser utilities</div>
-                <h1>Tools that feel <span class="gradient-text">effortlessly premium.</span></h1>
-                <p class="hero-copy">A curated collection of fast client-side utilities, interactive games, and focus tools designed for immediate use, clean interfaces, and zero installation overhead.</p>
+                <h1>Your free, private hub for <span class="gradient-text">web tools &amp; games.</span></h1>
+                <p class="hero-copy">70+ free browser tools, calculators, converters and games — no sign-up, no uploads, everything runs locally in your browser.</p>
                 <div class="hero-actions">
-                    <a class="button button-primary" href="#utilities">Explore utilities</a>
+                    <a class="button button-primary" href="#categories">Explore categories</a>
                     <a class="button button-secondary" href="#trust">Why Winarty</a>
                 </div>
             </div>
@@ -838,8 +855,8 @@
                     <span class="live-pill"><span class="eyebrow-dot"></span>Online</span>
                 </div>
                 <div class="status-metric">
-                    <strong>9</strong>
-                    <span>Live applications</span>
+                    <strong>70+</strong>
+                    <span>Free tools &amp; games</span>
                 </div>
                 <div class="status-metric">
                     <strong>100%</strong>
@@ -852,164 +869,197 @@
             </aside>
         </header>
 
-        <div class="ad-banner-top">
-            <script>
-              atOptions = {
-                'key' : 'f6d8687f577e6dd22ceca2baae56e77b',
-                'format' : 'iframe',
-                'height' : 90,
-                'width' : 728,
-                'params' : {}
-              };
-            </script>
-            <script src="https://bauval.org"></script>
-        </div>
-
         <main>
-            <section id="utilities" aria-labelledby="utilities-title">
+                        <section id="categories" aria-labelledby="categories-title">
                 <div class="section-heading section-heading--featured">
                     <div>
-                        <span class="section-kicker">Utilities</span>
-                        <h2 id="utilities-title">Everyday tools, elevated.</h2>
-                        <p>Fast client-side utilities for crypto, fiat, and deep work — built for immediate use with clean interfaces and zero installation overhead.</p>
+                        <span class="section-kicker">Categories</span>
+                        <h2 id="categories-title">Pick a category, find your tool.</h2>
+                        <p>Every tool is free, private and runs entirely in your browser — no accounts, no uploads.</p>
                     </div>
                 </div>
 
-                <div class="grid-container grid-utilities">
-                    <a href="/crypto-converter/" class="tool-card tool-card--utility" id="crypto">
+                <div class="grid-container">
+
+                    <a href="developer-tools/index.html" class="tool-card cat-card">
                         <div class="tool-card-top">
-                            <span class="tool-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><path d="M12 2.5 19.5 7v10L12 21.5 4.5 17V7L12 2.5Z"/><path d="M8.5 9.5h7M8.5 13.5h4"/></svg>
-                            </span>
-                            <span class="tool-category">Converter</span>
+                            <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">🛠️</span>
+                            <span class="tool-category">12 tools</span>
                         </div>
                         <div>
-                            <h3>Winarty Currency Converter</h3>
-                            <p>Live crypto &amp; fiat conversion with market overview, swap tool, and 7-day price charts — all in the browser.</p>
+                            <h3>Developer Tools</h3>
+                            <p>JSON formatters, regex testers, encoders, generators and other utilities for developers .</p>
                         </div>
-                        <div class="tool-card-footer"><span>Live rates</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
                     </a>
 
-                    <a href="/flowstate-pomodoro/" class="tool-card tool-card--utility">
+                    <a href="file-tools/index.html" class="tool-card cat-card">
                         <div class="tool-card-top">
-                            <span class="tool-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
-                            </span>
-                            <span class="tool-category">Focus tool</span>
+                            <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">📄</span>
+                            <span class="tool-category">11 tools</span>
                         </div>
                         <div>
-                            <h3>FlowState Workspace</h3>
-                            <p>Organize active tasks with focused timers and ambient audio layers for calmer deep work.</p>
+                            <h3>File &amp; PDF Tools</h3>
+                            <p>Compress, merge, split, convert and edit PDFs and images without uploading anything .</p>
                         </div>
-                        <div class="tool-card-footer"><span>Deep work mode</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
+                    </a>
+
+                    <a href="crypto-tools/index.html" class="tool-card cat-card">
+                        <div class="tool-card-top">
+                            <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">₿</span>
+                            <span class="tool-category">4 tools</span>
+                        </div>
+                        <div>
+                            <h3>Crypto Tools</h3>
+                            <p>Live cryptocurrency converters, profit calculators, DCA planners and mining estimators for the modern trader.</p>
+                        </div>
+                        <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
+                    </a>
+
+                    <a href="text-tools/index.html" class="tool-card cat-card">
+                        <div class="tool-card-top">
+                            <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">✍️</span>
+                            <span class="tool-category">12 tools</span>
+                        </div>
+                        <div>
+                            <h3>Text &amp; Writing Tools</h3>
+                            <p>Word counters, case converters, grammar checkers, diff tools and generators for writers, students and editors.</p>
+                        </div>
+                        <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
+                    </a>
+
+                    <a href="calculators/index.html" class="tool-card cat-card">
+                        <div class="tool-card-top">
+                            <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">🧮</span>
+                            <span class="tool-category">9 tools</span>
+                        </div>
+                        <div>
+                            <h3>Calculators</h3>
+                            <p>Loan, tip, salary, discount, inflation, compound interest and unit calculators with instant client-side math.</p>
+                        </div>
+                        <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
+                    </a>
+
+                    <a href="design-tools/index.html" class="tool-card cat-card">
+                        <div class="tool-card-top">
+                            <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">🎨</span>
+                            <span class="tool-category">2 tools</span>
+                        </div>
+                        <div>
+                            <h3>Design Tools</h3>
+                            <p>Color pickers, favicon generators and visual utilities for designers and front-end developers.</p>
+                        </div>
+                        <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
+                    </a>
+
+                    <a href="productivity/index.html" class="tool-card cat-card">
+                        <div class="tool-card-top">
+                            <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">✅</span>
+                            <span class="tool-category">4 tools</span>
+                        </div>
+                        <div>
+                            <h3>Productivity</h3>
+                            <p>Habit trackers, daily planners, flashcards and pomodoro timers to help you stay focused and organized.</p>
+                        </div>
+                        <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
+                    </a>
+
+                    <a href="games/index.html" class="tool-card cat-card">
+                        <div class="tool-card-top">
+                            <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">🎮</span>
+                            <span class="tool-category">13 tools</span>
+                        </div>
+                        <div>
+                            <h3>Games</h3>
+                            <p>Free browser games and brain teasers .</p>
+                        </div>
+                        <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
                     </a>
                 </div>
             </section>
 
-            <section id="web-utilities" aria-labelledby="web-utilities-title">
+            <section id="popular" aria-labelledby="popular-title">
                 <div class="section-heading">
                     <div>
-                        <span class="section-kicker section-kicker--muted">Web Utilities</span>
-                        <h2 id="web-utilities-title">Everyday writing tools.</h2>
-                        <p>Fast, private text tools for writers, developers, and anyone who works with words — all running entirely in your browser.</p>
+                        <span class="section-kicker">Popular</span>
+                        <h2 id="popular-title">Most-used tools.</h2>
+                        <p>The tools people reach for most — start here.</p>
                     </div>
                 </div>
 
-                <div class="grid-container grid-utilities">
-                    <a href="/word-counter/" class="tool-card tool-card--utility">
+                <div class="grid-container">
+
+                    <a href="word-counter/index.html" class="tool-card">
                         <div class="tool-card-top">
-                            <span class="tool-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 15l3 3-3 3"/></svg>
-                            </span>
-                            <span class="tool-category">Text tool</span>
+                            <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
+                            <span class="tool-category">Text &amp; Writing Tools</span>
                         </div>
                         <div>
-                            <h3>Free Word Counter</h3>
-                            <p>Count words, characters, sentences, and paragraphs with instant reading time estimates — private and free.</p>
+                            <h3>Word Counter</h3>
+                            <p>Free word counter — fast, private, runs entirely in your browser.</p>
                         </div>
-                        <div class="tool-card-footer"><span>Instant stats</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">→</span></span></div>
                     </a>
 
-                    <a href="/password-generator/" class="tool-card tool-card--utility">
+                    <a href="image-compressor/index.html" class="tool-card">
                         <div class="tool-card-top">
-                            <span class="tool-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 7.5-2"/></svg>
-                            </span>
-                            <span class="tool-category">Security tool</span>
+                            <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
+                            <span class="tool-category">File &amp; PDF Tools</span>
                         </div>
                         <div>
-                            <h3>Secure Password Generator</h3>
-                            <p>Generate strong random passwords with customizable length and character options — cryptographically secure, never stored.</p>
+                            <h3>Image Compressor</h3>
+                            <p>Free image compressor — fast, private, runs entirely in your browser.</p>
                         </div>
-                        <div class="tool-card-footer"><span>Crypto-secure</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">→</span></span></div>
                     </a>
 
-                    <a href="/case-converter/" class="tool-card tool-card--utility">
+                    <a href="crypto-converter/index.html" class="tool-card">
                         <div class="tool-card-top">
-                            <span class="tool-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><path d="M4 19V5M4 5l6 14M4 12h16"/></svg>
-                            </span>
-                            <span class="tool-category">Text tool</span>
+                            <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
+                            <span class="tool-category">Crypto Tools</span>
                         </div>
                         <div>
-                            <h3>Free Case Converter</h3>
-                            <p>Convert text to UPPERCASE, lowercase, Title Case, Sentence case, or toggle case with one click.</p>
+                            <h3>Crypto Converter</h3>
+                            <p>Free crypto converter — fast, private, runs entirely in your browser.</p>
                         </div>
-                        <div class="tool-card-footer"><span>Instant convert</span><span>Open <span aria-hidden="true">→</span></span></div>
-                    </a>
-                </div>
-            </section>
-
-            <section id="games" aria-labelledby="games-title">
-                <div class="section-heading">
-                    <div>
-                        <span class="section-kicker section-kicker--muted">Games</span>
-                        <h2 id="games-title">Play between tasks.</h2>
-                        <p>Interactive games and simulations for quick breaks — each one runs instantly in the browser.</p>
-                    </div>
-                </div>
-
-                <div class="grid-container grid-games">
-                    <a href="/brainrot-game/" class="tool-card">
-                        <div class="tool-card-top">
-                            <span class="tool-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v11"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="15" r="3"/></svg>
-                            </span>
-                            <span class="tool-category">Trivia game</span>
-                        </div>
-                        <div>
-                            <h3>Brainrot Higher/Lower</h3>
-                            <p>Test streak memory against viral video data in a fast higher-or-lower trivia challenge.</p>
-                        </div>
-                        <div class="tool-card-footer"><span>Quick play</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">→</span></span></div>
                     </a>
 
-                    <a href="/celebrity-arena/" class="tool-card">
+                    <a href="2048-game/index.html" class="tool-card">
                         <div class="tool-card-top">
-                            <span class="tool-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 2.9 8.3 7 10 4.1-1.7 7-5.6 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
-                            </span>
-                            <span class="tool-category">Guessing game</span>
+                            <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
+                            <span class="tool-category">Games</span>
                         </div>
                         <div>
-                            <h3>Celebrity Attribute Arena</h3>
-                            <p>Decode tracker metrics and identify the trending digital personality within six attempts.</p>
+                            <h3>2048 Game</h3>
+                            <p>Free 2048 game — fast, private, runs entirely in your browser.</p>
                         </div>
-                        <div class="tool-card-footer"><span>Analytical play</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">→</span></span></div>
                     </a>
 
-                    <a href="/cozy-farm-pet/" class="tool-card">
+                    <a href="pdf-merger/index.html" class="tool-card">
                         <div class="tool-card-top">
-                            <span class="tool-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24"><path d="M12 20c-4 0-7-2.4-7-6.5C5 8.5 8 5 12 5s7 3.5 7 8.5C19 17.6 16 20 12 20Z"/><path d="M12 20v-8M12 13c-2 0-4-1-4-3M12 13c2 0 4-1 4-3"/></svg>
-                            </span>
-                            <span class="tool-category">Simulator</span>
+                            <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
+                            <span class="tool-category">File &amp; PDF Tools</span>
                         </div>
                         <div>
-                            <h3>Cozy Farm Pet Simulator</h3>
-                            <p>Adopt a pixel companion, manage vitality parameters, and gather farm tokens at your own pace.</p>
+                            <h3>PDF Merger</h3>
+                            <p>Free pdf merger — fast, private, runs entirely in your browser.</p>
                         </div>
-                        <div class="tool-card-footer"><span>Relaxed gameplay</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">→</span></span></div>
+                    </a>
+
+                    <a href="guess-the-city/index.html" class="tool-card">
+                        <div class="tool-card-top">
+                            <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
+                            <span class="tool-category">Games</span>
+                        </div>
+                        <div>
+                            <h3>Guess the City</h3>
+                            <p>Free guess the city — fast, private, runs entirely in your browser.</p>
+                        </div>
+                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">→</span></span></div>
                     </a>
                 </div>
             </section>
@@ -1034,23 +1084,31 @@
             </section>
         </main>
 
-        <div class="ad-banner-bottom">
-            <script>
-              atOptions = {
-                'key' : 'b76668dfa47f54dfa134580d5c51658d',
-                'format' : 'iframe',
-                'height' : 250,
-                'width' : 300,
-                'params' : {}
-              };
-            </script>
-            <script src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d"></script>
-        </div>
-
-        <footer>
-            <span>&copy; 2026 Winarty. Unified Utility Portal.</span>
-            <a href="#utilities">Back to tools</a>
-        </footer>
+          <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="games/index.html">Games</a>
+        <a href="developer-tools/index.html">Developer Tools</a>
+        <a href="file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="text-tools/index.html">Text Tools</a>
+        <a href="calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="privacy-policy/index.html">Privacy Policy</a>
+        <a href="terms-of-service/index.html">Terms of Service</a>
+        <a href="about/index.html">About</a>
+        <a href="contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
     </div>
 
     <script>
@@ -1070,6 +1128,5 @@
         });
 
     </script>
-<script data-cfasync="false" src="https://bauval.org"></script>
 </body>
 </html>

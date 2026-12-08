@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Image to Base64 Converter - Base64 to Image | Winarty</title>
+  <link rel="icon" type="image/png" href="../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../site.webmanifest" />
+  <meta name="description" content="Convert images to Base64 strings or decode Base64 back to images instantly in your browser. Perfect for web developers. 100% free and private." />
+  <link rel="canonical" href="https://winarty.com/image-to-base64/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Image to Base64",
+    "url": "https://winarty.com/image-to-base64/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Convert images to Base64 strings or decode Base64 back to images instantly in your browser. Perfect for web developers. 100% free and private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is Base64?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Base64 is an encoding scheme that represents binary data — like an image — as plain ASCII text. A Base64 image string starts with a data URL prefix such as data:image/png;base64, followed by the encoded bytes." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why would I convert an image to Base64?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Embedding a Base64 string lets you display an image without a separate file request — useful for small icons in HTML/CSS, data URIs in APIs, email templates, or prototyping when you can't host the image file." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my image uploaded to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. The conversion uses the FileReader API inside your browser — the image bytes never leave your device. Paste mode works the same way in reverse." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "File & PDF Tools", "item": "https://winarty.com/file-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Image to Base64", "item": "https://winarty.com/image-to-base64/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Image ↔ Base64</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../file-tools/index.html">File &amp; PDF Tools</a>
+        <span class="sep">/</span>
+        <span class="current">Image to Base64</span>
+      </nav>
+<h1 class="page-title">Image to Base64 Converter</h1>
+      <p class="page-subtitle">Encode images as Base64 data URLs for embedding, or paste a Base64 string to render it back as an image — entirely in your browser.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="Image to Base64 converter">
+
+        <div class="mode-tabs" role="tablist" aria-label="Converter mode">
+          <button class="mode-tab is-active" id="tab-encode" type="button" role="tab" aria-selected="true">Image to Base64</button>
+          <button class="mode-tab" id="tab-decode" type="button" role="tab" aria-selected="false">Base64 to Image</button>
+        </div>
+
+        <!-- Mode 1: Image → Base64 -->
+        <div class="mode-panel" id="panel-encode">
+          <div class="drop-zone" id="drop-zone" role="button" tabindex="0" aria-label="Upload image">
+            <strong>Drop an image here</strong> or click to browse<br>
+            <small>JPG, PNG, or WebP — processed locally, never uploaded</small>
+            <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" hidden />
+          </div>
+
+          <div class="preview-box" id="encode-preview" hidden>
+            <img id="encode-img" src="" alt="Uploaded image preview" />
+            <div class="meta-line" id="encode-meta"></div>
+          </div>
+
+          <label class="field-label" for="base64-output" style="margin-top:16px;">Base64 Output</label>
+          <textarea id="base64-output" class="base64-output" readonly placeholder="The data:image/...;base64,... string will appear here"></textarea>
+          <p class="meta-line" id="encode-size"></p>
+
+          <div class="tool-actions">
+            <button id="copy-btn" class="btn btn-primary" type="button" disabled>Copy Base64</button>
+            <button id="clear-encode" class="btn btn-secondary" type="button" disabled>Clear</button>
+          </div>
+        </div>
+
+        <!-- Mode 2: Base64 → Image -->
+        <div class="mode-panel" id="panel-decode" hidden>
+          <label class="field-label" for="base64-input">Base64 Image String</label>
+          <textarea id="base64-input" class="text-input base64-input" placeholder="data:image/png;base64,iVBORw0KGgoAAAANSUhEUg..."></textarea>
+
+          <div class="tool-actions">
+            <button id="render-btn" class="btn btn-primary" type="button">Render Image</button>
+            <button id="clear-decode" class="btn btn-secondary" type="button">Clear</button>
+          </div>
+
+          <p class="tool-status" id="status" role="status"></p>
+
+          <div class="preview-box" id="decode-preview" hidden>
+            <img id="decode-img" src="" alt="Rendered image" />
+            <div class="meta-line" id="decode-meta"></div>
+          </div>
+
+          <div class="tool-actions">
+            <button id="download-btn" class="btn btn-primary" type="button" hidden>Download Image</button>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is Base64?</h3>
+        <p>Base64 is an encoding scheme that represents binary data — like an image — as plain ASCII text. A Base64 image string starts with a data URL prefix such as data:image/png;base64, followed by the encoded bytes.</p>
+        <h3>Why would I convert an image to Base64?</h3>
+        <p>Embedding a Base64 string lets you display an image without a separate file request — useful for small icons in HTML/CSS, data URIs in APIs, email templates, or prototyping when you can't host the image file.</p>
+        <h3>Is my image uploaded to a server?</h3>
+        <p>No. The conversion uses the FileReader API inside your browser — the image bytes never leave your device. Paste mode works the same way in reverse.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../favicon-generator/index.html">Favicon Generator</a></li>
+      <li><a href="../image-color-extractor/index.html">Image Color Extractor</a></li>
+      <li><a href="../image-compressor/index.html">Image Compressor</a></li>
+      <li><a href="../image-cropper/index.html">Image Cropper</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../games/index.html">Games</a>
+        <a href="../developer-tools/index.html">Developer Tools</a>
+        <a href="../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../text-tools/index.html">Text Tools</a>
+        <a href="../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../terms-of-service/index.html">Terms of Service</a>
+        <a href="../about/index.html">About</a>
+        <a href="../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

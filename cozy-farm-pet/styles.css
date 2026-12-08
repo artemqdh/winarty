@@ -200,6 +200,7 @@ body {
   border: 3px solid #5f4128;
   border-radius: 12px;
   padding: 12px 14px;
+  min-height: 48px;
   box-shadow: 0 4px 0 #5f4128, 0 8px 14px rgba(90,65,35,.3), inset 0 1px 0 rgba(255,255,255,.25);
   cursor: pointer;
   transition: transform .08s ease, box-shadow .08s ease, filter .15s;
@@ -268,21 +269,6 @@ body {
 .shop-card .buy-btn { margin-top: 10px; width: 100%; }
 .shop-card.owned { opacity: .75; border-color: #9dbb7a; }
 .shop-card.owned .buy-btn { background: linear-gradient(180deg,#7ba05b,#5f8a42); border-color:#4c6e33; }
-
-/* Memorial page */
-.memorial-frame { text-align: center; }
-.memorial-plaque {
-  background: linear-gradient(180deg, #f7efdd, #efe2c6);
-  border: 4px solid #8a6240;
-  border-radius: 14px;
-  box-shadow: inset 0 0 0 3px #d9b98c, 0 6px 14px rgba(90,65,35,.2);
-  position: relative;
-}
-.memorial-plaque::before, .memorial-plaque::after {
-  content: "🌼"; position: absolute; font-size: 1.2rem;
-}
-.memorial-plaque::before { top: 8px; left: 12px; }
-.memorial-plaque::after  { bottom: 8px; right: 12px; }
 
 /* ===== Emoji pet avatar ===== */
 .pixel-pet.emoji-pet {
@@ -360,7 +346,7 @@ body {
 
 /* ===== Pet Collector Notebook ===== */
 .notebook-btn {
-  position: fixed; right: 16px; bottom: 16px; z-index: 40;
+  position: fixed; right: 16px; bottom: 84px; z-index: 40;
   font-family: 'Nunito', sans-serif; font-weight: 800; font-size: .8rem;
   background: #7a5a34; color: #ffe9b8;
   border: 3px solid #5f4128; border-radius: 999px;
@@ -400,3 +386,50 @@ body {
   .pixel-pet { width: 110px; height: 110px; }
   .pet-stage { width: 190px; height: 190px; }
 }
+
+/* ===== Cozy Pet Simulator — canvas game & joystick ===== */
+#gameCanvas {
+  display: block;
+  width: 100%;
+  height: 420px;
+  touch-action: none;
+  background: #a8d57e;
+}
+@media (min-width: 640px) { #gameCanvas { height: 480px; } }
+@media (min-width: 1024px) { #gameCanvas { height: 520px; } }
+
+#joyZone {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: none;
+}
+@media (pointer: coarse) { #joyZone { display: block; } }
+
+/* ===== Internal linking: breadcrumb & footer nav ===== */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-bottom: 14px;
+}
+.breadcrumb a { color: #a5b4fc; text-decoration: none; }
+.breadcrumb a:hover { color: #c4b5fd; text-decoration: underline; }
+.breadcrumb .sep { color: #475569; }
+.breadcrumb .current { color: #94a3b8; }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+.footer-links a {
+  color: #a5b4fc;
+  text-decoration: none;
+  font-size: 0.82rem;
+}
+.footer-links a:hover { color: #c4b5fd; text-decoration: underline; }
