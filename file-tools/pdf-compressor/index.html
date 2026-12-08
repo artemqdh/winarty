@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free PDF Compressor - Reduce PDF File Size Online | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Compress your PDF files instantly in your browser. Reduce file size without losing quality. 100% free, secure, and private. No uploads required." />
+  <link rel="canonical" href="https://winarty.com/file-tools/pdf-compressor/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty PDF Compressor",
+    "url": "https://winarty.com/file-tools/pdf-compressor/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Compress your PDF files instantly in your browser. Reduce file size without losing quality. 100% free, secure, and private. No uploads required.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does PDF compression work?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Winarty renders each PDF page to a canvas and re-encodes it as a JPEG at your chosen quality level, then rebuilds a brand-new PDF from those images — all inside your browser." }
+      },
+      {
+        "@type": "Question",
+        "name": "Will compression reduce the quality?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The quality slider controls the trade-off: higher values keep sharper images but larger files, lower values shrink the file more aggressively. At 70% most documents still look crisp while shrinking significantly." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my PDF uploaded to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Rendering and re-encoding happen entirely on your device using pdf.js and pdf-lib — your file never leaves your browser." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "File & PDF Tools", "item": "https://winarty.com/file-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "PDF Compressor", "item": "https://winarty.com/file-tools/pdf-compressor/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>PDF Compressor</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File & PDF Tools</a>
+        <span class="sep">/</span>
+        <span class="current">PDF Compressor</span>
+      </nav>
+<h1 class="page-title">Free PDF Compressor</h1>
+      <p class="page-subtitle">Shrink PDF file size by re-encoding pages as optimized images — right in your browser, no uploads.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="PDF compressor">
+
+        <div class="drop-zone" id="drop-zone" role="button" tabindex="0" aria-label="Upload PDF">
+          <strong>Drop a PDF here</strong> or click to browse<br>
+          <small>Processed locally — never uploaded</small>
+          <input type="file" id="file-input" accept="application/pdf,.pdf" hidden />
+        </div>
+
+        <p style="font-size:0.78rem;color:#94a3b8;margin:-6px 0 16px;line-height:1.5;">Note: This tool works best on image-heavy PDFs (like scanned documents). Text-only PDFs may become larger because they are converted to images.</p>
+
+        <div class="file-info" id="file-info" hidden>
+          <span><strong id="file-name"></strong></span>
+          <span class="pages-badge" id="pages-badge"></span>
+        </div>
+
+        <div class="field" style="margin-top:4px;">
+          <label class="field-label" for="quality-slider">Quality: <span id="quality-label" class="quality-value" style="display:inline;">70%</span></label>
+          <div class="quality-row">
+            <input type="range" id="quality-slider" min="10" max="100" value="70" step="5" disabled />
+          </div>
+          <p class="meta-line" style="font-size:0.75rem;color:#64748b;margin-top:6px;">Lower quality = smaller file. 70% is a good balance for most documents.</p>
+        </div>
+
+        <div class="tool-actions">
+          <button id="compress-btn" class="btn btn-primary" type="button" disabled>Compress PDF</button>
+          <button id="clear-btn" class="btn btn-secondary" type="button" disabled>Clear</button>
+        </div>
+
+        <div class="progress-wrap" id="progress-wrap">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+
+        <p class="tool-status" id="status" role="status"></p>
+
+        <div class="result-sizes" id="result-sizes" hidden>
+          <div class="size-chip">
+            <span class="label">Original</span>
+            <span class="value" id="orig-size"></span>
+          </div>
+          <div class="size-chip savings">
+            <span class="label">Compressed</span>
+            <span class="value" id="new-size"></span>
+          </div>
+          <div class="size-chip savings">
+            <span class="label">Saved</span>
+            <span class="value" id="saved-size"></span>
+          </div>
+        </div>
+
+        <div class="tool-actions">
+          <button id="download-btn" class="btn btn-primary" type="button" hidden>Download Compressed PDF</button>
+        </div>
+
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How does PDF compression work?</h3>
+        <p>Winarty renders each PDF page to a canvas and re-encodes it as a JPEG at your chosen quality level, then rebuilds a brand-new PDF from those images — all inside your browser.</p>
+        <h3>Will compression reduce the quality?</h3>
+        <p>The quality slider controls the trade-off: higher values keep sharper images but larger files, lower values shrink the file more aggressively. At 70% most documents still look crisp while shrinking significantly.</p>
+        <h3>Is my PDF uploaded to a server?</h3>
+        <p>No. Rendering and re-encoding happen entirely on your device using pdf.js and pdf-lib — your file never leaves your browser.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../../design-tools/favicon-generator/index.html">Favicon Generator</a></li>
+      <li><a href="../../design-tools/image-color-extractor/index.html">Image Color Extractor</a></li>
+      <li><a href="../image-compressor/index.html">Image Compressor</a></li>
+      <li><a href="../image-cropper/index.html">Image Cropper</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script>
+    pdfjsLib.GlobalWorkerOptions.workerSrc =
+      'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  </script>
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

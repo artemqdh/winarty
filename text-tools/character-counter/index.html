@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Character Counter - Count Characters & Social Media Limits | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Count characters with and without spaces instantly. Check if your text fits Twitter, Instagram, SMS, and Meta description limits. 100% free." />
+  <link rel="canonical" href="https://winarty.com/text-tools/character-counter/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Character Counter",
+    "url": "https://winarty.com/text-tools/character-counter/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Count characters with and without spaces instantly. Check if your text fits Twitter, Instagram, SMS, and Meta description limits. 100% free.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I count characters without spaces?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The 'Characters (no spaces)' stat removes every whitespace character — spaces, tabs, and newlines — before counting. It updates in real time as you type, so you always know exactly how many visible characters your text contains." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the Twitter character limit?",
+        "acceptedAnswer": { "@type": "Answer", "text": "X (formerly Twitter) allows 280 characters per standard post for most accounts, though the count uses weighted characters — URLs count as 23 characters regardless of length, and some emoji count as 2. This tool shows the raw character count so you can stay safely under the limit." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is a character counter important for SEO?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Search engines display title tags around 50-60 characters and meta descriptions around 150-160 characters before truncating with '...'. Knowing your exact character count helps you write snippets that display fully in search results and earn more clicks." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Text & Writing Tools", "item": "https://winarty.com/text-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Character Counter", "item": "https://winarty.com/text-tools/character-counter/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Character Counter</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Text &amp; Writing Tools</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Text Tools</a>
+        <span class="sep">/</span>
+        <span class="current">Character Counter</span>
+      </nav>
+<h1 class="page-title">Free Character Counter &amp; Social Media Limit Checker</h1>
+      <p class="page-subtitle">Count characters in real time and see instantly whether your text fits Twitter, Instagram, SMS, and meta description limits.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="Character counter">
+
+        <label class="field-label" for="text-input">Your Text</label>
+        <textarea id="text-input" class="text-area" placeholder="Start typing or paste your text here…" spellcheck="false" aria-label="Text to count"></textarea>
+
+        <div class="tool-actions">
+          <button id="clear-btn" class="btn btn-secondary" type="button">Clear</button>
+          <button id="copy-btn" class="btn btn-secondary btn-primary" type="button" disabled>Copy Text</button>
+        </div>
+
+        <!-- ===== Stats grid ===== -->
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span class="stat-value" id="stat-total">0</span>
+            <span class="stat-label">Total Characters</span>
+            <span class="stat-sub">with spaces</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value" id="stat-no-spaces">0</span>
+            <span class="stat-label">No Spaces</span>
+            <span class="stat-sub">characters only</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value" id="stat-letters">0</span>
+            <span class="stat-label">Letters</span>
+            <span class="stat-sub">a-z, A-Z</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value" id="stat-numbers">0</span>
+            <span class="stat-label">Numbers</span>
+            <span class="stat-sub">0-9</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value" id="stat-punct">0</span>
+            <span class="stat-label">Punctuation</span>
+            <span class="stat-sub">symbols &amp; marks</span>
+          </div>
+        </div>
+
+        <!-- ===== Social media limits ===== -->
+        <div class="limits-box">
+          <h2 class="limits-heading">Social Media &amp; SEO Limits</h2>
+          <div class="limit-row" data-limit="280">
+            <div class="limit-info">
+              <span class="limit-name">Twitter / X post</span>
+              <span class="limit-count" id="count-twitter">0 / 280</span>
+            </div>
+            <div class="limit-bar"><div class="limit-fill" id="bar-twitter"></div></div>
+          </div>
+          <div class="limit-row" data-limit="160">
+            <div class="limit-info">
+              <span class="limit-name">Meta description</span>
+              <span class="limit-count" id="count-meta">0 / 160</span>
+            </div>
+            <div class="limit-bar"><div class="limit-fill" id="bar-meta"></div></div>
+          </div>
+          <div class="limit-row" data-limit="160">
+            <div class="limit-info">
+              <span class="limit-name">SMS message</span>
+              <span class="limit-count" id="count-sms">0 / 160</span>
+            </div>
+            <div class="limit-bar"><div class="limit-fill" id="bar-sms"></div></div>
+          </div>
+          <div class="limit-row" data-limit="2200">
+            <div class="limit-info">
+              <span class="limit-name">Instagram caption</span>
+              <span class="limit-count" id="count-instagram">0 / 2,200</span>
+            </div>
+            <div class="limit-bar"><div class="limit-fill" id="bar-instagram"></div></div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I count characters without spaces?</h3>
+        <p>The 'Characters (no spaces)' stat removes every whitespace character — spaces, tabs, and newlines — before counting. It updates in real time as you type, so you always know exactly how many visible characters your text contains.</p>
+        <h3>What is the Twitter character limit?</h3>
+        <p>X (formerly Twitter) allows 280 characters per standard post for most accounts, though the count uses weighted characters — URLs count as 23 characters regardless of length, and some emoji count as 2. This tool shows the raw character count so you can stay safely under the limit.</p>
+        <h3>Why is a character counter important for SEO?</h3>
+        <p>Search engines display title tags around 50-60 characters and meta descriptions around 150-160 characters before truncating with '...'. Knowing your exact character count helps you write snippets that display fully in search results and earn more clicks.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../case-converter/index.html">Case Converter</a></li>
+      <li><a href="../grammar-tester/index.html">Grammar Tester</a></li>
+      <li><a href="../keyword-density-checker/index.html">Keyword Density Checker</a></li>
+      <li><a href="../lorem-ipsum-generator/index.html">Lorem Ipsum Generator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

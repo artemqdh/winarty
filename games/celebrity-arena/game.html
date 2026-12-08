@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Celebrity Arena — Guess the Star | Play the Celebrity Guessing Game</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Guess the mystery celebrity or streamer in 6 attempts. Platform, gender, followers and era clue tiles — free celebrity wordle-style game." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body class="bg-[#141414] text-white min-h-screen flex flex-col">
+
+<main class="flex-1 w-full max-w-3xl mx-auto px-4 py-6 flex flex-col">
+
+    <!-- Header -->
+    <div class="text-center">
+      <a href="./index.html" class="back-link">← Main Menu</a>
+      <h1 class="text-2xl sm:text-3xl font-black tracking-tight mt-1">CELEBRITY <span class="text-red-500">ARENA</span></h1>
+      <p class="text-neutral-400 text-xs sm:text-sm mt-1">6 attempts • 4 clue tiles: Platform · Gender · Followers · Era</p>
+    </div>
+
+    <div class="mt-4 text-center">
+      <span class="streak-badge" id="streakBadge">🔥 Streak: 0 · Best: 0</span>
+    </div>
+
+    <!-- Attempts pips -->
+    <div class="attempts-label mt-4" id="attemptsLabel"></div>
+
+    <!-- Search + autocomplete -->
+    <div class="search-wrap mt-3">
+      <input
+        id="searchInput"
+        type="text"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder="🔍 Search a celebrity or streamer…"
+        aria-label="Search celebrity or streamer"
+        class="w-full rounded-lg px-5 py-4 bg-[#1e293b] border border-neutral-700 focus:border-red-500 focus:outline-none focus:ring-2 focus:ring-red-500/30 text-white placeholder-neutral-500 text-base"
+      />
+      <div class="autocomplete" id="autocomplete"></div>
+    </div>
+
+    <div class="status-msg text-center font-bold text-sm sm:text-base min-h-[24px] mt-2" id="statusMsg">
+      Type a name and click a result — no submit button needed.
+    </div>
+
+    <!-- Guess history: compact 4-tile rows -->
+    <div id="history" class="mt-2 flex flex-col gap-2"></div>
+
+    <div class="flex-1"></div>
+  </main>
+
+  <!-- Footer -->
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <!-- Win / Loss overlay -->
+  <div id="endOverlay" class="overlay hidden">
+    <div class="overlay-card glass-panel rounded-2xl p-8 max-w-md w-[92vw] text-center">
+      <p id="overlayKicker" class="text-[11px] font-black uppercase tracking-[0.35em] text-red-500"></p>
+      <h2 id="overlayName" class="mt-1 text-4xl sm:text-5xl font-black tracking-tight text-white uppercase break-words"></h2>
+      <div id="overlayEmoji" class="text-4xl mt-2">🏆</div>
+      <h3 id="overlayTitle" class="text-xl font-black tracking-tight mt-1">You Win!</h3>
+      <p id="overlaySub" class="text-neutral-400 text-sm mt-1"></p>
+
+      <div class="mt-5 grid grid-cols-3 gap-2 text-center">
+        <div class="stat-box rounded-lg p-3">
+          <div class="text-[10px] uppercase tracking-widest text-neutral-500">Attempts</div>
+          <div id="statAttempts" class="text-xl font-black">–</div>
+        </div>
+        <div class="stat-box rounded-lg p-3">
+          <div class="text-[10px] uppercase tracking-widest text-neutral-500">Streak</div>
+          <div id="statStreak" class="text-xl font-black">–</div>
+        </div>
+        <div class="stat-box rounded-lg p-3">
+          <div class="text-[10px] uppercase tracking-widest text-neutral-500">Best</div>
+          <div id="statBest" class="text-xl font-black">–</div>
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-col gap-3">
+        <button id="playAgainBtn" class="neon-btn w-full text-lg font-black tracking-widest uppercase py-4">
+          🔄 Play Again
+        </button>
+        <a href="./index.html" class="nav-pill inline-block w-full text-center">🏠 Main Menu</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./core-wallet.js"></script>
+  <script src="./game.js"></script>
+<div style="display:flex;justify-content:center;margin:30px auto;max-width:100%;overflow:hidden;">
+  <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+      'key' : 'b76668dfa47f54dfa134580d5c51658d',
+      'format' : 'iframe',
+      'height' : 250,
+      'width' : 300,
+      'params' : {}
+    }"></script>
+</div>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

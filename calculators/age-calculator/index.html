@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Age Calculator - Calculate Your Exact Age | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Calculate your exact age in years, months, days, hours, and minutes. Find out how many days until your next birthday. 100% free and private." />
+  <link rel="canonical" href="https://winarty.com/calculators/age-calculator/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Age Calculator",
+    "url": "https://winarty.com/calculators/age-calculator/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Calculate your exact age in years, months, days, hours, and minutes. Find out how many days until your next birthday. 100% free and private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How is age calculated?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Age is calculated by comparing your date of birth with today's date: full years are counted first, then remaining months, then remaining days. This calendar-based method accounts for varying month lengths and leap years automatically." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does this account for leap years?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Total days and hours are computed from exact timestamps, so leap days (February 29) are included automatically. The years/months/days breakdown also handles leap years correctly through JavaScript's native Date handling." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my birthdate stored?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Your date of birth never leaves your device — the calculation runs entirely in your browser with client-side JavaScript. Nothing is uploaded, stored, or shared with any server." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Age Calculator", "item": "https://winarty.com/calculators/age-calculator/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Age Calculator</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <span class="current">Age Calculator</span>
+      </nav>
+<h1 class="page-title">Free Age Calculator</h1>
+      <p class="page-subtitle">Calculate your exact age in years, months, days, and hours — plus a countdown to your next birthday. 100% private.</p>
+
+      <section class="card tool-card" aria-label="Age calculator">
+        <h2 class="tool-heading">Enter your Date of Birth</h2>
+        <div class="tool-actions" style="margin-top:0;">
+          <input id="dob-input" class="text-input" type="date" style="max-width:240px;" aria-label="Date of birth" />
+          <button id="btn-calculate" class="btn btn-primary" type="button">Calculate Age</button>
+          <button id="btn-clear" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+        <p class="tool-status" id="status" role="status"></p>
+
+        <div id="results" hidden>
+          <div class="stat-box stat-box--accent" style="margin-top:18px;">
+            <span class="stat-value" id="res-age">—</span>
+            <span class="stat-label">Your Age</span>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-box"><span class="stat-value" id="res-months">—</span><span class="stat-label">Total Months</span></div>
+            <div class="stat-box"><span class="stat-value" id="res-weeks">—</span><span class="stat-label">Total Weeks</span></div>
+            <div class="stat-box"><span class="stat-value" id="res-days">—</span><span class="stat-label">Total Days</span></div>
+            <div class="stat-box"><span class="stat-value" id="res-hours">—</span><span class="stat-label">Total Hours</span></div>
+            <div class="stat-box"><span class="stat-value" id="res-minutes">—</span><span class="stat-label">Total Minutes</span></div>
+            <div class="stat-box"><span class="stat-value" id="res-birthday">—</span><span class="stat-label">Next Birthday In</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How is age calculated?</h3>
+        <p>Age is calculated by comparing your date of birth with today's date: full years are counted first, then remaining months, then remaining days. This calendar-based method accounts for varying month lengths and leap years automatically.</p>
+        <h3>Does this account for leap years?</h3>
+        <p>Yes. Total days and hours are computed from exact timestamps, so leap days (February 29) are included automatically. The years/months/days breakdown also handles leap years correctly through JavaScript's native Date handling.</p>
+        <h3>Is my birthdate stored?</h3>
+        <p>No. Your date of birth never leaves your device — the calculation runs entirely in your browser with client-side JavaScript. Nothing is uploaded, stored, or shared with any server.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../compound-interest-calculator/index.html">Compound Interest Calculator</a></li>
+      <li><a href="../discount-calculator/index.html">Discount Calculator</a></li>
+      <li><a href="../inflation-calculator/index.html">Inflation Calculator</a></li>
+      <li><a href="../loan-calculator/index.html">Loan Calculator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free JPG to PDF Converter - Combine Photos into PDF | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Convert JPG, PNG, and photos to PDF instantly in your browser. Combine multiple images into a single PDF document. 100% free, private, and secure." />
+  <link rel="canonical" href="https://winarty.com/file-tools/jpg-to-pdf/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Photos to PDF Converter",
+    "url": "https://winarty.com/file-tools/jpg-to-pdf/",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Any",
+    "description": "Convert JPG, PNG, and photos to PDF instantly in your browser. Combine multiple images into a single PDF document. 100% free, private, and secure.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I convert JPG images to PDF?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Drag and drop your JPG or PNG images into the box (or click to browse), arrange them in the order you want, then click Convert to PDF. Each image becomes its own page in a single downloadable PDF — all processed locally in your browser." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this JPG to PDF converter free and private?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes — completely free with no sign-up, watermarks, or page limits. Your photos never leave your device: the conversion runs entirely in your browser using the pdf-lib JavaScript library, so even sensitive documents like IDs or contracts stay private." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I combine multiple photos into one PDF?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Select as many JPG or PNG images as you like — they are stacked in selection order, each on its own page sized to match the image's aspect ratio. You can remove any image from the list before converting." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "File Tools", "item": "https://winarty.com/file-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Photos to PDF", "item": "https://winarty.com/file-tools/jpg-to-pdf/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Photos to PDF</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; File Tools</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File Tools</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File & PDF Tools</a>
+        <span class="sep">/</span>
+        <span class="current">Photos to PDF</span>
+      </nav>
+
+      <h1 class="page-title">Photos to PDF Converter (JPG to PDF)</h1>
+      <p class="page-subtitle">Combine JPG and PNG images into a single PDF — free, private, and 100% in your browser.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="Photos to PDF converter">
+
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Add images — click or drag and drop">
+          <svg class="dropzone-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="3"/>
+            <circle cx="9" cy="9" r="2"/>
+            <path d="M21 15l-5-5L5 21"/>
+          </svg>
+          <p class="dropzone-title">Drop images here or click to browse</p>
+          <p class="dropzone-sub">JPG, PNG &middot; multiple files supported</p>
+          <input id="file-input" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden />
+        </div>
+
+        <p class="tool-status" id="tool-status" role="status"></p>
+
+        <div id="thumb-grid" class="thumb-grid" hidden></div>
+
+        <div class="tool-actions" id="tool-actions" hidden>
+          <button id="convert-btn" class="btn btn-primary" type="button">Convert to PDF</button>
+          <button id="clear-btn" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About converting photos to PDF">
+        <h2>Turn photos into a polished PDF in seconds</h2>
+        <p>Need to send photos of an ID, a signed document, or a portfolio page as a single file? A PDF is the universal format every device and every service accepts — email attachments, application portals, and print shops all handle it cleanly. This converter turns each of your JPG or PNG images into its own page inside one PDF, preserving the photo's aspect ratio so nothing stretches or crops.</p>
+        <p>Unlike online converters that upload your photos to a remote server — a real privacy risk for documents like passports, contracts, or medical records — Winarty runs the entire conversion locally in your browser using the pdf-lib JavaScript library. Your images are never transmitted, stored, or shared with anyone. There are no watermarks, no file-size limits, no sign-up, and no daily caps — just drag, drop, and download.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I convert JPG images to PDF?</h3>
+        <p>Drag and drop your JPG or PNG images into the box (or click to browse), arrange them in the order you want, then click Convert to PDF. Each image becomes its own page in a single downloadable PDF — all processed locally in your browser.</p>
+        <h3>Is this JPG to PDF converter free and private?</h3>
+        <p>Yes — completely free with no sign-up, watermarks, or page limits. Your photos never leave your device: the conversion runs entirely in your browser using the pdf-lib JavaScript library, so even sensitive documents like IDs or contracts stay private.</p>
+        <h3>Can I combine multiple photos into one PDF?</h3>
+        <p>Yes. Select as many JPG or PNG images as you like — they are stacked in selection order, each on its own page sized to match the image's aspect ratio. You can remove any image from the list before converting.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+        <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+            'key' : 'b76668dfa47f54dfa134580d5c51658d',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">All File Tools</a></li>
+      <li><a href="../image-to-text/index.html">Image to Text (OCR)</a></li>
+      <li><a href="../pdf-merger/index.html">PDF Merger</a></li>
+      <li><a href="../pdf-compressor/index.html">PDF Compressor</a></li>
+      <li><a href="../pdf-to-word/index.html">PDF to Word</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

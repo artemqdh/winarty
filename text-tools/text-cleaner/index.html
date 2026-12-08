@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Text Cleaner - Remove Spaces, Line Breaks & HTML | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Clean up messy text instantly. Remove extra spaces, line breaks, HTML tags, and special characters with our free online text cleaner. 100% private." />
+  <link rel="canonical" href="https://winarty.com/text-tools/text-cleaner/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Text Cleaner",
+    "url": "https://winarty.com/text-tools/text-cleaner/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Clean up messy text instantly. Remove extra spaces, line breaks, HTML tags, and special characters with our free online text cleaner. 100% private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What does a text cleaner do?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A text cleaner strips unwanted formatting and characters from pasted text. This tool can remove HTML tags, collapse extra spaces, join lines into one paragraph, trim line edges, and delete special characters — you pick exactly which rules to apply." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I remove line breaks?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Tick the 'Remove line breaks' checkbox and click Clean Text. Every newline is replaced with a single space, turning multi-line text into one continuous paragraph — useful for pasting into forms, tweets, or single-line fields." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my text sent to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. All cleanup runs in your browser with vanilla JavaScript and regular expressions. Your text is never uploaded, stored, or shared with anyone." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Text & Writing Tools", "item": "https://winarty.com/text-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Text Cleaner", "item": "https://winarty.com/text-tools/text-cleaner/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Text Cleaner</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Text &amp; Writing Tools</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Text Tools</a>
+        <span class="sep">/</span>
+        <span class="current">Text Cleaner</span>
+      </nav>
+<h1 class="page-title">Free Text Cleaner &amp; Formatter</h1>
+      <p class="page-subtitle">Paste messy text and strip exactly what you don't need — extra spaces, line breaks, HTML tags, and special characters.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="Text cleaner">
+
+        <div class="tc-grid">
+          <div class="tc-pane">
+            <label class="field-label" for="input-text">Input Text</label>
+            <textarea id="input-text" class="text-area" placeholder="Paste your messy text here…" spellcheck="false" aria-label="Text to clean"></textarea>
+
+            <div class="tool-actions">
+              <button id="clean-btn" class="btn btn-primary" type="button">Clean Text</button>
+              <button id="sample-btn" class="btn btn-secondary" type="button">Sample Text</button>
+              <button id="clear-btn" class="btn btn-secondary" type="button">Clear</button>
+            </div>
+          </div>
+
+          <div class="tc-pane">
+            <label class="field-label" for="output-text">Cleaned Output</label>
+            <textarea id="output-text" class="text-area text-area--result" readonly spellcheck="false" placeholder="Cleaned text will appear here…" aria-label="Cleaned output"></textarea>
+            <div class="tool-actions">
+              <button id="copy-btn" class="btn btn-primary" type="button" disabled>Copy Output</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cleanup options -->
+        <div class="options-box">
+          <span class="options-label">Clean up:</span>
+          <label class="opt-check"><input type="checkbox" id="opt-html" checked /><span>Remove HTML tags</span></label>
+          <label class="opt-check"><input type="checkbox" id="opt-trim" checked /><span>Trim lines</span></label>
+          <label class="opt-check"><input type="checkbox" id="opt-spaces" checked /><span>Remove extra spaces</span></label>
+          <label class="opt-check"><input type="checkbox" id="opt-breaks" checked /><span>Remove line breaks</span></label>
+          <label class="opt-check"><input type="checkbox" id="opt-special" checked /><span>Remove special characters</span></label>
+        </div>
+
+        <p class="tool-status" id="status" role="status"></p>
+
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What does a text cleaner do?</h3>
+        <p>A text cleaner strips unwanted formatting and characters from pasted text. This tool can remove HTML tags, collapse extra spaces, join lines into one paragraph, trim line edges, and delete special characters — you pick exactly which rules to apply.</p>
+        <h3>How do I remove line breaks?</h3>
+        <p>Tick the 'Remove line breaks' checkbox and click Clean Text. Every newline is replaced with a single space, turning multi-line text into one continuous paragraph — useful for pasting into forms, tweets, or single-line fields.</p>
+        <h3>Is my text sent to a server?</h3>
+        <p>No. All cleanup runs in your browser with vanilla JavaScript and regular expressions. Your text is never uploaded, stored, or shared with anyone.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../case-converter/index.html">Case Converter</a></li>
+      <li><a href="../character-counter/index.html">Character Counter</a></li>
+      <li><a href="../grammar-tester/index.html">Grammar Tester</a></li>
+      <li><a href="../keyword-density-checker/index.html">Keyword Density Checker</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

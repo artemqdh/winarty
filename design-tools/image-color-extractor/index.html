@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Image Color Extractor - Get HEX &amp; RGB Codes | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Extract dominant colors from any image instantly. Get HEX and RGB color codes for your designs. 100% free, private, and no uploads required." />
+  <link rel="canonical" href="https://winarty.com/design-tools/image-color-extractor/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Image Color Extractor",
+    "url": "https://winarty.com/design-tools/image-color-extractor/",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any",
+    "description": "Extract the 5 dominant colors from any image and get HEX and RGB codes. Free, private, no uploads.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I extract colors from an image?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Drop or upload any JPG, PNG, or WebP image — Winarty instantly analyzes the pixels with the ColorThief library and returns the 5 dominant colors as HEX and RGB codes you can copy with one click."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a HEX code?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A HEX code is a six-digit hexadecimal representation of a color, like #FF5733 — the format used by CSS, design tools, and most brand guidelines. RGB codes (like rgb(255, 87, 51)) express the same color as red, green, and blue intensity values."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are my images uploaded to a server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The image is loaded via FileReader and analyzed on a canvas entirely inside your browser — nothing is ever uploaded to a server."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    .drop-zone {
+      border: 2px dashed rgba(167,139,250,0.35);
+      border-radius: 14px;
+      padding: 32px 20px;
+      text-align: center;
+      color: #94a3b8;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+      margin-bottom: 16px;
+    }
+    .drop-zone:hover, .drop-zone.dragover {
+      border-color: #a78bfa;
+      background: rgba(167,139,250,0.06);
+      color: #cbd5e1;
+    }
+    .drop-zone strong { color: #e2e8f0; }
+    .preview-box {
+      margin: 14px 0;
+      padding: 14px;
+      background: rgba(2, 6, 23, 0.5);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      border-radius: 14px;
+      text-align: center;
+    }
+    .preview-box img {
+      max-width: 100%;
+      max-height: 320px;
+      border-radius: 10px;
+      display: block;
+      margin: 0 auto;
+    }
+    .preview-box[hidden] { display: none; }
+    .preview-box { position: relative; }
+    .preview-box img {
+      cursor: crosshair;
+    }
+    .pixel-picker {
+      margin-top: 18px;
+      padding: 16px;
+      background: rgba(2, 6, 23, 0.5);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      border-radius: 14px;
+    }
+    .pixel-picker h3 {
+      margin: 0 0 12px;
+      font-family: 'Sora', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #64748b;
+    }
+    .pixel-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .pixel-swatch {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      flex-shrink: 0;
+    }
+    .pixel-codes { flex: 1; min-width: 160px; }
+    .pixel-hex {
+      font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #f1f5f9;
+    }
+    .pixel-rgb {
+      font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+      font-size: 0.78rem;
+      color: #64748b;
+      margin-top: 3px;
+    }
+    .pixel-copy {
+      padding: 8px 16px;
+      border: none;
+      border-radius: 10px;
+      background: rgba(139, 92, 246, 0.15);
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      color: #c4b5fd;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+      flex-shrink: 0;
+    }
+    .pixel-copy:hover { background: rgba(139, 92, 246, 0.28); color: #fff; }
+    .pixel-picker[hidden] { display: none; }
+    .magnifier {
+      position: absolute;
+      z-index: 5;
+      pointer-events: none;
+      padding: 6px 10px;
+      border-radius: 10px;
+      background: rgba(2, 6, 23, 0.92);
+      border: 1px solid rgba(167, 139, 250, 0.45);
+      color: #e2e8f0;
+      font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transform: translate(-50%, -140%);
+      display: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    }
+    .magnifier.is-visible { display: block; }
+    .magnifier .mag-color {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      margin-right: 6px;
+      vertical-align: -1px;
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .swatch {
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 14px;
+      overflow: hidden;
+      background: rgba(2, 6, 23, 0.5);
+    }
+    .swatch-color {
+      height: 88px;
+      width: 100%;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+    }
+    .swatch-info { padding: 10px; text-align: center; }
+    .swatch-hex {
+      font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #f1f5f9;
+      letter-spacing: 0.02em;
+    }
+    .swatch-rgb {
+      font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+      font-size: 0.7rem;
+      color: #64748b;
+      margin-top: 3px;
+      word-break: break-all;
+    }
+    .swatch-copy {
+      margin-top: 8px;
+      width: 100%;
+      padding: 6px 0;
+      border: none;
+      border-radius: 8px;
+      background: rgba(139, 92, 246, 0.15);
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      color: #c4b5fd;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .swatch-copy:hover { background: rgba(139, 92, 246, 0.28); color: #fff; }
+    .swatch-grid[hidden] { display: none; }
+    @media (max-width: 640px) {
+      .swatch-grid { grid-template-columns: repeat(2, 1fr); }
+      .swatch-color { height: 72px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "File & PDF Tools", "item": "https://winarty.com/file-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Image Color Extractor", "item": "https://winarty.com/design-tools/image-color-extractor/" }
+    ]
+  }
+  </script>
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Color Extractor</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Design Tools</a>
+        <span class="sep">/</span>
+        <span class="current">Image Color Extractor</span>
+      </nav>
+<h1 class="page-title">Image Color Extractor</h1>
+      <p class="page-subtitle">Pull the 5 dominant colors out of any image — HEX and RGB codes ready to copy for your designs.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="Image color extractor">
+
+        <div class="drop-zone" id="drop-zone" role="button" tabindex="0" aria-label="Upload image">
+          <strong>Drop an image here</strong> or click to browse<br>
+          <small>JPG, PNG, or WebP — processed locally, never uploaded</small>
+          <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" hidden />
+        </div>
+
+        <div class="preview-box" id="preview-box" hidden>
+          <img id="preview-img" src="" alt="Uploaded image preview" />
+          <div class="magnifier" id="magnifier"><span class="mag-color" id="mag-color"></span><span id="mag-text">🔍</span></div>
+        </div>
+
+        <div class="swatch-grid" id="swatch-grid" hidden>
+          <div class="swatch">
+            <div class="swatch-color" id="swatch-0"></div>
+            <div class="swatch-info">
+              <div class="swatch-hex" id="hex-0">—</div>
+              <div class="swatch-rgb" id="rgb-0">—</div>
+              <button class="swatch-copy btn-primary" type="button" data-idx="0">Copy</button>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-color" id="swatch-1"></div>
+            <div class="swatch-info">
+              <div class="swatch-hex" id="hex-1">—</div>
+              <div class="swatch-rgb" id="rgb-1">—</div>
+              <button class="swatch-copy" type="button" data-idx="1">Copy</button>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-color" id="swatch-2"></div>
+            <div class="swatch-info">
+              <div class="swatch-hex" id="hex-2">—</div>
+              <div class="swatch-rgb" id="rgb-2">—</div>
+              <button class="swatch-copy" type="button" data-idx="2">Copy</button>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-color" id="swatch-3"></div>
+            <div class="swatch-info">
+              <div class="swatch-hex" id="hex-3">—</div>
+              <div class="swatch-rgb" id="rgb-3">—</div>
+              <button class="swatch-copy" type="button" data-idx="3">Copy</button>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-color" id="swatch-4"></div>
+            <div class="swatch-info">
+              <div class="swatch-hex" id="hex-4">—</div>
+              <div class="swatch-rgb" id="rgb-4">—</div>
+              <button class="swatch-copy" type="button" data-idx="4">Copy</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pixel-picker" id="pixel-picker" hidden>
+          <h3>Pixel Color Picker</h3>
+          <div class="pixel-row">
+            <div class="pixel-swatch" id="pixel-swatch"></div>
+            <div class="pixel-codes">
+              <div class="pixel-hex" id="pixel-hex">Click the image to pick a color</div>
+              <div class="pixel-rgb" id="pixel-rgb">—</div>
+            </div>
+            <button class="pixel-copy" id="pixel-copy" type="button" disabled>Copy</button>
+          </div>
+        </div>
+
+        <p class="tool-status" id="status" role="status"></p>
+
+        <div class="tool-actions">
+          <button id="clear-btn" class="btn btn-secondary" type="button" disabled>Clear</button>
+        </div>
+
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I extract colors from an image?</h3>
+        <p>Drop or upload any JPG, PNG, or WebP image — Winarty instantly analyzes the pixels with the ColorThief library and returns the 5 dominant colors as HEX and RGB codes you can copy with one click.</p>
+        <h3>What is a HEX code?</h3>
+        <p>A HEX code is a six-digit hexadecimal representation of a color, like #FF5733 — the format used by CSS, design tools, and most brand guidelines. RGB codes (like rgb(255, 87, 51)) express the same color as red, green, and blue intensity values.</p>
+        <h3>Are my images uploaded to a server?</h3>
+        <p>No. The image is loaded via FileReader and analyzed on a canvas entirely inside your browser — nothing is ever uploaded to a server.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../favicon-generator/index.html">Favicon Generator</a></li>
+      <li><a href="../../file-tools/image-compressor/index.html">Image Compressor</a></li>
+      <li><a href="../../file-tools/image-cropper/index.html">Image Cropper</a></li>
+      <li><a href="../../file-tools/image-resizer/index.html">Image Resizer</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.3.0/color-thief.umd.js"></script>
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

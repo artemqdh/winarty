@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free PDF Splitter - Extract Pages from PDF | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Split your PDF and extract specific pages instantly in your browser. 100% free, secure, and private. No uploads required." />
+  <link rel="canonical" href="https://winarty.com/file-tools/pdf-splitter/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty PDF Splitter",
+    "url": "https://winarty.com/file-tools/pdf-splitter/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Split your PDF and extract specific pages instantly in your browser. 100% free, secure, and private. No uploads required.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I split a PDF?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Upload your PDF, type the page numbers or ranges you want to keep (like 1-3, 5 or 8), and click Extract Pages. Winarty builds a brand-new PDF containing only those pages, ready to download." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I extract multiple pages at once?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Combine single pages and ranges freely — for example '1-3, 5, 8-10' extracts pages 1 through 3, page 5, and pages 8 through 10 into one new PDF." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my PDF uploaded to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. The file is parsed entirely inside your browser with the pdf-lib library. Nothing is ever uploaded — close the tab and everything is gone." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "File & PDF Tools", "item": "https://winarty.com/file-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "PDF Splitter", "item": "https://winarty.com/file-tools/pdf-splitter/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>PDF Splitter</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File & PDF Tools</a>
+        <span class="sep">/</span>
+        <span class="current">PDF Splitter</span>
+      </nav>
+<h1 class="page-title">Free PDF Splitter &amp; Page Extractor</h1>
+      <p class="page-subtitle">Pull out exactly the pages you need — ranges, singles, or any combination — into a clean new PDF. 100% private.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="PDF splitter">
+
+        <div class="drop-zone" id="drop-zone" role="button" tabindex="0" aria-label="Upload PDF">
+          <strong>Drop a PDF here</strong> or click to browse<br>
+          <small>Processed locally — never uploaded</small>
+          <input type="file" id="file-input" accept="application/pdf,.pdf" hidden />
+        </div>
+
+        <div class="file-info" id="file-info" hidden>
+          <span><strong id="file-name"></strong></span>
+          <span class="pages-badge" id="pages-badge"></span>
+        </div>
+
+        <div class="field" style="margin-top:4px;">
+          <label class="field-label" for="pages-input">Pages to extract (e.g., 1-3, 5, 8)</label>
+          <input id="pages-input" type="text" class="text-input" placeholder="1-3, 5, 8" disabled />
+        </div>
+
+        <div class="tool-actions">
+          <button id="extract-btn" class="btn btn-primary" type="button" disabled>Extract Pages</button>
+          <button id="clear-btn" class="btn btn-secondary" type="button" disabled>Clear</button>
+        </div>
+
+        <p class="tool-status" id="status" role="status"></p>
+
+        <div class="tool-actions">
+          <button id="download-btn" class="btn btn-primary" type="button" hidden>Download Extracted PDF</button>
+        </div>
+
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I split a PDF?</h3>
+        <p>Upload your PDF, type the page numbers or ranges you want to keep (like 1-3, 5 or 8), and click Extract Pages. Winarty builds a brand-new PDF containing only those pages, ready to download.</p>
+        <h3>Can I extract multiple pages at once?</h3>
+        <p>Yes. Combine single pages and ranges freely — for example '1-3, 5, 8-10' extracts pages 1 through 3, page 5, and pages 8 through 10 into one new PDF.</p>
+        <h3>Is my PDF uploaded to a server?</h3>
+        <p>No. The file is parsed entirely inside your browser with the pdf-lib library. Nothing is ever uploaded — close the tab and everything is gone.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../../design-tools/favicon-generator/index.html">Favicon Generator</a></li>
+      <li><a href="../../design-tools/image-color-extractor/index.html">Image Color Extractor</a></li>
+      <li><a href="../image-compressor/index.html">Image Compressor</a></li>
+      <li><a href="../image-cropper/index.html">Image Cropper</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

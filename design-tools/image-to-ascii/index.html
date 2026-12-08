@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Image to ASCII Art Generator - Convert Photos to Text | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Convert any image into ASCII art instantly in your browser. Choose your width, copy the text, or download it. 100% free, private, and fast." />
+  <link rel="canonical" href="https://winarty.com/design-tools/image-to-ascii/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Image to ASCII Art Generator",
+    "url": "https://winarty.com/design-tools/image-to-ascii/",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any",
+    "description": "Convert any image into ASCII art instantly in your browser. Choose your width, copy the text, or download it. 100% free, private, and fast.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is ASCII art?",
+        "acceptedAnswer": { "@type": "Answer", "text": "ASCII art is a picture created entirely from ordinary keyboard characters — letters, numbers, and symbols arranged so their density mimics shades of gray. Before modern graphics, programmers and artists used it for signatures, logos, and animations in terminals and text files." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I convert an image to ASCII art?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Upload a JPG or PNG, pick the width in characters (default 100), and click Convert to ASCII. The tool maps each pixel's brightness to a character — darker pixels become dense symbols like @ and #, brighter areas become spaces — then lets you copy or download the result as a .txt file." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my image uploaded to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. The conversion runs 100% locally in your browser using an HTML5 canvas — your image is never transmitted, stored, or shared. You can even disconnect from the internet after the page loads and it will still work." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Design Tools", "item": "https://winarty.com/design-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Image to ASCII", "item": "https://winarty.com/design-tools/image-to-ascii/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Image to ASCII</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Design Tools</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Design Tools</a>
+        <span class="sep">/</span>
+        <span class="current">Image to ASCII</span>
+      </nav>
+
+      <h1 class="page-title">Image to ASCII Art Generator</h1>
+      <p class="page-subtitle">Turn any photo or image into ASCII art — choose your width, copy the text, or download it as a .txt file.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="Image to ASCII art converter">
+
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Add an image — click or drag and drop">
+          <svg class="dropzone-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="3"/>
+            <circle cx="9" cy="9" r="2"/>
+            <path d="M21 15l-5-5L5 21"/>
+          </svg>
+          <p class="dropzone-title">Drop an image here or click to browse</p>
+          <p class="dropzone-sub">JPG, PNG &middot; processed locally in your browser</p>
+          <input id="file-input" type="file" accept="image/jpeg,image/png,image/webp" hidden />
+        </div>
+
+        <div id="preview-wrap" class="preview-wrap" hidden>
+          <img id="preview-img" alt="Selected image preview" />
+          <div class="preview-meta">
+            <span id="preview-name"></span>
+            <span id="preview-dims"></span>
+          </div>
+        </div>
+
+        <div class="ascii-controls" id="ascii-controls" hidden>
+          <div class="ascii-field">
+            <label class="result-label" for="width-input">Width (characters)</label>
+            <input id="width-input" class="text-input" type="number" min="20" max="300" value="100" />
+          </div>
+          <div class="tool-actions">
+            <button id="convert-btn" class="btn btn-primary" type="button">Convert to ASCII</button>
+            <button id="clear-btn" class="btn btn-secondary" type="button">Clear</button>
+          </div>
+        </div>
+
+        <p class="tool-status" id="tool-status" role="status"></p>
+
+        <div id="output-wrap" class="output-wrap" hidden>
+          <pre id="ascii-output" class="ascii-output" aria-label="ASCII art output"></pre>
+          <div class="tool-actions">
+            <button id="copy-btn" class="btn btn-primary" type="button">Copy ASCII</button>
+            <button id="download-btn" class="btn btn-secondary" type="button">Download as .txt</button>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About ASCII art">
+        <h2>What is ASCII art — and why does it still matter?</h2>
+        <p>ASCII art is a picture drawn entirely from ordinary keyboard characters — letters, numbers, and symbols whose visual density mimics shades of gray. It predates modern graphics: programmers and artists used it in terminals, text files, and early web pages for signatures, logos, and even animations. Today's retro gaming aesthetic, hacker-style movie scenes, and text-mode arts communities keep the tradition alive — and this generator lets you join it with any photo.</p>
+        <p>The tool works entirely in your browser: your image is drawn onto a hidden HTML5 canvas, each pixel's brightness is calculated with the standard luminance formula, and the result is mapped to a density ramp from <code>@</code> (darkest) to space (brightest). Because nothing is uploaded, even personal photos stay completely private — you can literally pull the network cable after the page loads and it will keep working. Adjust the width to control detail versus readability, then copy the text or save it as a .txt file for signatures, forum posts, or code comments.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is ASCII art?</h3>
+        <p>ASCII art is a picture created entirely from ordinary keyboard characters — letters, numbers, and symbols arranged so their density mimics shades of gray. Before modern graphics, programmers and artists used it for signatures, logos, and animations in terminals and text files.</p>
+        <h3>How do I convert an image to ASCII art?</h3>
+        <p>Upload a JPG or PNG, pick the width in characters (default 100), and click Convert to ASCII. The tool maps each pixel's brightness to a character — darker pixels become dense symbols like @ and #, brighter areas become spaces — then lets you copy or download the result as a .txt file.</p>
+        <h3>Is my image uploaded to a server?</h3>
+        <p>No. The conversion runs 100% locally in your browser using an HTML5 canvas — your image is never transmitted, stored, or shared. You can even disconnect from the internet after the page loads and it will still work.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+        <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+            'key' : 'b76668dfa47f54dfa134580d5c51658d',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">All Design Tools</a></li>
+      <li><a href="../../file-tools/image-to-text/index.html">Image to Text (OCR)</a></li>
+      <li><a href="../../file-tools/jpg-to-pdf/index.html">Photos to PDF</a></li>
+      <li><a href="../../file-tools/image-compressor/index.html">Image Compressor</a></li>
+      <li><a href="../color-picker-converter/index.html">Color Picker Converter</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+  <script src="./script.js"></script>
+</body>
+</html>
