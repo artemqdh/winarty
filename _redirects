@@ -1,5 +1,8 @@
 # Winarty 301 redirects — hub & spoke restructure
 
+/brainrot-game/game.html /games/2048-game/ 301
+/brainrot-game/* /games/2048-game/ 301
+
 /json-formatter/ /developer-tools/json-formatter/ 301
 /json-formatter/* /developer-tools/json-formatter/:splat 301
 /json-to-csv/ /developer-tools/json-to-csv/ 301

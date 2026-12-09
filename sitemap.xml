@@ -740,4 +740,43 @@
     <loc>https://winarty.com/file-tools/pdf-to-markdown/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
+  <url>
+    <loc>https://winarty.com/file-tools/webp-to-png/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://winarty.com/file-tools/png-to-jpg/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://winarty.com/file-tools/jpg-to-png/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://winarty.com/resources/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://winarty.com/blog/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://winarty.com/blog/how-to-split-pdf/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://winarty.com/blog/calculate-crypto-profit/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://winarty.com/blog/compress-images-for-web/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+
+  <url><loc>https://winarty.com/blog/what-is-pomodoro-technique/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://winarty.com/blog/how-to-convert-jpg-to-pdf/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://winarty.com/blog/how-to-calculate-percentage/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <url><loc>https://winarty.com/faq/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://winarty.com/changelog/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
