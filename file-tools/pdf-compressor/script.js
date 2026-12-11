@@ -91,7 +91,11 @@
 
   /* ---------- Quality slider ---------- */
   function updateQualityLabel() {
-    $('quality-label').textContent = $('quality-slider').value + '%';
+    const slider = $('quality-slider');
+    const val = parseInt(slider.value, 10);
+    $('quality-label').textContent = val + '%';
+    const pct = ((val - slider.min) / (slider.max - slider.min)) * 100;
+    slider.style.setProperty('--fill', pct + '%');
   }
   $('quality-slider').addEventListener('input', updateQualityLabel);
 
@@ -118,9 +122,10 @@
     $('clear-btn').disabled = true;
     setStatus('Rendering page 1 of ' + pageCount + '…');
 
+    let loadingTask = null;
     try {
       /* 1. Load with pdf.js */
-      const loadingTask = pdfjsLib.getDocument({ data: pdfBytes.slice() });
+      loadingTask = pdfjsLib.getDocument({ data: pdfBytes.slice() });
       const pdfjsDoc = await loadingTask.promise;
 
       /* 2. Create output PDF with pdf-lib */
@@ -198,6 +203,7 @@
       $('result-sizes').hidden = true;
       setStatus('Compression failed. The PDF may be corrupted, password-protected, or too complex for this browser.', 'is-error');
     } finally {
+      if (loadingTask) { try { await loadingTask.destroy(); } catch (e) {} }
       showProgress(false);
       $('compress-btn').disabled = false;
       $('clear-btn').disabled = false;
