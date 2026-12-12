@@ -885,13 +885,37 @@
                 <span></span>
             </button>
             <ul class="nav-links" id="primary-menu">
-                <li><a href="../index.html">Utilities</a></li>
-                <li><a href="../text-tools/index.html">Text tools</a></li>
-                <li><a href="../games/index.html">Games</a></li>
-                <li><a href="../index.html">Why Winarty</a></li>
+                <li class="gh-drop">
+                    <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+                    <div class="gh-menu">
+                <a href="../developer-tools/index.html">Developer Tools</a>
+                <a href="../file-tools/index.html">File & PDF Tools</a>
+                <a href="../crypto-tools/index.html">Crypto Tools</a>
+                <a href="../text-tools/index.html">Text & Writing Tools</a>
+                <a href="../calculators/index.html">Calculators</a>
+                <a href="../design-tools/index.html">Design Tools</a>
+                <a href="../productivity/index.html">Productivity</a>
+                <a href="../games/index.html">Games</a>
+                    </div>
+                </li>
                 <li><a class="nav-cta" href="../index.html">Browse tools</a></li>
             </ul>
         </nav>
+        <script>
+        document.querySelectorAll('#primary-menu .gh-drop').forEach(function(d){
+            var btn=d.querySelector('.gh-dropbtn');
+            btn.addEventListener('click',function(e){
+                e.stopPropagation();
+                var o=d.classList.toggle('is-open');
+                btn.setAttribute('aria-expanded',String(o));
+            });
+        });
+        document.addEventListener('click',function(e){
+            document.querySelectorAll('#primary-menu .gh-drop.is-open').forEach(function(d){
+                if(!d.contains(e.target)) d.classList.remove('is-open');
+            });
+        });
+        </script>
 
         <main>
             <section class="trust-article" aria-labelledby="page-title">

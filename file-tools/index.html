@@ -87,8 +87,44 @@ body { margin:0; background:#080b12; color:#e2e8f0; font-family:'Inter',system-u
   <div class="page">
     <header class="site-header">
       <a class="brand" href="../index.html"><span class="brand-mark">W</span><span class="brand-text"><strong>Winarty</strong><small>File &amp; PDF Tools</small></span></a>
-      <a class="back-link" href="../index.html">&larr; Back to Winarty home</a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../developer-tools/index.html">Developer Tools</a>
+            <a href="../file-tools/index.html">File & PDF Tools</a>
+            <a href="../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../text-tools/index.html">Text & Writing Tools</a>
+            <a href="../calculators/index.html">Calculators</a>
+            <a href="../design-tools/index.html">Design Tools</a>
+            <a href="../productivity/index.html">Productivity</a>
+            <a href="../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-362" aria-label="Categories">
+        <a href="../developer-tools/index.html">Developer Tools</a>
+        <a href="../file-tools/index.html">File & PDF Tools</a>
+        <a href="../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../text-tools/index.html">Text & Writing Tools</a>
+        <a href="../calculators/index.html">Calculators</a>
+        <a href="../design-tools/index.html">Design Tools</a>
+        <a href="../productivity/index.html">Productivity</a>
+        <a href="../games/index.html">Games</a>
+      </nav>
     </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-362');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="../index.html">Home</a><span class="sep">/</span><span class="current">File &amp; PDF Tools</span>
     </nav>

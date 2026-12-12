@@ -15,7 +15,7 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Winarty is a curated collection of fast, private browser tools, games, and productivity utilities.">
+    <meta name="description" content="250+ free, privacy-first web tools — PDF converters, crypto calculators, developer utilities, games and more. No sign-ups, everything runs in your browser.">
     <meta name="theme-color" content="#080b12">
     <title>Winarty | Premium Web Utilities & Games</title>
   <link rel="icon" type="image/png" href="./favicon-96x96.png" sizes="96x96" />
@@ -32,7 +32,7 @@
       "@type": "WebSite",
       "name": "Winarty",
       "url": "https://winarty.com/",
-      "description": "Winarty is a curated collection of fast, private browser tools, games, and productivity utilities."
+      "description": "250+ free, privacy-first web tools — PDF converters, crypto calculators, developer utilities, games and more. No sign-ups, everything runs in your browser."
     }
     </script>
     <style>
@@ -820,12 +820,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Winarty" />
   <meta property="og:title" content="Winarty | Premium Web Utilities &amp; Games" />
-  <meta property="og:description" content="Winarty is a curated collection of fast, private browser tools, games, and productivity utilities." />
+  <meta property="og:description" content="250+ free, privacy-first web tools — PDF converters, crypto calculators, developer utilities, games and more. No sign-ups, everything runs in your browser." />
   <meta property="og:url" content="https://winarty.com/" />
   <meta property="og:image" content="https://winarty.com/web-app-manifest-512x512.png" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Winarty | Premium Web Utilities &amp; Games" />
-  <meta name="twitter:description" content="Winarty is a curated collection of fast, private browser tools, games, and productivity utilities." />
+  <meta name="twitter:description" content="250+ free, privacy-first web tools — PDF converters, crypto calculators, developer utilities, games and more. No sign-ups, everything runs in your browser." />
   <meta name="twitter:image" content="https://winarty.com/web-app-manifest-512x512.png" />
 </head>
 <body>
@@ -842,20 +842,43 @@
                 <span></span>
             </button>
             <ul class="nav-links" id="primary-menu">
-                <li><a href="./calculators/index.html">Calculators</a></li>
-                <li><a href="./text-tools/index.html">Text tools</a></li>
-                <li><a href="./developer-tools/index.html">Dev tools</a></li>
-                <li><a href="./games/index.html">Games</a></li>
-                <li><a href="#trust">Why Winarty</a></li>
+                <li class="gh-drop">
+                    <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+                    <div class="gh-menu">
+                <a href="./developer-tools/index.html">Developer Tools</a>
+                <a href="./file-tools/index.html">File & PDF Tools</a>
+                <a href="./crypto-tools/index.html">Crypto Tools</a>
+                <a href="./text-tools/index.html">Text & Writing Tools</a>
+                <a href="./calculators/index.html">Calculators</a>
+                <a href="./design-tools/index.html">Design Tools</a>
+                <a href="./productivity/index.html">Productivity</a>
+                <a href="./games/index.html">Games</a>
+                    </div>
+                </li>
                 <li><a class="nav-cta" href="#categories">Browse tools</a></li>
             </ul>
         </nav>
+        <script>
+        document.querySelectorAll('#primary-menu .gh-drop').forEach(function(d){
+            var btn=d.querySelector('.gh-dropbtn');
+            btn.addEventListener('click',function(e){
+                e.stopPropagation();
+                var o=d.classList.toggle('is-open');
+                btn.setAttribute('aria-expanded',String(o));
+            });
+        });
+        document.addEventListener('click',function(e){
+            document.querySelectorAll('#primary-menu .gh-drop.is-open').forEach(function(d){
+                if(!d.contains(e.target)) d.classList.remove('is-open');
+            });
+        });
+        </script>
 
         <header class="hero" id="top">
             <div>
                 <div class="eyebrow"><span class="eyebrow-dot"></span>Private browser utilities</div>
-                <h1>Your free, private hub for <span class="gradient-text">web tools &amp; games.</span></h1>
-                <p class="hero-copy">70+ free browser tools, calculators, converters and games — no sign-up, no uploads, everything runs locally in your browser.</p>
+                <h1><span class="gradient-text">250+ Free, Privacy-First</span> Web Tools</h1>
+                <p class="hero-copy">PDF converters, crypto calculators, developer utilities, and more. 100% free, no sign-ups — everything runs privately in your browser.</p>
                 <div class="hero-actions">
                     <a class="button button-primary" href="#categories">Explore categories</a>
                     <a class="button button-secondary" href="#trust">Why Winarty</a>
@@ -867,8 +890,8 @@
                     <span class="live-pill"><span class="eyebrow-dot"></span>Online</span>
                 </div>
                 <div class="status-metric">
-                    <strong>70+</strong>
-                    <span>Free tools &amp; games</span>
+                    <strong>250+</strong>
+                    <span>Free tools, converters &amp; games</span>
                 </div>
                 <div class="status-metric">
                     <strong>100%</strong>
@@ -896,11 +919,11 @@
                     <a href="./developer-tools/index.html" class="tool-card cat-card">
                         <div class="tool-card-top">
                             <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">🛠️</span>
-                            <span class="tool-category">12 tools</span>
+                            <span class="tool-category">14 tools</span>
                         </div>
                         <div>
                             <h3>Developer Tools</h3>
-                            <p>JSON formatters, regex testers, encoders, generators and other utilities for developers .</p>
+                            <p>JSON formatters, regex testers, CSS unit &amp; number-base converters, chmod calculators and more.</p>
                         </div>
                         <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
                     </a>
@@ -908,11 +931,11 @@
                     <a href="./file-tools/index.html" class="tool-card cat-card">
                         <div class="tool-card-top">
                             <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">📄</span>
-                            <span class="tool-category">11 tools</span>
+                            <span class="tool-category">24 tools</span>
                         </div>
                         <div>
                             <h3>File &amp; PDF Tools</h3>
-                            <p>Compress, merge, split, convert and edit PDFs and images without uploading anything .</p>
+                            <p>Compress, merge, split, convert and edit PDFs, images, video and documents — all without uploading anything.</p>
                         </div>
                         <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
                     </a>
@@ -920,11 +943,11 @@
                     <a href="./crypto-tools/index.html" class="tool-card cat-card">
                         <div class="tool-card-top">
                             <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">₿</span>
-                            <span class="tool-category">4 tools</span>
+                            <span class="tool-category">7 tools</span>
                         </div>
                         <div>
                             <h3>Crypto Tools</h3>
-                            <p>Live cryptocurrency converters, profit calculators, DCA planners and mining estimators for the modern trader.</p>
+                            <p>Live converters, market cap, profit, DCA, leverage, tax and mining calculators for the modern trader.</p>
                         </div>
                         <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
                     </a>
@@ -932,7 +955,7 @@
                     <a href="./text-tools/index.html" class="tool-card cat-card">
                         <div class="tool-card-top">
                             <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">✍️</span>
-                            <span class="tool-category">12 tools</span>
+                            <span class="tool-category">13 tools</span>
                         </div>
                         <div>
                             <h3>Text &amp; Writing Tools</h3>
@@ -944,11 +967,11 @@
                     <a href="./calculators/index.html" class="tool-card cat-card">
                         <div class="tool-card-top">
                             <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">🧮</span>
-                            <span class="tool-category">9 tools</span>
+                            <span class="tool-category">25 tools</span>
                         </div>
                         <div>
                             <h3>Calculators</h3>
-                            <p>Loan, tip, salary, discount, inflation, compound interest and unit calculators with instant client-side math.</p>
+                            <p>Unit, Time Zone, Tire Size, Roman Numerals, Ohm's Law, percentage and more — instant client-side math.</p>
                         </div>
                         <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
                     </a>
@@ -956,11 +979,11 @@
                     <a href="./design-tools/index.html" class="tool-card cat-card">
                         <div class="tool-card-top">
                             <span class="tool-icon" aria-hidden="true" style="font-size:1.3rem;">🎨</span>
-                            <span class="tool-category">2 tools</span>
+                            <span class="tool-category">10 tools</span>
                         </div>
                         <div>
                             <h3>Design Tools</h3>
-                            <p>Color pickers, favicon generators and visual utilities for designers and front-end developers.</p>
+                            <p>Color format converter, gradient generators, favicon tools and visual utilities for designers.</p>
                         </div>
                         <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
                     </a>
@@ -984,7 +1007,7 @@
                         </div>
                         <div>
                             <h3>Games</h3>
-                            <p>Free browser games and brain teasers .</p>
+                            <p>Free browser games and brain teasers — puzzles, arcades and daily challenges.</p>
                         </div>
                         <div class="tool-card-footer"><span>Category</span><span>Browse <span aria-hidden="true">→</span></span></div>
                     </a>
@@ -1002,40 +1025,28 @@
 
                 <div class="grid-container">
 
-                    <a href="./text-tools/word-counter/index.html" class="tool-card">
+                    <a href="./file-tools/pdf-merger/index.html" class="tool-card">
                         <div class="tool-card-top">
                             <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
-                            <span class="tool-category">Text &amp; Writing Tools</span>
+                            <span class="tool-category">File & PDF Tools</span>
                         </div>
                         <div>
-                            <h3>Word Counter</h3>
-                            <p>Free word counter — fast, private, runs entirely in your browser.</p>
+                            <h3>PDF Merger</h3>
+                            <p>Merge multiple PDFs into one — free, private, runs entirely in your browser.</p>
                         </div>
-                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">></span></span></div>
                     </a>
 
                     <a href="./file-tools/image-compressor/index.html" class="tool-card">
                         <div class="tool-card-top">
                             <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
-                            <span class="tool-category">File &amp; PDF Tools</span>
+                            <span class="tool-category">File & PDF Tools</span>
                         </div>
                         <div>
                             <h3>Image Compressor</h3>
-                            <p>Free image compressor — fast, private, runs entirely in your browser.</p>
+                            <p>Compress images without losing quality — fast, private, no uploads.</p>
                         </div>
-                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">→</span></span></div>
-                    </a>
-
-                    <a href="./file-tools/image-to-text/index.html" class="tool-card">
-                        <div class="tool-card-top">
-                            <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
-                            <span class="tool-category">File &amp; PDF Tools</span>
-                        </div>
-                        <div>
-                            <h3>Image to Text (OCR)</h3>
-                            <p>Free image to text converter — extract text from images, 100% private.</p>
-                        </div>
-                        <div class="tool-card-footer"><span>Winarty</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">></span></span></div>
                     </a>
 
                     <a href="./crypto-tools/crypto-converter/index.html" class="tool-card">
@@ -1045,45 +1056,45 @@
                         </div>
                         <div>
                             <h3>Crypto Converter</h3>
-                            <p>Free crypto converter — fast, private, runs entirely in your browser.</p>
+                            <p>Convert Bitcoin, Ethereum and 100+ coins to fiat in real time.</p>
                         </div>
-                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">></span></span></div>
                     </a>
 
-                    <a href="./games/2048-game/index.html" class="tool-card">
+                    <a href="./crypto-tools/market-cap-calculator/index.html" class="tool-card">
                         <div class="tool-card-top">
                             <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
-                            <span class="tool-category">Games</span>
+                            <span class="tool-category">Crypto Tools</span>
                         </div>
                         <div>
-                            <h3>2048 Game</h3>
-                            <p>Free 2048 game — fast, private, runs entirely in your browser.</p>
+                            <h3>Market Cap Calculator</h3>
+                            <p>Calculate crypto market cap and FDV from price and supply.</p>
                         </div>
-                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">></span></span></div>
                     </a>
 
-                    <a href="./file-tools/pdf-merger/index.html" class="tool-card">
+                    <a href="./text-tools/word-counter/index.html" class="tool-card">
                         <div class="tool-card-top">
                             <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
-                            <span class="tool-category">File &amp; PDF Tools</span>
+                            <span class="tool-category">Text & Writing Tools</span>
                         </div>
                         <div>
-                            <h3>PDF Merger</h3>
-                            <p>Free pdf merger — fast, private, runs entirely in your browser.</p>
+                            <h3>Word Counter</h3>
+                            <p>Count words, characters and reading time instantly — private by design.</p>
                         </div>
-                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">></span></span></div>
                     </a>
 
-                    <a href="./games/guess-the-city/index.html" class="tool-card">
+                    <a href="./calculators/time-zone-converter/index.html" class="tool-card">
                         <div class="tool-card-top">
                             <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span>
-                            <span class="tool-category">Games</span>
+                            <span class="tool-category">Calculators</span>
                         </div>
                         <div>
-                            <h3>Guess the City</h3>
-                            <p>Free guess the city — fast, private, runs entirely in your browser.</p>
+                            <h3>Time Zone Converter</h3>
+                            <p>Convert times between world time zones instantly.</p>
                         </div>
-                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">→</span></span></div>
+                        <div class="tool-card-footer"><span>Popular</span><span>Open <span aria-hidden="true">></span></span></div>
                     </a>
                 </div>
             </section>
