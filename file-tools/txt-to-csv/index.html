@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free TXT to CSV Converter - Convert Text to Spreadsheet | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Convert plain text files to CSV format instantly in your browser. Choose your delimiter — comma, tab, semicolon, or space. 100% free and private." />
+  <link rel="canonical" href="https://winarty.com/file-tools/txt-to-csv/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty TXT to CSV Converter",
+    "url": "https://winarty.com/file-tools/txt-to-csv/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Convert plain text files to CSV format instantly in your browser. Choose your delimiter — comma, tab, semicolon, or space. 100% free and private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I convert a TXT file to CSV?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Paste your text into the box or drop a .txt file, choose the delimiter your data uses (comma, tab, semicolon, or space), and click Convert to CSV. The tool splits each line into columns and outputs a properly escaped CSV file you can open in Excel or Google Sheets." }
+      },
+      {
+        "@type": "Question",
+        "name": "Which delimiter should I choose?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Match whatever separates your columns in the original text: commas for CSV-like data, tabs for data copied from spreadsheets, semicolons for European locale exports, or spaces for fixed-width logs. If columns contain the delimiter character itself, the converter quotes those fields automatically." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my data uploaded to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No — never. The conversion runs entirely in your browser with plain JavaScript. Your text never leaves your device, so it's safe for logs, exports, and any sensitive data." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "File & PDF Tools", "item": "https://winarty.com/file-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "TXT to CSV", "item": "https://winarty.com/file-tools/txt-to-csv/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>TXT to CSV</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; File Tools</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <span class="sep">/</span>
+        <span class="current">TXT to CSV</span>
+      </nav>
+
+      <h1 class="page-title">TXT to CSV Converter</h1>
+      <p class="page-subtitle">Turn plain text into clean CSV spreadsheets — pick your delimiter, convert, and download. Free and 100% private.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" id="tool-card" aria-label="TXT to CSV converter">
+
+        <label class="result-label" for="txt-input">Your text <span class="field-optional">(paste or drop a .txt file anywhere on this card)</span></label>
+        <textarea id="txt-input" class="text-area txt-input" placeholder="Paste your text here — one row per line, columns separated by your chosen delimiter…" spellcheck="false"></textarea>
+
+        <div class="conv-row">
+          <div class="conv-field">
+            <label class="field-label" for="delimiter-select">Delimiter</label>
+            <select id="delimiter-select" class="delimiter-select">
+              <option value=",">Comma (,)</option>
+              <option value="\t">Tab</option>
+              <option value=";">Semicolon (;)</option>
+              <option value=" ">Space</option>
+            </select>
+          </div>
+          <div class="conv-field conv-field-file">
+            <label class="field-label">Or load a file</label>
+            <button type="button" id="load-file-btn" class="btn btn-secondary">Choose .txt file</button>
+            <input type="file" id="file-input" accept=".txt,text/plain" hidden />
+          </div>
+        </div>
+
+        <div class="tool-actions">
+          <button id="convert-btn" class="btn btn-primary" type="button" disabled>Convert to CSV</button>
+          <button id="clear-btn" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+        <p class="convert-status" id="convert-status"></p>
+
+        <div id="output-wrap" hidden>
+          <label class="result-label" for="csv-output">CSV output</label>
+          <textarea id="csv-output" class="text-area csv-output" readonly spellcheck="false"></textarea>
+          <div class="tool-actions">
+            <button id="copy-btn" class="btn btn-secondary" type="button">Copy CSV</button>
+            <button id="download-btn" class="btn btn-primary" type="button">Download CSV</button>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About TXT to CSV conversion">
+        <h2>Why convert TXT to CSV?</h2>
+        <p>Plain text files are everywhere — log exports, data dumps, clipboard contents, legacy system output — but spreadsheets can't work with them directly. CSV (Comma-Separated Values) is the universal format that Excel, Google Sheets, Numbers, and every data tool understands. This converter bridges the gap: it reads your text line by line, splits each line on the delimiter you choose, and emits standards-compliant CSV with proper quoting for fields that contain commas or quotes.</p>
+        <p>Unlike online converters that upload your data to a server, everything here happens in your browser with vanilla JavaScript — no libraries, no network calls, no waiting. Whether you're cleaning up a server log, importing data into Excel, or prepping a dataset for analysis, your text stays exactly where it belongs: on your device.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I convert a TXT file to CSV?</h3>
+        <p>Paste your text into the box or drop a .txt file, choose the delimiter your data uses (comma, tab, semicolon, or space), and click Convert to CSV. The tool splits each line into columns and outputs a properly escaped CSV file you can open in Excel or Google Sheets.</p>
+        <h3>Which delimiter should I choose?</h3>
+        <p>Match whatever separates your columns in the original text: commas for CSV-like data, tabs for data copied from spreadsheets, semicolons for European locale exports, or spaces for fixed-width logs. If columns contain the delimiter character itself, the converter quotes those fields automatically.</p>
+        <h3>Is my data uploaded to a server?</h3>
+        <p>No — never. The conversion runs entirely in your browser with plain JavaScript. Your text never leaves your device, so it's safe for logs, exports, and any sensitive data.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+        <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+            'key' : 'b76668dfa47f54dfa134580d5c51658d',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">All File Tools</a></li>
+      <li><a href="../pdf-table-to-csv/index.html">PDF Table to CSV</a></li>
+      <li><a href="../../developer-tools/base64-encoder/index.html">Base64 Encoder</a></li>
+      <li><a href="../image-to-text/index.html">Image to Text (OCR)</a></li>
+      <li><a href="../pdf-to-markdown/index.html">PDF to Markdown</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

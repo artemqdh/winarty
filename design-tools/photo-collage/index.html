@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Photo Collage Maker - Create Grid Collages Online | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Create beautiful photo collages instantly in your browser. Choose from multiple grid layouts and download your collage for free. No watermarks or sign-ups." />
+  <link rel="canonical" href="https://winarty.com/design-tools/photo-collage/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Photo Collage Maker",
+    "url": "https://winarty.com/design-tools/photo-collage/",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any",
+    "description": "Create beautiful photo collages instantly in your browser. Choose from multiple grid layouts and download your collage for free. No watermarks or sign-ups.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Will my photos be stretched to fit the grid?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Each photo uses a 'cover' fit — it scales proportionally to completely fill its cell and center-crops any overflow. Aspect ratio is always preserved." }
+      },
+      {
+        "@type": "Question",
+        "name": "What resolution is the collage downloaded at?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The canvas renders at 1080×1080 pixels — large enough for Instagram posts, Facebook shares, and prints up to about 4×6 inches at 300 DPI. The output is a high-quality JPEG." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do my photos get uploaded to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Never. All images are drawn onto a canvas inside your browser. Nothing is uploaded — no watermarks, no file size limits, and your photos stay private." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Design Tools", "item": "https://winarty.com/design-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Photo Collage Maker", "item": "https://winarty.com/design-tools/photo-collage/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Collage Studio</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Design Tools</a>
+        <span class="sep">/</span>
+        <span class="current">Photo Collage Maker</span>
+      </nav>
+<h1 class="page-title">Photo Collage Maker</h1>
+      <p class="page-subtitle">Arrange up to 4 photos in clean grid layouts — control the gaps, preview live, download a 1080×1080 JPEG.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="Photo collage maker">
+
+        <div class="drop-zone" id="drop-zone" role="button" tabindex="0" aria-label="Upload images">
+          <strong>Drop up to 4 images here</strong> or click to browse<br>
+          <small>JPG or PNG — processed locally in your browser, never uploaded</small>
+          <input type="file" id="file-input" accept="image/jpeg,image/png" multiple hidden />
+        </div>
+
+        <div id="thumbs-row" class="thumbs-row" hidden></div>
+
+        <div id="tool-body" hidden>
+
+          <div class="controls-row">
+            <div class="field" style="flex:1; min-width:0;">
+              <label class="field-label" for="layout-select">Layout</label>
+              <select id="layout-select" class="text-input">
+                <option value="2x2" selected>2×2 Grid — 4 images</option>
+                <option value="2x1">2×1 Grid — side by side</option>
+                <option value="1x2">1×2 Grid — top &amp; bottom</option>
+                <option value="3x1">3×1 Grid — 3 columns</option>
+              </select>
+            </div>
+            <div class="field" style="flex:1; min-width:0;">
+              <label class="field-label" for="gap-slider">Padding / Gap: <span id="gap-value">12</span>px</label>
+              <input id="gap-slider" type="range" min="0" max="50" value="12" style="width:100%; accent-color:#06b6d4;" />
+            </div>
+          </div>
+
+          <div class="preview-box collage-preview">
+            <canvas id="collage-canvas"></canvas>
+          </div>
+
+          <div class="tool-actions" style="margin-top:16px;">
+            <button id="btn-download" class="btn btn-primary" type="button">Download Collage</button>
+            <button id="btn-clear" class="btn btn-secondary" type="button">Clear</button>
+          </div>
+
+          <p class="tool-status" id="status" role="status"></p>
+        </div>
+
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About photo collages">
+        <h2>Why grid collages dominate social feeds</h2>
+        <p>A photo collage packs multiple moments into a single post — perfect for Instagram carousels' little sibling, before-and-after reveals, event recaps, or just showing off a great camera roll. Grid layouts work because they're instantly readable: the eye processes a 2×2 or 3×1 arrangement in a fraction of a second, and each cell gets equal visual weight. That's why this format is everywhere from Instagram grids to Pinterest pins to Facebook albums.</p>
+        <p>The secret to a professional-looking collage is <strong>consistent spacing and uncropped faces</strong>. This maker renders at a true 1080×1080 — Instagram's native square format — so your collage fills the feed perfectly with no letterboxing. Every photo is cover-fitted into its cell (scaled proportionally, never stretched), the gap slider controls the padding between cells, and empty slots show a clean dark placeholder so you can see exactly how the final layout will look. Everything happens on a canvas in your browser — no uploads, no watermarks, just a clean JPEG download.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>Will my photos be stretched to fit the grid?</h3>
+        <p>No. Each photo uses a 'cover' fit — it scales proportionally to completely fill its cell and center-crops any overflow. Aspect ratio is always preserved.</p>
+        <h3>What resolution is the collage downloaded at?</h3>
+        <p>The canvas renders at 1080×1080 pixels — large enough for Instagram posts, Facebook shares, and prints up to about 4×6 inches at 300 DPI. The output is a high-quality JPEG.</p>
+        <h3>Do my photos get uploaded to a server?</h3>
+        <p>Never. All images are drawn onto a canvas inside your browser. Nothing is uploaded — no watermarks, no file size limits, and your photos stay private.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../meme-generator/index.html">Meme Generator</a></li>
+      <li><a href="../social-media-resizer/index.html">Social Media Resizer</a></li>
+      <li><a href="../exif-viewer/index.html">EXIF Viewer &amp; Remover</a></li>
+      <li><a href="../../text-tools/word-counter/index.html">Word Counter</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+          <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

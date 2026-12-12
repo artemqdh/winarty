@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roman Numeral Converter - Number to Roman & Back | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Convert numbers to Roman numerals and Roman numerals back to numbers instantly. Supports 1-3999. Free, private, no sign-up." />
+  <link rel="canonical" href="https://winarty.com/calculators/roman-numeral-converter/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Roman Numeral Converter",
+    "url": "https://winarty.com/calculators/roman-numeral-converter/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Convert numbers to Roman numerals and Roman numerals back to numbers instantly. Supports 1-3999. Free, private, no sign-up.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do you write numbers in Roman numerals?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Roman numerals use seven letters: I=1, V=5, X=10, L=50, C=100, D=500, M=1000. Numbers are built by combining symbols, with a subtractive rule for 4 and 9 (IV=4, IX=9, XL=40, XC=90, CD=400, CM=900). This converter supports 1 to 3999." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the largest number in Roman numerals?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The classical system tops out at 3999 = MMMCMXCIX. Larger numbers would require extra symbols (like vinculum bars for thousands) that aren't part of the standard system this calculator uses." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do some numbers use subtraction in Roman numerals?",
+        "acceptedAnswer": { "@type": "Answer", "text": "To keep numerals short and consistent. Instead of writing IIII for 4 or VIIII for 9, Romans wrote IV and IX — a smaller symbol before a larger one means subtract. The same rule produces XL (40), XC (90), CD (400) and CM (900)." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Roman Numeral Converter", "item": "https://winarty.com/calculators/roman-numeral-converter/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Roman Numeral Converter</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Calculators</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <span class="current">Roman Numeral Converter</span>
+      </nav>
+
+      <h1 class="page-title">Roman Numeral Converter</h1>
+      <p class="page-subtitle">Type a number or a Roman numeral — the other field updates live.</p>
+
+      <!-- ===== Converter ===== -->
+      <section class="card tool-card" aria-label="Roman numeral converter">
+
+        <div class="rn-grid">
+          <div>
+            <label class="result-label" for="rn-number">Number (1–3999)</label>
+            <input id="rn-number" class="text-input" type="text" inputmode="numeric" placeholder="e.g. 2026" aria-label="Number to convert" />
+          </div>
+          <div>
+            <label class="result-label" for="rn-roman">Roman Numeral</label>
+            <input id="rn-roman" class="text-input" type="text" placeholder="e.g. MMXXVI" aria-label="Roman numeral to convert" />
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="rn-clear" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+        <div class="vr-output-grid" id="rn-results" hidden>
+          <div class="vr-card vr-card--accent">
+            <div class="vr-card-label">Result</div>
+            <div class="vr-card-value" id="rn-result">—</div>
+            <div class="vr-card-sub" id="rn-result-sub"></div>
+          </div>
+          <div class="vr-card" id="rn-breakdown-card">
+            <div class="vr-card-label">Breakdown</div>
+            <div class="vr-card-value" id="rn-breakdown" style="font-size:1rem;">—</div>
+            <div class="vr-card-sub">additive/subtractive parts</div>
+          </div>
+        </div>
+
+        <p class="tool-status" id="rn-status" role="status"></p>
+      </section>
+
+      <!-- ===== Common conversions ===== -->
+      <section class="card market-card" aria-label="Common conversions">
+        <h2>Popular conversions</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="./2026-in-roman-numerals/index.html">2026 = MMXXVI</a>
+          <a class="uc-link" href="./2025-in-roman-numerals/index.html">2025 = MMXXV</a>
+          <a class="uc-link" href="./2024-in-roman-numerals/index.html">2024 = MMXXIV</a>
+          <a class="uc-link" href="./1999-in-roman-numerals/index.html">1999 = MCMXCIX</a>
+          <a class="uc-link" href="./1984-in-roman-numerals/index.html">1984 = MCMLXXXIV</a>
+          <a class="uc-link" href="./50-in-roman-numerals/index.html">50 = L</a>
+          <a class="uc-link" href="./100-in-roman-numerals/index.html">100 = C</a>
+          <a class="uc-link" href="./40-in-roman-numerals/index.html">40 = XL</a>
+          <a class="uc-link" href="./10-in-roman-numerals/index.html">10 = X</a>
+          <a class="uc-link" href="./9-in-roman-numerals/index.html">9 = IX</a>
+        </div>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About Roman numerals">
+        <h2>How Roman numerals work</h2>
+        <p>Roman numerals use seven letters — I (1), V (5), X (10), L (50), C (100), D (500), M (1000) — combined additively, with a subtractive shortcut: a smaller symbol before a larger one means subtract, so IV = 4, IX = 9, XL = 40, XC = 90, CD = 400 and CM = 900. The system has no zero and tops out at 3999 in the classical form.</p>
+        <p>This converter works both directions with live sync — type 2026 and you get MMXXVI instantly; type MMXXVI and it resolves back to 2026. It's perfect for copyright years, book chapter numbering, clock faces, tattoo designs and anyone deciphering dates on buildings and monuments. Invalid input like "IIII" or numbers above 3999 get clear error messages.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do you write numbers in Roman numerals?</h3>
+        <p>Roman numerals use seven letters: I=1, V=5, X=10, L=50, C=100, D=500, M=1000. Numbers are built by combining symbols, with a subtractive rule for 4 and 9 (IV=4, IX=9, XL=40, XC=90, CD=400, CM=900). This converter supports 1 to 3999.</p>
+        <h3>What is the largest number in Roman numerals?</h3>
+        <p>The classical system tops out at 3999 = MMMCMXCIX. Larger numbers would require extra symbols (like vinculum bars for thousands) that aren't part of the standard system this calculator uses.</p>
+        <h3>Why do some numbers use subtraction in Roman numerals?</h3>
+        <p>To keep numerals short and consistent. Instead of writing IIII for 4 or VIIII for 9, Romans wrote IV and IX — a smaller symbol before a larger one means subtract. The same rule produces XL (40), XC (90), CD (400) and CM (900).</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../resistor-color-code/index.html">Resistor Color Code</a></li>
+      <li><a href="../ohms-law-calculator/index.html">Ohm's Law Calculator</a></li>
+      <li><a href="../unit-converter/index.html">Unit Converter</a></li>
+      <li><a href="../number-to-words/index.html">Number to Words</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../index.html">Calculators</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

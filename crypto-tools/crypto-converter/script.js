@@ -292,6 +292,13 @@ function init() {
     });
   });
 
+  document.querySelectorAll('.amount-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      amountInput.value = chip.dataset.amount;
+      updateConversion();
+    });
+  });
+
   updateConversion();
   renderTicker();
 

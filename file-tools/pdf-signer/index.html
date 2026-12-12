@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free PDF Signer - Sign PDF Documents Online | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Sign PDF documents online for free — draw your signature or type your name and stamp it onto any page. 100% private, no uploads, no sign-up." />
+  <link rel="canonical" href="https://winarty.com/file-tools/pdf-signer/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty PDF Signer",
+    "url": "https://winarty.com/file-tools/pdf-signer/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Sign PDF documents online for free — draw your signature or type your name and stamp it onto any page. 100% private, no uploads, no sign-up.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is my PDF uploaded to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No — never. Your PDF is loaded and modified entirely inside your browser using the pdf-lib JavaScript library, and your signature is drawn on a local canvas. Nothing is transmitted, stored, or logged anywhere." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I sign a PDF on my phone?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The signature pad supports touch input, so you can draw your signature with your finger on mobile devices, or switch to the type-a-name mode which works on any screen." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the signature have legal validity?",
+        "acceptedAnswer": { "@type": "Answer", "text": "This tool produces a standard PDF with your signature image embedded — visually identical to what most e-signature tools generate for simple documents. For contracts or documents requiring certified digital signatures or audit trails, use a dedicated e-signature service." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "File & PDF Tools", "item": "https://winarty.com/file-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "PDF Signer", "item": "https://winarty.com/file-tools/pdf-signer/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Great+Vibes&family=Dancing+Script:wght@500;700&family=Pacifico&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>PDF Signer</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; File Tools</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <span class="sep">/</span>
+        <span class="current">PDF Signer</span>
+      </nav>
+
+      <h1 class="page-title">PDF Signer</h1>
+      <p class="page-subtitle">Sign any PDF document — draw your signature or type your name, pick a page, and download the signed file. Free, private, no uploads.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="PDF signer">
+
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Add a PDF — click or drag and drop">
+          <div class="dropzone-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <path d="M14 2v6h6"/>
+              <path d="M8 13h8M8 17h5"/>
+            </svg>
+          </div>
+          <p class="dropzone-text">Drop your PDF here or <strong>click to browse</strong></p>
+          <p class="dropzone-hint">PDF files only &middot; processed locally on your device</p>
+          <input id="file-input" type="file" accept=".pdf,application/pdf" hidden />
+        </div>
+
+        <div id="file-info" class="file-info">
+          <span class="file-name" id="file-name"></span>
+          <span class="file-meta" id="file-meta"></span>
+        </div>
+
+        <!-- Signature area (enabled after PDF loads) -->
+        <div id="sign-section" hidden>
+
+          <div class="sig-tabs" role="tablist">
+            <button type="button" class="sig-tab active" id="tab-draw" role="tab" aria-selected="true">Draw signature</button>
+            <button type="button" class="sig-tab" id="tab-type" role="tab" aria-selected="false">Type name</button>
+          </div>
+
+          <div id="draw-pane">
+            <canvas id="sig-canvas" class="sig-canvas" width="640" height="200"></canvas>
+            <p class="sig-hint">Sign with your mouse, finger, or stylus</p>
+          </div>
+
+          <div id="type-pane" hidden>
+            <input type="text" id="name-input" class="sig-name-input" placeholder="Type your full name" maxlength="60" autocomplete="name" />
+            <select id="font-select" class="sig-font-select" aria-label="Signature font">
+              <option value="'Great Vibes', cursive">Great Vibes</option>
+              <option value="'Dancing Script', cursive">Dancing Script</option>
+              <option value="'Pacifico', cursive">Pacifico</option>
+              <option value="'Snell Roundhand', 'Brush Script MT', cursive">Classic Script</option>
+            </select>
+            <div class="sig-type-preview" id="type-preview" aria-hidden="true"></div>
+          </div>
+
+          <div class="sig-controls">
+            <button type="button" id="clear-sig-btn" class="btn btn-secondary">Clear Signature</button>
+          </div>
+
+          <div class="field" style="margin-top:14px;">
+            <label class="field-label" for="page-select">Sign on page</label>
+            <select id="page-select" class="sig-page-select"></select>
+            <p class="meta-line" style="font-size:0.75rem;color:#64748b;margin-top:6px;">The signature is placed in the bottom-right corner of the selected page.</p>
+          </div>
+
+          <div class="tool-actions">
+            <button id="sign-btn" class="btn btn-primary" type="button">Sign &amp; Download PDF</button>
+          </div>
+
+          <div class="progress-bar" id="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+          <div class="progress-label" id="progress-label"></div>
+          <p class="convert-status" id="convert-status"></p>
+
+        </div>
+
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About PDF signing">
+        <h2>How the Winarty PDF Signer works</h2>
+        <p>Signing a PDF shouldn't require an account, a subscription, or uploading your document to a stranger's server. This tool loads your PDF directly in your browser with Mozilla's pdf.js engine, lets you draw a signature on a pressure-sensitive canvas (or type your name in a cursive font), and stamps it onto whichever page you choose using pdf-lib — all without a single byte leaving your device.</p>
+        <p>The signature pad works with mouse, touch, and stylus input, and includes velocity-based stroke smoothing so signatures look natural rather than jagged. Typed signatures render at high resolution with real cursive fonts. The final PDF is rebuilt client-side and downloads immediately — your original file is never modified or stored anywhere.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>Is my PDF uploaded to a server?</h3>
+        <p>No — never. Your PDF is loaded and modified entirely inside your browser using the pdf-lib JavaScript library, and your signature is drawn on a local canvas. Nothing is transmitted, stored, or logged anywhere.</p>
+        <h3>Can I sign a PDF on my phone?</h3>
+        <p>Yes. The signature pad supports touch input, so you can draw your signature with your finger on mobile devices, or switch to the type-a-name mode which works on any screen.</p>
+        <h3>Does the signature have legal validity?</h3>
+        <p>This tool produces a standard PDF with your signature image embedded — visually identical to what most e-signature tools generate for simple documents. For contracts or documents requiring certified digital signatures or audit trails, use a dedicated e-signature service.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+        <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+            'key' : 'b76668dfa47f54dfa134580d5c51658d',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">All File Tools</a></li>
+      <li><a href="../pdf-table-to-csv/index.html">PDF Table to CSV</a></li>
+      <li><a href="../pdf-compressor/index.html">PDF Compressor</a></li>
+      <li><a href="../pdf-merger/index.html">PDF Merger</a></li>
+      <li><a href="../pdf-to-word/index.html">PDF to Word</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/signature_pad@4.1.7/dist/signature_pad.umd.min.js"></script>
+  <script src="script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

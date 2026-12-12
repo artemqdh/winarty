@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free JST to EST Time Converter - Exact Conversion | Winarty</title>
+  <link rel="icon" type="image/png" href="../../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg" />
+  <link rel="shortcut icon" href="../../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../../site.webmanifest" />
+  <meta name="description" content="Convert JST to EST instantly. See the exact time difference (14 hours behind (crosses the date line)), a conversion table, and daylight saving notes. Free, private, no sign-up." />
+  <link rel="canonical" href="https://winarty.com/calculators/time-zone-converter/jst-to-est/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty JST to EST Time Converter",
+    "url": "https://winarty.com/calculators/time-zone-converter/jst-to-est/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Convert JST to EST instantly. See the exact time difference (14 hours behind (crosses the date line)), a conversion table, and daylight saving notes. Free, private, no sign-up.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{"@type":"Question","name":"What is JST in EST?","acceptedAnswer":{"@type":"Answer","text":"Subtract 14 hours: 9:00 AM JST is 7:00 PM EST the previous day."}},{"@type":"Question","name":"Why does JST to EST cross to the previous day?","acceptedAnswer":{"@type":"Answer","text":"The zones are 14 hours apart — more than half a day — so almost every conversion wraps past midnight."}},{"@type":"Question","name":"Does Japan observe daylight saving time?","acceptedAnswer":{"@type":"Answer","text":"No — Japan has not observed DST since 1951, so JST stays at UTC+9 year-round. Only the US side of the pair changes."}}]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Time Zone Converter", "item": "https://winarty.com/calculators/time-zone-converter/" },
+      { "@type": "ListItem", "position": 4, "name": "JST to EST", "item": "https://winarty.com/calculators/time-zone-converter/jst-to-est/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>JST to EST</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Calculators</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Time Zone Converter</a>
+        <span class="sep">/</span>
+        <span class="current">JST to EST</span>
+      </nav>
+
+      <h1 class="page-title">JST to EST Converter</h1>
+      <p class="page-subtitle">Convert Japan Standard Time (JST) to Eastern Standard Time (EST) — pick a date and time, get the exact result instantly.</p>
+
+      <!-- ===== Converter ===== -->
+      <section class="card tool-card" aria-label="JST to EST Converter">
+
+        <div class="tz-grid">
+          <div>
+            <label class="result-label" for="dt-input">Date &amp; Time</label>
+            <input id="dt-input" class="text-input" type="datetime-local" aria-label="Date and time to convert" />
+          </div>
+          <div>
+            <label class="result-label" for="from-zone">From Time Zone</label>
+            <select id="from-zone" class="text-input" aria-label="From time zone"></select>
+          </div>
+          <div>
+            <label class="result-label" for="to-zone">To Time Zone</label>
+            <select id="to-zone" class="text-input" aria-label="To time zone"></select>
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="convert-btn" class="btn btn-primary" type="button">Convert Time</button>
+          <button id="swap-btn" class="btn btn-secondary" type="button">⇄ Swap Zones</button>
+        </div>
+
+        <div id="tz-result" class="tz-result" hidden>
+          <div class="tz-result-main">
+            <span id="res-from"></span>
+            <span class="tz-result-arrow">→</span>
+            <span id="res-to"></span>
+          </div>
+          <div class="tz-result-sub" id="res-sub"></div>
+        </div>
+
+        <p class="tool-status" id="status" role="status"></p>
+      </section>
+
+      <!-- ===== Conversion table ===== -->
+      <section class="card market-card" aria-label="JST to EST conversion table">
+        <h2>JST to EST conversion table</h2>
+        <p class="conv-table-note">The EST time is 14 hours behind (crosses the date line) of JST. Times marked with a day note cross midnight.</p>
+        <table class="conv-table">
+          <thead><tr><th>JST time</th><th>EST time</th></tr></thead>
+          <tbody>
+          <tr><td>12:00 AM JST</td><td>10:00 AM EST <span class="day-note">(−1 day)</span></td></tr>
+          <tr><td>6:00 AM JST</td><td>4:00 PM EST <span class="day-note">(−1 day)</span></td></tr>
+          <tr><td>9:00 AM JST</td><td>7:00 PM EST <span class="day-note">(−1 day)</span></td></tr>
+          <tr><td>12:00 PM JST</td><td>10:00 PM EST <span class="day-note">(−1 day)</span></td></tr>
+          <tr><td>3:00 PM JST</td><td>1:00 AM EST</td></tr>
+          <tr><td>6:00 PM JST</td><td>4:00 AM EST</td></tr>
+          <tr><td>9:00 PM JST</td><td>7:00 AM EST</td></tr>
+          <tr><td>11:30 PM JST</td><td>9:30 AM EST</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About JST to EST conversion">
+        <h2>Understanding JST and EST</h2>
+        <p>JST (UTC+9) is the second time zone east of the international date line, and EST (UTC−5) sits on the opposite side of the Pacific — a 14-hour gap that is the largest between any two major business hubs on Earth. Because the difference exceeds 12 hours, converting JST to EST almost always crosses midnight: 9:00 AM in Tokyo is 7:00 PM the *previous* day in New York.</p>
+        <p>Japan famously does not observe daylight saving, which makes JST beautifully stable — but the US does, so the real gap fluctuates between 13 and 14 hours through the year. The narrow but reliable overlap for Japan–US East Coast collaboration is roughly 10:00 PM–1:00 AM JST, landing at 8:00–11:00 AM EST. When the date flips, always double-check which day you are actually scheduling.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is JST in EST?</h3>
+        <p>Subtract 14 hours: 9:00 AM JST is 7:00 PM EST the previous day.</p>
+        <h3>Why does JST to EST cross to the previous day?</h3>
+        <p>The zones are 14 hours apart — more than half a day — so almost every conversion wraps past midnight.</p>
+        <h3>Does Japan observe daylight saving time?</h3>
+        <p>No — Japan has not observed DST since 1951, so JST stays at UTC+9 year-round. Only the US side of the pair changes.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">Time Zone Converter</a></li>
+      <li><a href="../../unit-converter/index.html">Unit Converter</a></li>
+      <li><a href="../../age-calculator/index.html">Age Calculator</a></li>
+      <li><a href="../../compound-interest-calculator/index.html">Compound Interest Calculator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../../games/index.html">Games</a>
+        <a href="../../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../../text-tools/index.html">Text Tools</a>
+        <a href="../../index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../../blog/index.html">Blog</a>
+        <a href="../../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../../about/index.html">About Us</a>
+        <a href="../../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../../about/index.html">About</a>
+        <a href="../../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script>window.TZ_FROM = 'JST'; window.TZ_TO = 'EST';</script>
+  <script src="../script.js"></script>
+  <script>
+  (function () {
+    document.getElementById('convert-btn').click();
+  })();
+  </script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

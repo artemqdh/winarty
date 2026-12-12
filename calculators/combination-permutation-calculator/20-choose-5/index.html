@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free 20 Choose 5 Calculator (20C5) - Combinations &amp; Permutations | Winarty</title>
+  <link rel="icon" type="image/png" href="../../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg" />
+  <link rel="shortcut icon" href="../../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../../site.webmanifest" />
+  <meta name="description" content="Calculate 20 choose 5 (20C5 = 15,504) and 20P5 = 1,860,480 instantly. See the formula, a full r-value table, and probability context. Free." />
+  <link rel="canonical" href="https://winarty.com/calculators/combination-permutation-calculator/20-choose-5/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty 20 Choose 5 Calculator",
+    "url": "https://winarty.com/calculators/combination-permutation-calculator/20-choose-5/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Calculate 20 choose 5 (20C5 = 15,504) and 20P5 = 1,860,480 instantly. See the formula, a full r-value table, and probability context. Free.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{"@type":"Question","name":"What is 20 choose 5?","acceptedAnswer":{"@type":"Answer","text":"20C5 counts the ways to choose 5 items from 20 when order does not matter — there are 15,504 such combinations. Real-world example: Lottery-style draws — picking 5 numbers from 20."}},{"@type":"Question","name":"How do you calculate 20C5?","acceptedAnswer":{"@type":"Answer","text":"Use the formula 20! / (5! × (20−5)!) = 15,504. The calculator on this page computes it instantly and also shows the permutation 20P5 = 1,860,480."}},{"@type":"Question","name":"What is 20P5?","acceptedAnswer":{"@type":"Answer","text":"20P5 counts ordered arrangements — 1,860,480 ways to pick and arrange 5 items from 20. It equals 20C5 × 5! because each combination has 120 orderings."}}]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Combination & Permutation Calculator", "item": "https://winarty.com/calculators/combination-permutation-calculator/" },
+      { "@type": "ListItem", "position": 4, "name": "20 Choose 5", "item": "https://winarty.com/calculators/combination-permutation-calculator/20-choose-5/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="../../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>20 Choose 5</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Calculators</a>
+      </div>
+    </header>
+
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Combination Calculator</a>
+        <span class="sep">/</span>
+        <span class="current">20 Choose 5</span>
+      </nav>
+      <h1 class="page-title">20 Choose 5 Calculator (20C5)</h1>
+      <p class="page-subtitle">20C5 = 15,504 combinations · 20P5 = 1,860,480 permutations</p>
+
+      <section class="card tool-card" aria-label="20 Choose 5 Calculator (20C5)">
+
+        <div class="tz-grid">
+          <div>
+            <label class="result-label" for="cp-n">n (Total Items)</label>
+            <input id="cp-n" class="text-input" type="number" min="0" step="1" value="5" aria-label="Total items n" />
+          </div>
+          <div>
+            <label class="result-label" for="cp-r">r (Items Chosen)</label>
+            <input id="cp-r" class="text-input" type="number" min="0" step="1" value="2" aria-label="Items chosen r" />
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="cp-btn" class="btn btn-primary" type="button">Calculate</button>
+          <button id="cp-clear" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+        <div class="vr-output-grid" id="cp-results" hidden>
+          <div class="vr-card">
+            <div class="vr-card-label">Combinations (nCr)</div>
+            <div class="vr-card-value" id="cp-ncr">—</div>
+            <div class="vr-card-sub" id="cp-ncr-detail"></div>
+          </div>
+          <div class="vr-card vr-card--accent">
+            <div class="vr-card-label">Permutations (nPr)</div>
+            <div class="vr-card-value" id="cp-npr">—</div>
+            <div class="vr-card-sub" id="cp-npr-detail"></div>
+          </div>
+          <div class="vr-card vr-card--wide">
+            <div class="vr-card-label">Formula</div>
+            <div class="vr-formula" id="cp-formula"></div>
+          </div>
+        </div>
+
+        <p class="tool-status" id="cp-status" role="status"></p>
+      </section>
+
+      <section class="card market-card" aria-label="All r values for n = 20">
+        <h2>20C(r) and 20P(r) for every r</h2>
+        <table class="conv-table">
+          <thead><tr><th>r</th><th>20Cr (Combinations)</th><th>20Pr (Permutations)</th></tr></thead>
+          <tbody>
+          <tr><td>0</td><td>1</td><td>1</td></tr>
+          <tr><td>1</td><td>20</td><td>20</td></tr>
+          <tr><td>2</td><td>190</td><td>380</td></tr>
+          <tr><td>3</td><td>1,140</td><td>6,840</td></tr>
+          <tr><td>4</td><td>4,845</td><td>116,280</td></tr>
+          <tr><td>5</td><td>15,504</td><td>1,860,480</td></tr>
+          <tr><td>6</td><td>38,760</td><td>27,907,200</td></tr>
+          <tr><td>7</td><td>77,520</td><td>390,700,800</td></tr>
+          <tr><td>8</td><td>125,970</td><td>5,079,110,400</td></tr>
+          <tr><td>9</td><td>167,960</td><td>60,949,324,800</td></tr>
+          <tr><td>10</td><td>184,756</td><td>670,442,572,800</td></tr>
+          <tr><td>11</td><td>167,960</td><td>6,704,425,728,000</td></tr>
+          <tr><td>12</td><td>125,970</td><td>60,339,831,552,000</td></tr>
+          <tr><td>13</td><td>77,520</td><td>482,718,652,416,000</td></tr>
+          <tr><td>14</td><td>38,760</td><td>3,379,030,566,912,000</td></tr>
+          <tr><td>15</td><td>15,504</td><td>20,274,183,401,472,000</td></tr>
+          <tr><td>16</td><td>4,845</td><td>101,370,917,007,360,000</td></tr>
+          <tr><td>17</td><td>1,140</td><td>405,483,668,029,440,000</td></tr>
+          <tr><td>18</td><td>190</td><td>1,216,451,004,088,320,000</td></tr>
+          <tr><td>19</td><td>20</td><td>2,432,902,008,176,640,000</td></tr>
+          <tr><td>20</td><td>1</td><td>2,432,902,008,176,640,000</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card market-card" aria-label="About 20 choose 5">
+        <h2>What does 20 choose 5 mean?</h2>
+        <p>20 choose 5 — written 20C5 or "20 choose 5" — asks: how many ways can you pick 5 items from a set of 20 when the order does not matter? The answer is 15,504. Think of it as Lottery-style draws — picking 5 numbers from 20: every distinct group of 5 counts once, no matter the sequence you picked them in.</p>
+        <p>The calculation uses the combination formula 20! ÷ (5! × (20−5)!). The numerator counts every possible ordering of all 20 items; dividing by 5! removes duplicate orderings within each chosen group, and dividing by (20−5)! removes orderings of the items left behind. If order *did* matter, the answer would be the permutation 20P5 = 1,860,480 — exactly 5! (120) times larger. The table below shows every r value for n = 20 so you can compare.</p>
+      </section>
+
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is 20 choose 5?</h3>
+        <p>20C5 counts the ways to choose 5 items from 20 when order does not matter — there are 15,504 such combinations. Real-world example: Lottery-style draws — picking 5 numbers from 20.</p>
+        <h3>How do you calculate 20C5?</h3>
+        <p>Use the formula 20! / (5! × (20−5)!) = 15,504. The calculator on this page computes it instantly and also shows the permutation 20P5 = 1,860,480.</p>
+        <h3>What is 20P5?</h3>
+        <p>20P5 counts ordered arrangements — 1,860,480 ways to pick and arrange 5 items from 20. It equals 20C5 × 5! because each combination has 120 orderings.</p>
+      </section>
+
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+    </main>
+  </div>
+
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">Combination Calculator</a></li>
+      <li><a href="../../percentage-calculator/index.html">Percentage Calculator</a></li>
+      <li><a href="../../statistics-calculator/index.html">Statistics Calculator</a></li>
+      <li><a href="../../number-to-words/index.html">Number to Words</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../../games/index.html">Games</a>
+        <a href="../../index.html">Calculators</a>
+        <a href="../../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../../text-tools/index.html">Text Tools</a>
+        <a href="../../../developer-tools/index.html">Developer Tools</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../../blog/index.html">Blog</a>
+        <a href="../../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../../about/index.html">About Us</a>
+        <a href="../../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../../changelog/index.html">Changelog</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../../about/index.html">About</a>
+        <a href="../../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script>window.CP_N = 20; window.CP_R = 5;</script>
+  <script src="../script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

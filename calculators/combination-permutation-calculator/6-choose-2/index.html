@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free 6 Choose 2 Calculator (6C2) - Combinations &amp; Permutations | Winarty</title>
+  <link rel="icon" type="image/png" href="../../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg" />
+  <link rel="shortcut icon" href="../../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../../site.webmanifest" />
+  <meta name="description" content="Calculate 6 choose 2 (6C2 = 15) and 6P2 = 30 instantly. See the formula, a full r-value table, and probability context. Free." />
+  <link rel="canonical" href="https://winarty.com/calculators/combination-permutation-calculator/6-choose-2/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty 6 Choose 2 Calculator",
+    "url": "https://winarty.com/calculators/combination-permutation-calculator/6-choose-2/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Calculate 6 choose 2 (6C2 = 15) and 6P2 = 30 instantly. See the formula, a full r-value table, and probability context. Free.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{"@type":"Question","name":"What is 6 choose 2?","acceptedAnswer":{"@type":"Answer","text":"6C2 counts the ways to choose 2 items from 6 when order does not matter — there are 15 such combinations. Real-world example: Choosing 2 subjects from 6 electives."}},{"@type":"Question","name":"How do you calculate 6C2?","acceptedAnswer":{"@type":"Answer","text":"Use the formula 6! / (2! × (6−2)!) = 15. The calculator on this page computes it instantly and also shows the permutation 6P2 = 30."}},{"@type":"Question","name":"What is 6P2?","acceptedAnswer":{"@type":"Answer","text":"6P2 counts ordered arrangements — 30 ways to pick and arrange 2 items from 6. It equals 6C2 × 2! because each combination has 2 orderings."}}]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Combination & Permutation Calculator", "item": "https://winarty.com/calculators/combination-permutation-calculator/" },
+      { "@type": "ListItem", "position": 4, "name": "6 Choose 2", "item": "https://winarty.com/calculators/combination-permutation-calculator/6-choose-2/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="../../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>6 Choose 2</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Calculators</a>
+      </div>
+    </header>
+
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Combination Calculator</a>
+        <span class="sep">/</span>
+        <span class="current">6 Choose 2</span>
+      </nav>
+      <h1 class="page-title">6 Choose 2 Calculator (6C2)</h1>
+      <p class="page-subtitle">6C2 = 15 combinations · 6P2 = 30 permutations</p>
+
+      <section class="card tool-card" aria-label="6 Choose 2 Calculator (6C2)">
+
+        <div class="tz-grid">
+          <div>
+            <label class="result-label" for="cp-n">n (Total Items)</label>
+            <input id="cp-n" class="text-input" type="number" min="0" step="1" value="5" aria-label="Total items n" />
+          </div>
+          <div>
+            <label class="result-label" for="cp-r">r (Items Chosen)</label>
+            <input id="cp-r" class="text-input" type="number" min="0" step="1" value="2" aria-label="Items chosen r" />
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="cp-btn" class="btn btn-primary" type="button">Calculate</button>
+          <button id="cp-clear" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+        <div class="vr-output-grid" id="cp-results" hidden>
+          <div class="vr-card">
+            <div class="vr-card-label">Combinations (nCr)</div>
+            <div class="vr-card-value" id="cp-ncr">—</div>
+            <div class="vr-card-sub" id="cp-ncr-detail"></div>
+          </div>
+          <div class="vr-card vr-card--accent">
+            <div class="vr-card-label">Permutations (nPr)</div>
+            <div class="vr-card-value" id="cp-npr">—</div>
+            <div class="vr-card-sub" id="cp-npr-detail"></div>
+          </div>
+          <div class="vr-card vr-card--wide">
+            <div class="vr-card-label">Formula</div>
+            <div class="vr-formula" id="cp-formula"></div>
+          </div>
+        </div>
+
+        <p class="tool-status" id="cp-status" role="status"></p>
+      </section>
+
+      <section class="card market-card" aria-label="All r values for n = 6">
+        <h2>6C(r) and 6P(r) for every r</h2>
+        <table class="conv-table">
+          <thead><tr><th>r</th><th>6Cr (Combinations)</th><th>6Pr (Permutations)</th></tr></thead>
+          <tbody>
+          <tr><td>0</td><td>1</td><td>1</td></tr>
+          <tr><td>1</td><td>6</td><td>6</td></tr>
+          <tr><td>2</td><td>15</td><td>30</td></tr>
+          <tr><td>3</td><td>20</td><td>120</td></tr>
+          <tr><td>4</td><td>15</td><td>360</td></tr>
+          <tr><td>5</td><td>6</td><td>720</td></tr>
+          <tr><td>6</td><td>1</td><td>720</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card market-card" aria-label="About 6 choose 2">
+        <h2>What does 6 choose 2 mean?</h2>
+        <p>6 choose 2 — written 6C2 or "6 choose 2" — asks: how many ways can you pick 2 items from a set of 6 when the order does not matter? The answer is 15. Think of it as Choosing 2 subjects from 6 electives: every distinct group of 2 counts once, no matter the sequence you picked them in.</p>
+        <p>The calculation uses the combination formula 6! ÷ (2! × (6−2)!). The numerator counts every possible ordering of all 6 items; dividing by 2! removes duplicate orderings within each chosen group, and dividing by (6−2)! removes orderings of the items left behind. If order *did* matter, the answer would be the permutation 6P2 = 30 — exactly 2! (2) times larger. The table below shows every r value for n = 6 so you can compare.</p>
+      </section>
+
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is 6 choose 2?</h3>
+        <p>6C2 counts the ways to choose 2 items from 6 when order does not matter — there are 15 such combinations. Real-world example: Choosing 2 subjects from 6 electives.</p>
+        <h3>How do you calculate 6C2?</h3>
+        <p>Use the formula 6! / (2! × (6−2)!) = 15. The calculator on this page computes it instantly and also shows the permutation 6P2 = 30.</p>
+        <h3>What is 6P2?</h3>
+        <p>6P2 counts ordered arrangements — 30 ways to pick and arrange 2 items from 6. It equals 6C2 × 2! because each combination has 2 orderings.</p>
+      </section>
+
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+    </main>
+  </div>
+
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">Combination Calculator</a></li>
+      <li><a href="../../percentage-calculator/index.html">Percentage Calculator</a></li>
+      <li><a href="../../statistics-calculator/index.html">Statistics Calculator</a></li>
+      <li><a href="../../number-to-words/index.html">Number to Words</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../../games/index.html">Games</a>
+        <a href="../../index.html">Calculators</a>
+        <a href="../../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../../text-tools/index.html">Text Tools</a>
+        <a href="../../../developer-tools/index.html">Developer Tools</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../../blog/index.html">Blog</a>
+        <a href="../../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../../about/index.html">About Us</a>
+        <a href="../../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../../changelog/index.html">Changelog</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../../about/index.html">About</a>
+        <a href="../../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script>window.CP_N = 6; window.CP_R = 2;</script>
+  <script src="../script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

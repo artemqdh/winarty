@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Aspect Ratio Calculator - Convert Any Ratio Instantly | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Calculate new dimensions for any aspect ratio conversion. Convert 16:9 to 4:3, 1:1 to 9:16 and more — see scale factor and pixel dimensions instantly." />
+  <link rel="canonical" href="https://winarty.com/calculators/aspect-ratio-calculator/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Aspect Ratio Calculator",
+    "url": "https://winarty.com/calculators/aspect-ratio-calculator/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Calculate new dimensions for any aspect ratio conversion. Convert 16:9 to 4:3, 1:1 to 9:16 and more — see scale factor and pixel dimensions instantly.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I convert an image to a different aspect ratio?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Enter the original width and height, pick the target aspect ratio, and press Calculate. The tool keeps your original width fixed and computes the new height needed to hit the target ratio — useful for planning crops before you open an editor." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the most common aspect ratio?",
+        "acceptedAnswer": { "@type": "Answer", "text": "16:9 is the dominant widescreen ratio — used by YouTube, Netflix, TVs, monitors and most modern cameras. 4:3 was the old TV and early monitor standard, while 1:1 and 9:16 dominate Instagram and TikTok respectively." }
+      },
+      {
+        "@type": "Question",
+        "name": "Will changing aspect ratio crop my image?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Changing the ratio itself doesn't crop anything — this calculator shows you the dimensions needed. To actually convert, you'll crop (lose edges), pad with borders, or stretch (distorts). Most people crop to fill the frame or pad to preserve the whole image." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Aspect Ratio Calculator", "item": "https://winarty.com/calculators/aspect-ratio-calculator/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Aspect Ratio Calculator</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Calculators</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <span class="current">Aspect Ratio Calculator</span>
+      </nav>
+
+      <h1 class="page-title">Aspect Ratio Calculator</h1>
+      <p class="page-subtitle">Calculate new dimensions for any aspect ratio — instant results, no editing required.</p>
+
+      <!-- ===== Calculator ===== -->
+      <section class="card tool-card" aria-label="Aspect ratio calculator">
+
+        <div class="tz-grid">
+          <div>
+            <label class="result-label" for="orig-w">Original Width</label>
+            <input id="orig-w" class="text-input" type="number" min="1" step="any" value="1920" aria-label="Original width in pixels" />
+          </div>
+          <div>
+            <label class="result-label" for="orig-h">Original Height</label>
+            <input id="orig-h" class="text-input" type="number" min="1" step="any" value="1080" aria-label="Original height in pixels" />
+          </div>
+          <div>
+            <label class="result-label" for="target-ratio">Target Aspect Ratio</label>
+            <select id="target-ratio" class="text-input" aria-label="Target aspect ratio"></select>
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="calc-btn" class="btn btn-primary" type="button">Calculate</button>
+        </div>
+
+        <div class="vr-output-grid" id="ar-output" hidden>
+          <div class="vr-card">
+            <div class="vr-card-label">Original Ratio</div>
+            <div class="vr-card-value" id="out-orig-ratio">—</div>
+            <div class="vr-card-sub" id="out-orig-dims">—</div>
+          </div>
+          <div class="vr-card vr-card--accent">
+            <div class="vr-card-label">New Dimensions</div>
+            <div class="vr-card-value" id="out-new-dims">—</div>
+            <div class="vr-card-sub">width kept, height adjusted</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">Scale Factor</div>
+            <div class="vr-card-value" id="out-scale">—</div>
+            <div class="vr-card-sub">height change percentage</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">Target Ratio</div>
+            <div class="vr-card-value" id="out-target">—</div>
+            <div class="vr-card-sub">selected aspect ratio</div>
+          </div>
+        </div>
+
+        <p class="tool-status" id="status" role="status"></p>
+      </section>
+
+      <!-- ===== Popular pairs ===== -->
+      <section class="card market-card" aria-label="Popular aspect ratio conversions">
+        <h2>Popular aspect ratio conversions</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="./16-9-to-4-3/index.html">16:9 to 4:3</a>
+          <a class="uc-link" href="./4-3-to-16-9/index.html">4:3 to 16:9</a>
+          <a class="uc-link" href="./1-1-to-9-16/index.html">1:1 to 9:16</a>
+          <a class="uc-link" href="./9-16-to-1-1/index.html">9:16 to 1:1</a>
+          <a class="uc-link" href="./21-9-to-16-9/index.html">21:9 to 16:9</a>
+          <a class="uc-link" href="./16-9-to-21-9/index.html">16:9 to 21:9</a>
+          <a class="uc-link" href="./16-10-to-16-9/index.html">16:10 to 16:9</a>
+          <a class="uc-link" href="./5-4-to-16-9/index.html">5:4 to 16:9</a>
+          <a class="uc-link" href="./3-2-to-16-9/index.html">3:2 to 16:9</a>
+          <a class="uc-link" href="./2-3-to-9-16/index.html">2:3 to 9:16</a>
+        </div>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About aspect ratios">
+        <h2>What aspect ratio means</h2>
+        <p>Aspect ratio is the proportional relationship between an image's width and height — written as width:height, like 16:9 or 4:3. A 16:9 frame is wider than it is tall (1.78:1); a 4:3 frame is nearly square (1.33:1); a 9:16 frame is taller than it is wide, built for vertical video. Every screen, camera, print format and social platform has a "native" ratio, and content looks best when it matches.</p>
+        <p>This calculator answers the practical question: "If I have an image at one ratio and need it at another, what dimensions do I need?" Enter your original pixel dimensions, pick the target ratio, and get the new width and height instantly — keeping your width fixed and adjusting height, which is the most common crop strategy. Use it before cropping in any editor to know exactly what you'll lose.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I convert an image to a different aspect ratio?</h3>
+        <p>Enter the original width and height, pick the target aspect ratio, and press Calculate. The tool keeps your original width fixed and computes the new height needed to hit the target ratio — useful for planning crops before you open an editor.</p>
+        <h3>What is the most common aspect ratio?</h3>
+        <p>16:9 is the dominant widescreen ratio — used by YouTube, Netflix, TVs, monitors and most modern cameras. 4:3 was the old TV and early monitor standard, while 1:1 and 9:16 dominate Instagram and TikTok respectively.</p>
+        <h3>Will changing aspect ratio crop my image?</h3>
+        <p>Changing the ratio itself doesn't crop anything — this calculator shows you the dimensions needed. To actually convert, you'll crop (lose edges), pad with borders, or stretch (distorts). Most people crop to fill the frame or pad to preserve the whole image.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../video-resolution-converter/index.html">Video Resolution Converter</a></li>
+      <li><a href="../unit-converter/index.html">Unit Converter</a></li>
+      <li><a href="../time-zone-converter/index.html">Time Zone Converter</a></li>
+      <li><a href="../fiat-currency-converter/index.html">Fiat Currency Converter</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

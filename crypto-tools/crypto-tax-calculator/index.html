@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Crypto Tax Calculator - Capital Gains &amp; Profit | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Calculate your crypto capital gains tax instantly. Enter your buy price, sell price, and local tax rate to see your net profit after tax. 100% free and private." />
+  <link rel="canonical" href="https://winarty.com/crypto-tools/crypto-tax-calculator/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Crypto Tax Calculator",
+    "url": "https://winarty.com/crypto-tools/crypto-tax-calculator/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "description": "Calculate your crypto capital gains tax instantly. Enter your buy price, sell price, and local tax rate to see your net profit after tax. 100% free and private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I calculate crypto capital gains?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Subtract your total cost basis (what you paid, including buy fees) from your total sale proceeds (what you received, minus sell fees). The difference is your capital gain or loss. Multiply a positive gain by your local tax rate to estimate the tax owed." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do trading fees affect my capital gains?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Buy fees increase your cost basis, which reduces your taxable gain, while sell fees reduce your proceeds. Including both gives you a more accurate picture of what you actually keep after selling." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is crypto taxed as capital gains everywhere?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No — tax treatment varies widely by country and sometimes by how long you held the asset. Some jurisdictions treat short-term and long-term gains differently. Always check your local rules or consult a tax professional." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Crypto Tools", "item": "https://winarty.com/crypto-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Crypto Tax Calculator", "item": "https://winarty.com/crypto-tools/crypto-tax-calculator/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Crypto Tax</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Crypto Tools</a>
+        <span class="sep">/</span>
+        <span class="current">Crypto Tax Calculator</span>
+      </nav>
+<h1 class="page-title">Crypto Tax &amp; Capital Gains Calculator</h1>
+      <p class="page-subtitle">Estimate your capital gains tax on a crypto sale — fees included.</p>
+
+      <!-- ===== Calculator ===== -->
+      <section class="card tool-card" aria-label="Crypto tax and capital gains calculator">
+
+        <label class="result-label" for="amount-sold">Amount Sold (e.g. 0.5 BTC)</label>
+        <input id="amount-sold" class="text-input" type="number" step="any" min="0" placeholder="e.g. 0.5" />
+
+        <label class="result-label" for="cost-basis">Cost Basis — Total Buy Value ($)</label>
+        <input id="cost-basis" class="text-input" type="number" step="any" min="0" placeholder="e.g. 15000" />
+        <p class="field-hint">How much you originally paid for that specific amount.</p>
+
+        <label class="result-label" for="sale-proceeds">Sale Proceeds — Total Sell Value ($)</label>
+        <input id="sale-proceeds" class="text-input" type="number" step="any" min="0" placeholder="e.g. 22000" />
+
+        <div class="tool-actions" style="margin-top:4px;">
+          <div style="flex:1; min-width:0;">
+            <label class="result-label" for="buy-fees">Buy Fees ($) — optional</label>
+            <input id="buy-fees" class="text-input" type="number" step="any" min="0" placeholder="0" />
+          </div>
+          <div style="flex:1; min-width:0;">
+            <label class="result-label" for="sell-fees">Sell Fees ($) — optional</label>
+            <input id="sell-fees" class="text-input" type="number" step="any" min="0" placeholder="0" />
+          </div>
+        </div>
+
+        <label class="result-label" for="tax-rate">Tax Rate (%)</label>
+        <input id="tax-rate" class="text-input" type="number" step="any" min="0" max="100" value="15" />
+        <p class="field-hint">Enter your local capital gains tax rate.</p>
+
+        <div class="tool-actions" style="margin-top:10px;">
+          <button id="btn-calculate" class="btn btn-primary" type="button">Calculate Tax</button>
+          <button id="btn-clear" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+        <p class="tool-status" id="status" role="status"></p>
+
+        <div id="results" class="stats-grid" style="display:none; margin-top:16px;">
+          <div class="stat-item">
+            <span class="stat-label">Net Capital Gain / Loss</span>
+            <span class="stat-value" id="res-gain">—</span>
+          </div>
+          <div class="stat-item" id="tax-item" style="display:none;">
+            <span class="stat-label">Estimated Tax Owed</span>
+            <span class="stat-value" id="res-tax">—</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Net Profit After Tax</span>
+            <span class="stat-value" id="res-profit">—</span>
+          </div>
+        </div>
+
+        <p class="tool-disclaimer">Disclaimer: This calculator is for educational purposes only. Tax laws vary by jurisdiction. Always consult a local tax professional.</p>
+
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About crypto taxes">
+        <h2>How Crypto Taxes Work</h2>
+        <p>In most countries, cryptocurrency is treated as property rather than currency for tax purposes. That means selling crypto for fiat — or trading one coin for another — can trigger a capital gains tax on the difference between what you paid (your cost basis) and what you received (your proceeds). Some jurisdictions also tax crypto received as income at the time you earn it, and a growing number now apply rules to staking rewards, airdrops, and DeFi earnings. Because every country's rules differ — and even differ by how long you held the asset — this calculator gives you a quick estimate, not tax advice.</p>
+        <p>Fees matter more than most traders realize. Every exchange fee you paid on the buy side increases your cost basis, which lowers your taxable gain, while fees on the sell side reduce your proceeds. Skipping them can overstate your tax bill by a meaningful amount on larger trades. Enter the total fees you paid in dollars for the specific amount you're selling, along with your local tax rate, and this calculator will show your net capital gain or loss, estimated tax owed, and what you actually keep after tax — all computed locally in your browser.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I calculate crypto capital gains?</h3>
+        <p>Subtract your total cost basis (what you paid, including buy fees) from your total sale proceeds (what you received, minus sell fees). The difference is your capital gain or loss. Multiply a positive gain by your local tax rate to estimate the tax owed.</p>
+        <h3>Do trading fees affect my capital gains?</h3>
+        <p>Yes. Buy fees increase your cost basis, which reduces your taxable gain, while sell fees reduce your proceeds. Including both gives you a more accurate picture of what you actually keep after selling.</p>
+        <h3>Is crypto taxed as capital gains everywhere?</h3>
+        <p>No — tax treatment varies widely by country and sometimes by how long you held the asset. Some jurisdictions treat short-term and long-term gains differently. Always check your local rules or consult a tax professional.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../crypto-converter/index.html">Crypto Converter</a></li>
+      <li><a href="../crypto-profit-calculator/index.html">Crypto Profit Calculator</a></li>
+      <li><a href="../crypto-dca-calculator/index.html">Crypto DCA Calculator</a></li>
+      <li><a href="../../text-tools/word-counter/index.html">Word Counter</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+          <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

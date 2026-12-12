@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Number to Words Converter - Write Numbers in English | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Convert any number into written English words instantly — handles decimals, commas and numbers up to the trillions. Free, private, no sign-up." />
+  <link rel="canonical" href="https://winarty.com/calculators/number-to-words/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Number to Words Converter",
+    "url": "https://winarty.com/calculators/number-to-words/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Convert any number into written English words instantly — handles decimals, commas and numbers up to the trillions. Free, private, no sign-up.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do you write 1234.56 in words?",
+        "acceptedAnswer": { "@type": "Answer", "text": "One Thousand Two Hundred Thirty-Four and 56/100. The integer part becomes words, and the decimal part is expressed as a fraction over 100. For currency, it would read 'One Thousand Two Hundred Thirty-Four Dollars and Fifty-Six Cents'." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the largest number this converter supports?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The converter handles numbers up to the trillions — any integer below 1,000,000,000,000,000 (one quadrillion). Beyond that, floating-point precision makes word conversion unreliable, so the tool stops and asks for a smaller number." }
+      },
+      {
+        "@type": "Question",
+        "name": "How are decimals written in words?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Decimals are written as 'and X/100' where X is the two-digit fractional part. So 0.75 becomes 'and 75/100', and 42.05 becomes 'Forty-Two and 05/100'. For currency amounts, the fraction becomes cents instead." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Number to Words", "item": "https://winarty.com/calculators/number-to-words/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Number to Words</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Calculators</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <span class="current">Number to Words</span>
+      </nav>
+
+      <h1 class="page-title">Number to Words Converter</h1>
+      <p class="page-subtitle">Write any number in English words — integers, decimals and currency amounts.</p>
+
+      <!-- ===== Converter ===== -->
+      <section class="card tool-card" aria-label="Number to words converter">
+
+        <div class="tz-grid">
+          <div>
+            <label class="result-label" for="n2w-input">Number</label>
+            <input id="n2w-input" class="text-input" type="text" inputmode="decimal" value="1234.56" placeholder="e.g. 1234.56" spellcheck="false" autocomplete="off" aria-label="Number to convert" />
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="n2w-btn" class="btn btn-primary" type="button">Convert to Words</button>
+          <button id="n2w-copy" class="btn btn-secondary" type="button">Copy</button>
+        </div>
+
+        <div class="n2w-output-wrap" style="margin-top:20px;">
+          <label class="result-label" for="n2w-output">Result</label>
+          <textarea id="n2w-output" class="text-input n2w-output" readonly rows="3" aria-label="Converted words"></textarea>
+        </div>
+
+        <p class="tool-status" id="n2w-status" role="status"></p>
+      </section>
+
+      <!-- ===== Popular conversions ===== -->
+      <section class="card market-card" aria-label="Popular number conversions">
+        <h2>Popular conversions</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="./100-to-words/index.html">100 to words</a>
+          <a class="uc-link" href="./1000-to-words/index.html">1000 to words</a>
+          <a class="uc-link" href="./10000-to-words/index.html">10000 to words</a>
+          <a class="uc-link" href="./123-to-words/index.html">123 to words</a>
+          <a class="uc-link" href="./500-to-words/index.html">500 to words</a>
+          <a class="uc-link" href="./usd-to-words/index.html">USD to words</a>
+          <a class="uc-link" href="./eur-to-words/index.html">EUR to words</a>
+          <a class="uc-link" href="./million-to-words/index.html">million to words</a>
+          <a class="uc-link" href="./billion-to-words/index.html">billion to words</a>
+          <a class="uc-link" href="./decimals-to-words/index.html">decimals to words</a>
+        </div>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About number to words">
+        <h2>Writing numbers in words</h2>
+        <p>Writing numbers as words is required everywhere formal language demands it: legal contracts, checks and invoices spell out amounts to prevent fraud, academic papers follow style guides that spell out numbers under 101, and resumes and formal letters use words for small figures. The rules vary by style guide — Chicago spells out zero through one hundred, AP uses numerals for most cases — but the underlying English number words follow consistent patterns: ones, teens, tens with hyphens, then hundred, thousand, million, billion and trillion as scale words.</p>
+        <p>This converter implements the full English numbering system from scratch, handling the tricky parts automatically: hyphenated compounds like "Twenty-One", the "and" before tens and ones in British style is skipped in American style, scale words up to trillions, and decimals expressed as fractions ("and 56/100") or currency units like Dollars and Cents. Paste any number — with or without commas — and copy the result for checks, contracts, invoices or homework.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do you write 1234.56 in words?</h3>
+        <p>One Thousand Two Hundred Thirty-Four and 56/100. The integer part becomes words, and the decimal part is expressed as a fraction over 100. For currency, it would read 'One Thousand Two Hundred Thirty-Four Dollars and Fifty-Six Cents'.</p>
+        <h3>What is the largest number this converter supports?</h3>
+        <p>The converter handles numbers up to the trillions — any integer below 1,000,000,000,000,000 (one quadrillion). Beyond that, floating-point precision makes word conversion unreliable, so the tool stops and asks for a smaller number.</p>
+        <h3>How are decimals written in words?</h3>
+        <p>Decimals are written as 'and X/100' where X is the two-digit fractional part. So 0.75 becomes 'and 75/100', and 42.05 becomes 'Forty-Two and 05/100'. For currency amounts, the fraction becomes cents instead.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../unit-converter/index.html">Unit Converter</a></li>
+      <li><a href="../percentage-calculator/index.html">Percentage Calculator</a></li>
+      <li><a href="../loan-calculator/index.html">Loan Calculator</a></li>
+      <li><a href="../tip-calculator/index.html">Tip Calculator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../index.html">Calculators</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

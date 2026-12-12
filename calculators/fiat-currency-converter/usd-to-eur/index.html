@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free USD to EUR Currency Converter - Live Rate | Winarty</title>
+  <link rel="icon" type="image/png" href="../../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg" />
+  <link rel="shortcut icon" href="../../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../../site.webmanifest" />
+  <meta name="description" content="Convert USD to EUR instantly with live exchange rates. See a static rate table plus the real-time converter. Free, private, no sign-up." />
+  <link rel="canonical" href="https://winarty.com/calculators/fiat-currency-converter/usd-to-eur/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty USD to EUR Currency Converter",
+    "url": "https://winarty.com/calculators/fiat-currency-converter/usd-to-eur/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Convert USD to EUR instantly with live exchange rates. See a static rate table plus the real-time converter. Free, private, no sign-up.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{"@type":"Question","name":"What is the current USD to EUR exchange rate?","acceptedAnswer":{"@type":"Answer","text":"It fluctuates daily around the mid-0.90s range in recent years. This page shows a static approximate table — use the live converter above for today's exact rate."}},{"@type":"Question","name":"Is it better to exchange USD to EUR now or wait?","acceptedAnswer":{"@type":"Answer","text":"Timing markets is speculative — the rate depends on interest rate differentials, inflation and economic data. For travel money, compare rates across providers rather than trying to predict the market."}},{"@type":"Question","name":"Why does the EUR/USD rate matter globally?","acceptedAnswer":{"@type":"Answer","text":"It is the benchmark for a huge share of world trade invoiced in dollars or euros, and moves in it affect everything from airline fuel costs to multinational earnings reports."}}]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Fiat Currency Converter", "item": "https://winarty.com/calculators/fiat-currency-converter/" },
+      { "@type": "ListItem", "position": 4, "name": "USD to EUR", "item": "https://winarty.com/calculators/fiat-currency-converter/usd-to-eur/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>USD to EUR</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Calculators</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Fiat Currency Converter</a>
+        <span class="sep">/</span>
+        <span class="current">USD to EUR</span>
+      </nav>
+
+      <h1 class="page-title">USD to EUR Converter</h1>
+      <p class="page-subtitle">Convert US Dollar (USD) to Euro (EUR) — live mid-market rates updated daily.</p>
+
+      <!-- ===== Converter ===== -->
+      <section class="card tool-card" aria-label="USD to EUR Converter">
+
+        <div class="tz-grid">
+          <div>
+            <label class="result-label" for="amount-input">Amount</label>
+            <input id="amount-input" class="text-input fx-amount" type="number" min="0" step="any" value="100" aria-label="Amount to convert" />
+          </div>
+          <div>
+            <label class="result-label" for="from-cur">From Currency</label>
+            <select id="from-cur" class="text-input" aria-label="From currency"></select>
+          </div>
+          <div>
+            <label class="result-label" for="to-cur">To Currency</label>
+            <select id="to-cur" class="text-input" aria-label="To currency"></select>
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="convert-btn" class="btn btn-primary" type="button">Convert</button>
+          <button id="swap-btn" class="btn btn-secondary" type="button">⇄ Swap Currencies</button>
+        </div>
+
+        <div id="fx-result" class="tz-result" hidden>
+          <div class="tz-result-main">
+            <span id="res-amount"></span>
+            <span class="tz-result-arrow">=</span>
+            <span id="res-to"></span>
+          </div>
+          <div class="tz-result-sub" id="res-sub"></div>
+        </div>
+
+        <div id="manual-rate-row" class="manual-rate-row" hidden>
+          <label for="manual-rate">Live rates unavailable — enter the exchange rate manually (1 <span id="manual-from"></span> = ? <span id="manual-to"></span>):</label>
+          <input id="manual-rate" class="text-input" type="number" min="0" step="any" placeholder="e.g. 0.92" aria-label="Manual exchange rate" />
+        </div>
+
+        <p class="fx-rate-note" id="rate-note"></p>
+        <p class="tool-status" id="status" role="status"></p>
+      </section>
+
+      <!-- ===== Static rate table ===== -->
+      <section class="card market-card" aria-label="USD to EUR rate table">
+        <h2>USD to EUR exchange rate table</h2>
+        <p class="conv-table-note">Approximate mid-market rate: <strong>1 USD ≈ 0.92 EUR</strong>. Live rates update daily and may differ.</p>
+        <table class="conv-table">
+          <thead><tr><th>USD amount</th><th>≈ EUR amount</th></tr></thead>
+          <tbody>
+          <tr><td>1.00 USD</td><td>0.92 EUR</td></tr>
+          <tr><td>10.00 USD</td><td>9.20 EUR</td></tr>
+          <tr><td>25.00 USD</td><td>23.00 EUR</td></tr>
+          <tr><td>50.00 USD</td><td>46.00 EUR</td></tr>
+          <tr><td>100.00 USD</td><td>92.00 EUR</td></tr>
+          <tr><td>500.00 USD</td><td>460.00 EUR</td></tr>
+          <tr><td>1,000.00 USD</td><td>920.00 EUR</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About USD to EUR exchange rate">
+        <h2>Understanding the USD/EUR exchange rate</h2>
+        <p>The EUR/USD exchange rate is the most traded currency pair on Earth, accounting for roughly a quarter of all foreign exchange volume. When the pair reads below 1.00 — as it has for most of the 2020s — one US dollar buys less than one euro, reflecting the euro's status as the world's second reserve currency and the deep liquidity of European capital markets. Every move in this rate ripples through global trade, corporate earnings and travel budgets worldwide.</p>
+        <p>For US consumers and businesses, a stronger dollar (lower EUR/USD) makes European imports, travel and tuition cheaper, while a weaker dollar boosts American exports and makes US assets more attractive to foreign buyers. The European Central Bank's interest rate decisions versus the Federal Reserve's are the two biggest drivers of day-to-day swings in this pair.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is the current USD to EUR exchange rate?</h3>
+        <p>It fluctuates daily around the mid-0.90s range in recent years. This page shows a static approximate table — use the live converter above for today's exact rate.</p>
+        <h3>Is it better to exchange USD to EUR now or wait?</h3>
+        <p>Timing markets is speculative — the rate depends on interest rate differentials, inflation and economic data. For travel money, compare rates across providers rather than trying to predict the market.</p>
+        <h3>Why does the EUR/USD rate matter globally?</h3>
+        <p>It is the benchmark for a huge share of world trade invoiced in dollars or euros, and moves in it affect everything from airline fuel costs to multinational earnings reports.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">Fiat Currency Converter</a></li>
+      <li><a href="../../unit-converter/index.html">Unit Converter</a></li>
+      <li><a href="../../time-zone-converter/index.html">Time Zone Converter</a></li>
+      <li><a href="../../discount-calculator/index.html">Discount Calculator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../../games/index.html">Games</a>
+        <a href="../../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../../text-tools/index.html">Text Tools</a>
+        <a href="../../index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../../blog/index.html">Blog</a>
+        <a href="../../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../../about/index.html">About Us</a>
+        <a href="../../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../../about/index.html">About</a>
+        <a href="../../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script>window.FX_FROM = 'USD'; window.FX_TO = 'EUR';</script>
+  <script src="../script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

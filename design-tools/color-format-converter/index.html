@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Color Format Converter - HEX, RGB, HSL, CMYK | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Convert colors between HEX, RGB, HSL and CMYK instantly with live preview. Edit any format and the rest update automatically. Free, private, no sign-up." />
+  <link rel="canonical" href="https://winarty.com/design-tools/color-format-converter/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Color Format Converter",
+    "url": "https://winarty.com/design-tools/color-format-converter/",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any",
+    "description": "Convert colors between HEX, RGB, HSL and CMYK instantly with live preview. Edit any format and the rest update automatically. Free, private, no sign-up.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between HEX, RGB, HSL and CMYK?",
+        "acceptedAnswer": { "@type": "Answer", "text": "HEX and RGB are additive color models built on red, green and blue light — they are what screens display. HSL describes the same colors by hue, saturation and lightness, which is more intuitive for picking shades. CMYK is a subtractive model using cyan, magenta, yellow and black ink — the standard for print." }
+      },
+      {
+        "@type": "Question",
+        "name": "When should I use HEX vs RGB vs CMYK?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Use HEX for web design and CSS — it is compact and universally supported. Use RGB when you need programmatic control or transparency (rgba). Use HSL when adjusting colors relative to each other, like darkening by lowering lightness. Use CMYK exclusively for print design, since printers work in ink, not light." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do HEX colors look different in print?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Screens emit light (additive RGB) while paper reflects it (subtractive CMYK). Some vibrant screen colors — especially bright greens and blues — fall outside the CMYK gamut and cannot be reproduced in print. Converting to CMYK before sending files to a printer helps predict the result." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Design Tools", "item": "https://winarty.com/design-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Color Format Converter", "item": "https://winarty.com/design-tools/color-format-converter/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Color Format Converter</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Design Tools</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Design Tools</a>
+        <span class="sep">/</span>
+        <span class="current">Color Format Converter</span>
+      </nav>
+
+      <h1 class="page-title">Color Format Converter</h1>
+      <p class="page-subtitle">Edit any color format — HEX, RGB, HSL or CMYK — and the rest update live.</p>
+
+      <!-- ===== Converter ===== -->
+      <section class="card tool-card" aria-label="Color format converter">
+
+        <div class="cf-preview" id="cf-preview" aria-label="Color preview">
+          <span class="cf-preview-code" id="cf-preview-code">#FF5733</span>
+        </div>
+
+        <div class="cf-rows">
+          <div class="cf-row">
+            <span class="cf-row-label">HEX</span>
+            <div class="cf-row-body">
+              <input id="cf-hex" class="text-input cf-hex-input" type="text" value="#FF5733" spellcheck="false" autocomplete="off" aria-label="HEX color value" />
+              <button id="cf-copy-hex" class="cf-copy" type="button">Copy</button>
+            </div>
+          </div>
+
+          <div class="cf-row">
+            <span class="cf-row-label">RGB</span>
+            <div class="cf-row-body">
+              <div class="cf-num-grid cols-3">
+                <div><span class="mini-label">R</span><input id="cf-r" class="text-input" type="number" min="0" max="255" step="1" value="255" aria-label="Red value" /></div>
+                <div><span class="mini-label">G</span><input id="cf-g" class="text-input" type="number" min="0" max="255" step="1" value="87" aria-label="Green value" /></div>
+                <div><span class="mini-label">B</span><input id="cf-b" class="text-input" type="number" min="0" max="255" step="1" value="51" aria-label="Blue value" /></div>
+              </div>
+              <button id="cf-copy-rgb" class="cf-copy" type="button">Copy</button>
+            </div>
+          </div>
+
+          <div class="cf-row">
+            <span class="cf-row-label">HSL</span>
+            <div class="cf-row-body">
+              <div class="cf-num-grid cols-3">
+                <div><span class="mini-label">H</span><input id="cf-h" class="text-input" type="number" min="0" max="360" step="1" value="11" aria-label="Hue value" /></div>
+                <div><span class="mini-label">S</span><input id="cf-s" class="text-input" type="number" min="0" max="100" step="1" value="100" aria-label="Saturation value" /></div>
+                <div><span class="mini-label">L</span><input id="cf-l" class="text-input" type="number" min="0" max="100" step="1" value="60" aria-label="Lightness value" /></div>
+              </div>
+              <button id="cf-copy-hsl" class="cf-copy" type="button">Copy</button>
+            </div>
+          </div>
+
+          <div class="cf-row">
+            <span class="cf-row-label">CMYK</span>
+            <div class="cf-row-body">
+              <div class="cf-num-grid cols-4">
+                <div><span class="mini-label">C</span><input id="cf-c" class="text-input" type="number" min="0" max="100" step="1" value="0" aria-label="Cyan value" /></div>
+                <div><span class="mini-label">M</span><input id="cf-m" class="text-input" type="number" min="0" max="100" step="1" value="66" aria-label="Magenta value" /></div>
+                <div><span class="mini-label">Y</span><input id="cf-y" class="text-input" type="number" min="0" max="100" step="1" value="80" aria-label="Yellow value" /></div>
+                <div><span class="mini-label">K</span><input id="cf-k" class="text-input" type="number" min="0" max="100" step="1" value="0" aria-label="Black value" /></div>
+              </div>
+              <button id="cf-copy-cmyk" class="cf-copy" type="button">Copy</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="tool-status" id="cf-status" role="status"></p>
+      </section>
+
+      <!-- ===== Popular conversions ===== -->
+      <section class="card market-card" aria-label="Popular color format conversions">
+        <h2>Popular format conversions</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="./hex-to-rgb/index.html">hex to rgb</a>
+          <a class="uc-link" href="./rgb-to-hex/index.html">rgb to hex</a>
+          <a class="uc-link" href="./hex-to-hsl/index.html">hex to hsl</a>
+          <a class="uc-link" href="./hsl-to-hex/index.html">hsl to hex</a>
+          <a class="uc-link" href="./rgb-to-hsl/index.html">rgb to hsl</a>
+          <a class="uc-link" href="./hsl-to-rgb/index.html">hsl to rgb</a>
+          <a class="uc-link" href="./hex-to-cmyk/index.html">hex to cmyk</a>
+          <a class="uc-link" href="./cmyk-to-hex/index.html">cmyk to hex</a>
+          <a class="uc-link" href="./rgb-to-cmyk/index.html">rgb to cmyk</a>
+          <a class="uc-link" href="./cmyk-to-rgb/index.html">cmyk to rgb</a>
+        </div>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About color formats">
+        <h2>Color formats explained</h2>
+        <p>Every color on your screen starts as RGB — red, green and blue light values from 0 to 255. HEX is simply RGB compressed into six hexadecimal digits (#FF5733 is the same as rgb(255, 87, 51)), which is why it is the lingua franca of web development. HSL re-expresses the same color as hue, saturation and lightness — a model designers prefer because "make it 10% darker" is just lowering the L value. CMYK is the odd one out: a subtractive ink model (cyan, magenta, yellow, black) used exclusively in print, where colors are mixed pigments rather than emitted light.</p>
+        <p>The practical rule: web and UI work stays in HEX or RGB, photo and palette work often uses HSL for its intuitive adjustments, and anything heading to a physical printer must be converted to CMYK first — otherwise colors can shift dramatically, especially saturated blues and greens that sit outside the printable gamut. This converter keeps all four formats in perfect sync: edit whichever one you think in, and the other three — plus the live preview — update instantly.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is the difference between HEX, RGB, HSL and CMYK?</h3>
+        <p>HEX and RGB are additive color models built on red, green and blue light — they are what screens display. HSL describes the same colors by hue, saturation and lightness, which is more intuitive for picking shades. CMYK is a subtractive model using cyan, magenta, yellow and black ink — the standard for print.</p>
+        <h3>When should I use HEX vs RGB vs CMYK?</h3>
+        <p>Use HEX for web design and CSS — it is compact and universally supported. Use RGB when you need programmatic control or transparency (rgba). Use HSL when adjusting colors relative to each other, like darkening by lowering lightness. Use CMYK exclusively for print design, since printers work in ink, not light.</p>
+        <h3>Why do HEX colors look different in print?</h3>
+        <p>Screens emit light (additive RGB) while paper reflects it (subtractive CMYK). Some vibrant screen colors — especially bright greens and blues — fall outside the CMYK gamut and cannot be reproduced in print. Converting to CMYK before sending files to a printer helps predict the result.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../color-picker-converter/index.html">Color Picker &amp; Converter</a></li>
+      <li><a href="../css-gradient-generator/index.html">CSS Gradient Generator</a></li>
+      <li><a href="../image-color-extractor/index.html">Image Color Extractor</a></li>
+      <li><a href="../favicon-generator/index.html">Favicon Generator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../index.html">Design Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

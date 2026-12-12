@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free GPA Calculator - Calculate Your Grade Point Average | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Calculate your college or high school GPA instantly. Add your courses, credits, and grades to see your term and cumulative GPA. 100% free and private." />
+  <link rel="canonical" href="https://winarty.com/calculators/gpa-calculator/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty GPA Calculator",
+    "url": "https://winarty.com/calculators/gpa-calculator/",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Any",
+    "description": "Calculate your college or high school GPA instantly. Add your courses, credits, and grades to see your term and cumulative GPA. 100% free and private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How is GPA calculated?",
+        "acceptedAnswer": { "@type": "Answer", "text": "GPA is a weighted average of your course grades. Each letter grade converts to grade points on a 4.0 scale (A=4.0, B=3.0, C=2.0, D=1.0, F=0.0, with +/- variants in between). Multiply each course's grade points by its credit hours, sum the results, and divide by total credits — that's your GPA." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a good GPA?",
+        "acceptedAnswer": { "@type": "Answer", "text": "On the standard 4.0 scale, 3.0 is generally considered a B average, 3.5+ is strong, and 3.7–4.0 is excellent. Many scholarships and competitive programs look for 3.5 or higher, though requirements vary widely by institution." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does this work for weighted GPAs?",
+        "acceptedAnswer": { "@type": "Answer", "text": "This calculator uses the standard unweighted 4.0 scale. If your school uses weighted grades (AP, IB, or honors courses counting above 4.0), your official transcript GPA may differ — check with your school's grading policy." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "GPA Calculator", "item": "https://winarty.com/calculators/gpa-calculator/" }
+    ]
+  }
+  </script>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>GPA Calculator</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <span class="current">GPA Calculator</span>
+      </nav>
+<h1 class="page-title">GPA Calculator</h1>
+      <p class="page-subtitle">Calculate your term and cumulative GPA — add courses, credits, and grades.</p>
+
+      <!-- ===== Calculator ===== -->
+      <section class="card tool-card" aria-label="GPA calculator">
+
+        <div class="course-table" role="table" aria-label="Course list">
+          <div class="course-row course-header" role="row">
+            <span class="course-name-col" role="columnheader">Course</span>
+            <span class="course-credits-col" role="columnheader">Credits</span>
+            <span class="course-grade-col" role="columnheader">Grade</span>
+            <span class="course-remove-col" aria-hidden="true"></span>
+          </div>
+          <div id="course-rows"></div>
+        </div>
+
+        <div class="tool-actions">
+          <button id="add-course" class="btn btn-secondary" type="button">+ Add Another Course</button>
+        </div>
+
+        <!-- Cumulative section -->
+        <div class="cumulative-box">
+          <span class="field-label">Cumulative GPA <span class="field-optional">(optional)</span></span>
+          <div class="cumulative-grid">
+            <div class="field">
+              <label class="field-label" for="prev-gpa">Previous GPA</label>
+              <input id="prev-gpa" class="text-input" type="number" step="0.01" min="0" max="4" placeholder="e.g. 3.50" />
+            </div>
+            <div class="field">
+              <label class="field-label" for="prev-credits">Previous Credits</label>
+              <input id="prev-credits" class="text-input" type="number" step="0.5" min="0" placeholder="e.g. 60" />
+            </div>
+          </div>
+        </div>
+
+        <div class="tool-actions">
+          <button id="btn-calculate" class="btn btn-primary" type="button">Calculate GPA</button>
+          <button id="btn-clear" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+        <p class="tool-status" id="status" role="status"></p>
+
+        <div id="results" class="stats-grid" style="display:none; margin-top:16px;">
+          <div class="stat-item">
+            <span class="stat-label">Term GPA</span>
+            <span class="stat-value" id="res-gpa">—</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Total Credits</span>
+            <span class="stat-value" id="res-credits">—</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Quality Points</span>
+            <span class="stat-value" id="res-qp">—</span>
+          </div>
+          <div class="stat-item" id="res-cumulative-item" style="display:none;">
+            <span class="stat-label">Cumulative GPA</span>
+            <span class="stat-value" id="res-cumulative">—</span>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About GPA calculation">
+        <h2>How GPA works</h2>
+        <p>GPA — Grade Point Average — compresses your entire academic record into a single number, usually on a 4.0 scale. Every course you take earns a letter grade, which converts to grade points: an A is worth 4.0, a B is 3.0, a C is 2.0, a D is 1.0, and an F is 0.0, with plus and minus variants adjusting by a third or two-thirds of a point. Crucially, GPA is <em>credit-weighted</em>: a 3-credit course and a 5-credit lab don't count equally. Each course's grade points are multiplied by its credit hours, everything is summed, and the total is divided by total credits — so doing well in high-credit courses lifts your GPA more than in low-credit ones.</p>
+        <p>This calculator handles both your current term and your cumulative record. Enter each course with its credit value and letter grade to get your term GPA instantly; then optionally add your previous cumulative GPA and total credits to see your new all-time average after this term. It's the same math registrars use, running entirely in your browser — nothing you enter ever leaves your device.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How is GPA calculated?</h3>
+        <p>GPA is a weighted average of your course grades. Each letter grade converts to grade points on a 4.0 scale (A=4.0, B=3.0, C=2.0, D=1.0, F=0.0, with +/- variants in between). Multiply each course's grade points by its credit hours, sum the results, and divide by total credits — that's your GPA.</p>
+        <h3>What is a good GPA?</h3>
+        <p>On the standard 4.0 scale, 3.0 is generally considered a B average, 3.5+ is strong, and 3.7–4.0 is excellent. Many scholarships and competitive programs look for 3.5 or higher, though requirements vary widely by institution.</p>
+        <h3>Does this work for weighted GPAs?</h3>
+        <p>This calculator uses the standard unweighted 4.0 scale. If your school uses weighted grades (AP, IB, or honors courses counting above 4.0), your official transcript GPA may differ — check with your school's grading policy.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../age-calculator/index.html">Age Calculator</a></li>
+      <li><a href="../compound-interest-calculator/index.html">Compound Interest Calculator</a></li>
+      <li><a href="../percentage-calculator/index.html">Percentage Calculator</a></li>
+      <li><a href="../salary-calculator/index.html">Salary Calculator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+          <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

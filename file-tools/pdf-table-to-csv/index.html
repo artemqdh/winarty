@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free PDF Table to CSV Extractor - Convert PDF to Excel | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Extract tables from PDF files and convert them to CSV instantly in your browser. 100% free, secure, and private. No server uploads required." />
+  <link rel="canonical" href="https://winarty.com/file-tools/pdf-table-to-csv/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty PDF Table to CSV Extractor",
+    "url": "https://winarty.com/file-tools/pdf-table-to-csv/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Extract tables from PDF files and convert them to CSV instantly in your browser. 100% free, secure, and private. No server uploads required.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I extract a table from a PDF to CSV?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Drop your PDF into the box (or click to browse) and press Extract Table to CSV. The tool reads the text positions on each page using pdf.js, groups text into rows by vertical position and columns by horizontal gaps, then outputs clean CSV you can copy or download." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my PDF uploaded to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No — never. All text extraction happens locally in your browser using Mozilla's pdf.js library. Your document is not transmitted, stored, or logged anywhere, which makes this safe for confidential reports, invoices, and financial statements." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why did my table come out messy?",
+        "acceptedAnswer": { "@type": "Answer", "text": "This tool works best on simple, text-based tables with clear column spacing. Complex multi-level layouts, merged cells, or scanned image PDFs can confuse the coordinate-based grouping. For scanned documents, try an OCR tool first to get selectable text, then run the extraction again." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "File & PDF Tools", "item": "https://winarty.com/file-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "PDF Table to CSV", "item": "https://winarty.com/file-tools/pdf-table-to-csv/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>PDF Table to CSV</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; File Tools</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <span class="sep">/</span>
+        <span class="current">PDF Table to CSV</span>
+      </nav>
+
+      <h1 class="page-title">PDF Table to CSV Extractor</h1>
+      <p class="page-subtitle">Pull tables out of PDF files and convert them to clean CSV — free, private, and 100% in your browser.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="PDF table to CSV extractor">
+
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Add a PDF — click or drag and drop">
+          <div class="dropzone-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <path d="M14 2v6h6"/>
+              <path d="M8 13h8M8 17h5"/>
+            </svg>
+          </div>
+          <p class="dropzone-text">Drop your PDF here or <strong>click to browse</strong></p>
+          <p class="dropzone-hint">PDF files only &middot; processed locally on your device</p>
+          <input id="file-input" type="file" accept=".pdf,application/pdf" hidden />
+        </div>
+
+        <p class="tool-disclaimer">Note: This tool extracts text based on positioning. It works best on simple, text-based tables and may struggle with complex layouts or scanned images.</p>
+
+        <div id="file-info" class="file-info">
+          <span class="file-name" id="file-name"></span>
+          <span class="file-meta" id="file-meta"></span>
+        </div>
+
+        <div class="tool-actions">
+          <button id="extract-btn" class="btn btn-primary" type="button" disabled>Extract Table to CSV</button>
+          <button id="clear-btn" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+        <div class="progress-bar" id="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        <div class="progress-label" id="progress-label"></div>
+
+        <p class="convert-status" id="convert-status"></p>
+
+        <div id="output-wrap" hidden>
+          <label class="result-label" for="csv-output">CSV output</label>
+          <textarea id="csv-output" class="text-area csv-output" readonly spellcheck="false"></textarea>
+          <div class="tool-actions">
+            <button id="copy-btn" class="btn btn-secondary" type="button">Copy CSV</button>
+            <button id="download-btn" class="btn btn-primary" type="button">Download CSV</button>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About PDF table extraction">
+        <h2>How PDF table extraction works</h2>
+        <p>PDFs don't store tables as tables — they store positioned text fragments. To recover the grid, this tool reads every text item on the page along with its x/y coordinates using Mozilla's pdf.js library. Items are grouped into rows when their vertical positions fall within a few points of each other, then sorted left-to-right by horizontal position. Text fragments separated by wide horizontal gaps are treated as separate columns, and everything is emitted as RFC-4180-style CSV with proper quoting and escaping.</p>
+        <p>Because all of this runs in your browser, nothing is uploaded — confidential invoices, financial statements, and research data stay on your device. For the best results, use PDFs with selectable text (not scans) and tables with clearly separated columns. If your PDF is a scanned image, run it through an OCR tool first to get a text-based PDF, then extract.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I extract a table from a PDF to CSV?</h3>
+        <p>Drop your PDF into the box (or click to browse) and press Extract Table to CSV. The tool reads the text positions on each page using pdf.js, groups text into rows by vertical position and columns by horizontal gaps, then outputs clean CSV you can copy or download.</p>
+        <h3>Is my PDF uploaded to a server?</h3>
+        <p>No — never. All text extraction happens locally in your browser using Mozilla's pdf.js library. Your document is not transmitted, stored, or logged anywhere, which makes this safe for confidential reports, invoices, and financial statements.</p>
+        <h3>Why did my table come out messy?</h3>
+        <p>This tool works best on simple, text-based tables with clear column spacing. Complex multi-level layouts, merged cells, or scanned image PDFs can confuse the coordinate-based grouping. For scanned documents, try an OCR tool first to get selectable text, then run the extraction again.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+        <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+            'key' : 'b76668dfa47f54dfa134580d5c51658d',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">All File Tools</a></li>
+      <li><a href="../pdf-to-markdown/index.html">PDF to Markdown</a></li>
+      <li><a href="../pdf-to-word/index.html">PDF to Word</a></li>
+      <li><a href="../image-to-text/index.html">Image to Text (OCR)</a></li>
+      <li><a href="../pdf-merger/index.html">PDF Merger</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/legacy/build/pdf.min.js"></script>
+  <script src="script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

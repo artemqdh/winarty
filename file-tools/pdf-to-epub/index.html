@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free PDF to EPUB Converter - Convert PDF to Ebook | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Convert PDF files to EPUB format for your Kindle or e-reader. Extracts text instantly in your browser. 100% free, secure, and private." />
+  <link rel="canonical" href="https://winarty.com/file-tools/pdf-to-epub/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty PDF to EPUB Converter",
+    "url": "https://winarty.com/file-tools/pdf-to-epub/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "description": "Convert PDF files to EPUB format for your Kindle or e-reader. Extracts text instantly in your browser. 100% free, secure, and private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I convert a PDF to EPUB?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Drop your PDF into the box (or click to browse) and press Convert to EPUB. The tool extracts the text from every page using pdf.js in your browser, packages it into a valid EPUB 3 file with JSZip, and lets you download the .epub directly." }
+      },
+      {
+        "@type": "Question",
+        "name": "Will my PDF's images and formatting be preserved?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No — this is a text-only converter. It extracts the readable text and rebuilds it as reflowable paragraphs. Complex layouts, embedded images, tables, fonts, and styling are not preserved. For those, a dedicated desktop tool like Calibre is a better fit." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my PDF uploaded to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No — never. The entire conversion happens on your device. The PDF is parsed locally with pdf.js and packaged into an EPUB with JSZip; your file is never transmitted, stored, or logged anywhere." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "File Tools", "item": "https://winarty.com/file-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "PDF to EPUB", "item": "https://winarty.com/file-tools/pdf-to-epub/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>PDF to EPUB</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; File Tools</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File Tools</a>
+        <span class="sep">/</span>
+        <span class="current">PDF to EPUB</span>
+      </nav>
+
+      <h1 class="page-title">PDF to EPUB Converter</h1>
+      <p class="page-subtitle">Turn a PDF into a reflowable e-book for your e-reader — free, private, and 100% in your browser.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="PDF to EPUB converter">
+
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Add a PDF — click or drag and drop">
+          <div class="dropzone-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <path d="M14 2v6h6"/>
+              <path d="M8 13h8M8 17h5"/>
+            </svg>
+          </div>
+          <p class="dropzone-text">Drop your PDF here or <strong>click to browse</strong></p>
+          <p class="dropzone-hint">PDF files only &middot; processed locally on your device</p>
+          <input id="file-input" type="file" accept=".pdf,application/pdf" hidden />
+        </div>
+
+        <div id="file-info" class="file-info">
+          <span class="file-name" id="file-name"></span>
+          <span class="file-meta" id="file-meta"></span>
+        </div>
+
+        <p class="warning-note" id="warning-note" hidden>Note: This tool extracts text to create a basic, reflowable EPUB. Complex layouts, images, and tables will not be preserved.</p>
+
+        <div class="tool-actions">
+          <button id="convert-btn" class="btn btn-primary" type="button" disabled>Convert to EPUB</button>
+          <button id="download-btn" class="btn btn-secondary" type="button" disabled>Download EPUB</button>
+          <button id="clear-btn" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+        <div class="progress-bar" id="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        <div class="progress-row">
+          <span class="ocr-spinner" id="convert-spinner" hidden></span>
+          <div class="progress-label" id="progress-label"></div>
+        </div>
+
+        <p class="convert-status" id="convert-status"></p>
+
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About PDF to EPUB conversion">
+        <h2>What is an EPUB, and why convert to one?</h2>
+        <p>EPUB is the standard e-book format used by Kindle (via Send to Kindle), Kobo, Apple Books, Google Play Books, and virtually every e-reader app. Unlike a PDF — which is essentially a photograph of a printed page with fixed positioning — an EPUB stores text as flowing paragraphs. That means the e-reader can reflow the content to fit any screen size, font, or orientation, and readers can adjust typeface, font size, line spacing, and margins to their preference.</p>
+        <p>This converter extracts the text layer from your PDF page by page, reconstructs paragraphs, and packages everything into a spec-compliant EPUB 3 archive — all locally in your browser. It's ideal for turning text-heavy PDFs (articles, reports, public-domain books, documentation) into comfortable reading files for your phone or e-reader. Because it is text-only, scanned documents without a text layer won't produce content, and complex layouts won't survive — for faithful layout preservation you'd want a dedicated tool like Calibre instead.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I convert a PDF to EPUB?</h3>
+        <p>Drop your PDF into the box (or click to browse) and press Convert to EPUB. The tool extracts the text from every page using pdf.js in your browser, packages it into a valid EPUB 3 file with JSZip, and lets you download the .epub directly.</p>
+        <h3>Will my PDF's images and formatting be preserved?</h3>
+        <p>No — this is a text-only converter. It extracts the readable text and rebuilds it as reflowable paragraphs. Complex layouts, embedded images, tables, fonts, and styling are not preserved. For those, a dedicated desktop tool like Calibre is a better fit.</p>
+        <h3>Is my PDF uploaded to a server?</h3>
+        <p>No — never. The entire conversion happens on your device. The PDF is parsed locally with pdf.js and packaged into an EPUB with JSZip; your file is never transmitted, stored, or logged anywhere.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+        <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+            'key' : 'b76668dfa47f54dfa134580d5c51658d',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">All File Tools</a></li>
+      <li><a href="../pdf-to-word/index.html">PDF to Word</a></li>
+      <li><a href="../pdf-to-markdown/index.html">PDF to Markdown</a></li>
+      <li><a href="../pdf-merger/index.html">PDF Merger</a></li>
+      <li><a href="../word-to-pdf/index.html">Word to PDF</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/legacy/build/pdf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

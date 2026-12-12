@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resistor Color Code Calculator - 4, 5 & 6 Band | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Decode resistor color bands instantly. Supports 4-band, 5-band and 6-band resistors with tolerance and temperature coefficient. Free, private." />
+  <link rel="canonical" href="https://winarty.com/calculators/resistor-color-code/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Resistor Color Code Calculator",
+    "url": "https://winarty.com/calculators/resistor-color-code/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Decode resistor color bands instantly. Supports 4-band, 5-band and 6-band resistors with tolerance and temperature coefficient. Free, private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I read a 4-band resistor color code?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Read the bands left to right: band 1 and band 2 are the first two digits, band 3 is the multiplier (number of zeros), and band 4 is the tolerance. For example Brown-Black-Red-Gold = 10 × 100 = 1000Ω ±5%." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between 4-band, 5-band and 6-band resistors?",
+        "acceptedAnswer": { "@type": "Answer", "text": "4-band resistors give 2 significant digits plus multiplier and tolerance (±5% typical). 5-band adds a third significant digit for higher precision (usually ±1%). 6-band adds a temperature coefficient band showing how resistance changes with temperature, in parts per million per °C." }
+      },
+      {
+        "@type": "Question",
+        "name": "What do the gold and silver bands mean?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Gold and silver serve two roles. As a multiplier (band 3 in 4-band, band 4 in 5-band), gold multiplies by 0.1 and silver by 0.01 — used for very small resistances. As a tolerance band, gold means ±5% and silver means ±10%." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Resistor Color Code", "item": "https://winarty.com/calculators/resistor-color-code/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Resistor Color Code</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Calculators</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <span class="current">Resistor Color Code</span>
+      </nav>
+
+      <h1 class="page-title">Resistor Color Code Calculator</h1>
+      <p class="page-subtitle">Pick the band colors — get resistance, tolerance and temp coefficient.</p>
+
+      <!-- ===== Calculator ===== -->
+      <section class="card tool-card" aria-label="Resistor color code calculator">
+
+        <div class="rc-controls">
+          <div>
+            <label class="result-label" for="rc-bands">Number of Bands</label>
+            <select id="rc-bands" class="text-input" aria-label="Number of bands">
+              <option value="4">4-Band</option>
+              <option value="5">5-Band</option>
+              <option value="6">6-Band</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="rc-band-selects" class="rc-band-selects"></div>
+
+        <!-- Resistor preview -->
+        <div class="rc-preview-wrap">
+          <div class="rc-resistor" id="rc-resistor" aria-hidden="true"></div>
+          <div class="rc-legend" id="rc-legend"></div>
+        </div>
+
+        <div class="vr-output-grid" id="rc-results">
+          <div class="vr-card vr-card--accent">
+            <div class="vr-card-label">Resistance</div>
+            <div class="vr-card-value" id="rc-resistance">—</div>
+            <div class="vr-card-sub" id="rc-resistance-sub"></div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">Tolerance</div>
+            <div class="vr-card-value" id="rc-tolerance">—</div>
+            <div class="vr-card-sub">of nominal value</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">Temp Coefficient</div>
+            <div class="vr-card-value" id="rc-tempcoeff">—</div>
+            <div class="vr-card-sub">ppm/°C</div>
+          </div>
+        </div>
+
+        <p class="tool-status" id="rc-status" role="status"></p>
+      </section>
+
+      <!-- ===== Common values ===== -->
+      <section class="card market-card" aria-label="Common resistor values">
+        <h2>Common resistor color codes</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="./1k-resistor-color-code/index.html">1kΩ</a>
+          <a class="uc-link" href="./10k-resistor-color-code/index.html">10kΩ</a>
+          <a class="uc-link" href="./220-ohm-resistor-color-code/index.html">220Ω</a>
+          <a class="uc-link" href="./4.7k-resistor-color-code/index.html">4.7kΩ</a>
+          <a class="uc-link" href="./100-ohm-resistor-color-code/index.html">100Ω</a>
+          <a class="uc-link" href="./330-ohm-resistor-color-code/index.html">330Ω</a>
+          <a class="uc-link" href="./470-ohm-resistor-color-code/index.html">470Ω</a>
+          <a class="uc-link" href="./2.2k-resistor-color-code/index.html">2.2kΩ</a>
+          <a class="uc-link" href="./1m-resistor-color-code/index.html">1MΩ</a>
+          <a class="uc-link" href="./10-ohm-resistor-color-code/index.html">10Ω</a>
+        </div>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About resistor color codes">
+        <h2>How resistor color codes work</h2>
+        <p>Resistors are too small to print numbers on, so they encode their value in colored bands. The standard mapping runs Black=0, Brown=1, Red=2, Orange=3, Yellow=4, Green=5, Blue=6, Violet=7, Grey=8, White=9 — the same digits you'd see on a calculator. In a 4-band resistor, bands 1–2 give the significant digits, band 3 is the multiplier (how many zeros to add, or a decimal shift for gold/silver), and band 4 is the tolerance.</p>
+        <p>5-band resistors add a third significant digit for precision work (usually ±1%), while 6-band parts add a temperature coefficient in ppm/°C for stable-reference circuits. Memorizing the code is easy with the mnemonic "Bad Boys Rape Our Young Girls But Violet Gives Willingly" — or just use this calculator, which renders a visual preview of your resistor as you pick colors.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I read a 4-band resistor color code?</h3>
+        <p>Read the bands left to right: band 1 and band 2 are the first two digits, band 3 is the multiplier (number of zeros), and band 4 is the tolerance. For example Brown-Black-Red-Gold = 10 × 100 = 1000Ω ±5%.</p>
+        <h3>What is the difference between 4-band, 5-band and 6-band resistors?</h3>
+        <p>4-band resistors give 2 significant digits plus multiplier and tolerance (±5% typical). 5-band adds a third significant digit for higher precision (usually ±1%). 6-band adds a temperature coefficient band showing how resistance changes with temperature, in parts per million per °C.</p>
+        <h3>What do the gold and silver bands mean?</h3>
+        <p>Gold and silver serve two roles. As a multiplier (band 3 in 4-band, band 4 in 5-band), gold multiplies by 0.1 and silver by 0.01 — used for very small resistances. As a tolerance band, gold means ±5% and silver means ±10%.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../ohms-law-calculator/index.html">Ohm's Law Calculator</a></li>
+      <li><a href="../unit-converter/index.html">Unit Converter</a></li>
+      <li><a href="../percentage-calculator/index.html">Percentage Calculator</a></li>
+      <li><a href="../number-to-words/index.html">Number to Words</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../index.html">Calculators</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

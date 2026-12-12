@@ -1,0 +1,1954 @@
+{
+  "hn": [
+    {
+      "query": "\"I wish there was a tool\"",
+      "type": "comment",
+      "date": "2026-10-02T07:05:49Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49930621",
+      "text": "&gt; I wish there was a tool I could use to share my documents, activity, etc. directly with the world's major intelligence agencies. oh, good old times of PRISM, rightly bygone. Of course they don't do this now."
+    },
+    {
+      "query": "\"I wish there was a tool\"",
+      "type": "comment",
+      "date": "2026-10-02T04:43:53Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49929915",
+      "text": "I wish there was a tool I could use to share my documents, activity, etc. directly with the world's major intelligence agencies. A marketplace, where the different intelligence agencies could evaluate the value of my digital stuff and then offer me something (like a $5 gift card to Olive Garden), would be really nice."
+    },
+    {
+      "query": "\"I wish there was a tool\"",
+      "type": "comment",
+      "date": "2026-03-08T03:50:06Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=47294229",
+      "text": "I think it's less armchair speculating about the observable outcome, that people are losing their jobs, but the why. AI coding tools aren't making 10x developers, they aren't even making 1.5x developers. They also aren't making \"PMs who code\" or \"designers who code.\" It would be really cool if this was the case, I would be singing the praises of these tools finally realizing Stallman's dream of en"
+    },
+    {
+      "query": "\"I wish there was a tool\"",
+      "type": "comment",
+      "date": "2025-12-23T16:52:18Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=46366838",
+      "text": "I wish there was a tool that also displayed current and accumulated transfer rate per socket&#x2F;process. I use jnettop for this purpose, but I'm unhappy with its user interface."
+    },
+    {
+      "query": "\"I wish there was a tool\"",
+      "type": "comment",
+      "date": "2025-07-31T23:19:42Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=44751318",
+      "text": "I have similar issues over the years on various devices and it has always been frustrating to determine the cause. Power management in general is so inscrutable. I wish there was a tool which let me go back through recent history, even just since the last 100% charge, and tell me why my machine was not sleeping or idling and what was consuming power. Apple has added some energy tools over the year"
+    },
+    {
+      "query": "\"is there a website that\"",
+      "type": "comment",
+      "date": "2025-11-28T11:57:43Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=46077859",
+      "text": "Is there a website that tracks these? That would be a nice divulgation process."
+    },
+    {
+      "query": "\"is there a website that\"",
+      "type": "comment",
+      "date": "2025-08-02T04:12:54Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=44764850",
+      "text": "Is there a website that makes people laugh, I want to laugh once a week？"
+    },
+    {
+      "query": "\"is there a website that\"",
+      "type": "comment",
+      "date": "2025-02-04T18:03:37Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=42936192",
+      "text": "Is there a website that let me auto-queue music based on what I have listened to in the past, and is not a for-profit algorithm like Youtube and Spotify? With Youtube, I feel like I am the product, and they can't wait to put \"sponsored\" songs into my feed."
+    },
+    {
+      "query": "\"is there a website that\"",
+      "type": "comment",
+      "date": "2024-12-31T15:56:02Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=42559470",
+      "text": "yeah what is a general tutorial to this. is there a website that keeps track of keywords to keep track of. also a website that generalizes core nn tech and frontier stuff thats promising."
+    },
+    {
+      "query": "\"is there a website that\"",
+      "type": "story",
+      "date": "2026-07-23T15:16:31Z",
+      "points": 31,
+      "title": "Ask HN: Is there a website that tracks excessive writes to SSDs in OS/app betas?",
+      "url": "https://news.ycombinable.com/item?id=49022990",
+      "text": "Ask HN: Is there a website that tracks excessive writes to SSDs in OS/app betas?"
+    },
+    {
+      "query": "\"is there a website that\"",
+      "type": "story",
+      "date": "2025-07-16T15:55:09Z",
+      "points": 2,
+      "title": "Ask HN: Where can I give my app away for free?",
+      "url": "https://news.ycombinable.com/item?id=44583691",
+      "text": "Ask HN: Where can I give my app away for free?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2026-08-08T07:02:55Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49219501",
+      "text": "What is the stagex story for managing a \"normal\" laptop? Is there a tool that converts an OCI image to a ... rootfs partition? Or such?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2026-07-25T16:32:58Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49049006",
+      "text": "&gt; Yeah, if you're using lossless compression like PNG or GIF, adding a lossy step to reduce the number of colors in the palette can help. Depending on the image context it can also backfire, though not so much for photos, but rather screenshots. E.g. sometimes a 2 color dithered image results in a much bigger PNG than, say 16 colors without dithering, because bigger areas of uniform color compr"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2026-03-27T06:55:11Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=47539741",
+      "text": "How do you do this? Are you just switching between clis? Or is there a tool that uses the models in that way?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2026-03-19T08:50:35Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=47436574",
+      "text": "A noob question: is there a tool that automatically instructs Claude Code to \"continue\" when the token quota is reset after 5h? I am interested in that more than some rather fancy loops."
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2026-02-16T23:00:45Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=47041535",
+      "text": "Is there a tool that preserves the audio? I want both, the transcript and the audio."
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2026-01-26T09:47:36Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=46763616",
+      "text": "Is there a tool that takes an executable, collects all the required .so files and produces either a static executable, or a package that runs everywhere?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2025-12-17T22:38:50Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=46306577",
+      "text": "Not quite the same as Vtuber avatars, but what you said about their software makes me think (hope) you might be able to answer a question I was wondering about the other day: is any software&#x2F;models good enough yet to be able to replace the face of someone talking into a webcam with a different, photorealistic face - either that of a different existing person, or an entirely fictitious face - "
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2025-11-04T07:07:33Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=45808185",
+      "text": "is there a tool that i can use to say stress test the OS as a whole that ll give me a score like how we do apache bench http tests because what is bloat might be very subjective on my part. is there a more objective measure?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2025-11-03T17:35:06Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=45801769",
+      "text": "Is there a tool that can dither to named colors?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2025-09-09T16:19:51Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=45184234",
+      "text": "Is there a tool that you can put between your npm client and npm web servers that serves package versions that are month old and possibly also tracks discovered malware and never serves infected versions?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2025-08-19T10:54:27Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=44950201",
+      "text": "Has anyone identified the SynthID in an image or is there a tool that will determine images are AI generated by checking if it's there?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2025-08-14T18:22:44Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=44903835",
+      "text": "Is there a tool that records the timestamp of each executed command during a build, and when you rebuild, it tells you how much time is left instead of \"building obj 35 out of 1023\" ? Or (for cmake or ninja) use a CSV that says how long each object takes to build and use it to estimate how much is left ?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2025-06-08T14:07:55Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=44217114",
+      "text": "I mean how do you unify it? Is there a tool that will sync&#x2F;unify the history for you?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2025-05-22T09:11:54Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=44060271",
+      "text": "Can it finally work with a large codebase? I have GooglePlay &#x2F; AppStore app coded in Xcode, in C#, ported in Java with Python server. The codebase is large and expansive. It includes web support, server, client, etc... will this \"Gemini Diffusion\" finally allow me to use AI agent to code instead of hiring a programmer? Is there a tool that could help me as of today?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "comment",
+      "date": "2025-04-27T16:22:28Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=43813034",
+      "text": "Is there a tool that can connect to a db and generate its own diagram?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "story",
+      "date": "2025-03-30T02:37:03Z",
+      "points": 5,
+      "title": "Any tools for a customizable trading dashboard (charts, order flow, news, etc.)?",
+      "url": "https://news.ycombinable.com/item?id=43520743",
+      "text": "Any tools for a customizable trading dashboard (charts, order flow, news, etc.)?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "story",
+      "date": "2025-08-30T14:49:14Z",
+      "points": 3,
+      "title": "Ask HN: Language Learning Tool combining ebooks, translations, audiobooks",
+      "url": "https://news.ycombinable.com/item?id=45075127",
+      "text": "Ask HN: Language Learning Tool combining ebooks, translations, audiobooks"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "story",
+      "date": "2026-01-21T13:35:31Z",
+      "points": 2,
+      "title": "Ask HN: How to find companies that use ChatGPT?",
+      "url": "https://news.ycombinable.com/item?id=46705510",
+      "text": "Ask HN: How to find companies that use ChatGPT?"
+    },
+    {
+      "query": "\"is there a tool that\"",
+      "type": "story",
+      "date": "2026-01-02T18:11:34Z",
+      "points": 1,
+      "title": "Show HN: Built Needfind to find my first customers – now dogfooding it on itself",
+      "url": "https://needfind.app",
+      "text": "Show HN: Built Needfind to find my first customers – now dogfooding it on itself"
+    },
+    {
+      "query": "\"how do I automate\"",
+      "type": "comment",
+      "date": "2026-03-24T10:08:01Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=47500545",
+      "text": "I probably missed it in the documentation, but how do I automate the browser with Bombadil? How do I get it to login to my app so I can test authenticated pages? Edit: as others have said, I am having trouble figuring out how to make this work and understanding how to use it, more practical examples of that would be helpful. Looking forward to using this. Thank you!"
+    },
+    {
+      "query": "\"how do I automate\"",
+      "type": "comment",
+      "date": "2026-03-18T14:46:40Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=47426471",
+      "text": "A take with a new frame on the AI jobs debate. Instead of \"will I be automated away,\" think \"how do I automate my current role so I can operate at the next level.\" Every role has an execution layer and a judgment layer — agents eat the execution, you get promoted to pure judgment. Practical advice for ICs, managers, and people building AI products."
+    },
+    {
+      "query": "\"how do I automate\"",
+      "type": "comment",
+      "date": "2025-11-18T13:56:11Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=45966010",
+      "text": "So again, how do I automate Ableton live over a network socket with a standard API? I don't know if you've read the remote control API but it doesn't open a magic socket to remote control Live, you have to code the entire integration and protocol yourself to map whatever API messages you want to Live actions manually. Let's forget about LLMs completely as they are only tangentially relevant to the"
+    },
+    {
+      "query": "\"how do I automate\"",
+      "type": "comment",
+      "date": "2025-10-23T19:12:33Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=45685643",
+      "text": "&gt; but I'd be asking the AI how do I automate the task away AI said “I got this” :)"
+    },
+    {
+      "query": "\"how do I automate\"",
+      "type": "comment",
+      "date": "2025-10-23T19:08:35Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=45685599",
+      "text": "Agreed, this is truly bizarre to me. Is OP not going to have to do this work all over again in x days time once the nodes fill with stale docker assets again? AI can still be helpful here if new to scheduling a simple shell command, but I'd be asking the AI how do I automate the task away, not manually asking the AI to do the thing every time, or using my runners in a fashion that means I don't ha"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-10T21:35:14Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50844921",
+      "text": "My experience is that pretty much every car rental company is equally frustrating to deal with once you go off the happy path. Are there any that you've found are consistently a decent experience?"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-10T04:07:44Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50833361",
+      "text": "I would find it eternally frustrating to be an anthropologist. There's so much guessing they have to do, as the evidence they dig up is very scant."
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-09T14:14:41Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50822827",
+      "text": "Claude and the Claudisms are very much 'uncanny valley' writing. I'm a native English speaker, have been (and have been writing) for over 50 years, but every single bit of text that comes from Claude is very 'odd', and it's permeating every aspect of the web as more people use it. Perhaps it's my AuDHD (which also adds different challenges to writing and expressing myself) that helps notice it mor"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-08T17:39:15Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50811510",
+      "text": "While it's frustrating to constantly get these security incident reports, looking through this report increases my trust in hashicorp. This is an incident where they don't see any public facing effects yet, have quickly identified a security incident, disclosed it with what they know, and provided guidance for how to handle it. Now compare this with the Microsoft outage where it looked like a cons"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-08T13:57:45Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50808338",
+      "text": "I looked through the author's dev page and saw they listed their work as building a site about \"trying to preserve what's left of the honest, unoptimized, human side of the internet.\". But when I looked into that site further (the site is https:&#x2F;&#x2F;losien.to&#x2F; ), the whole thing seems very obviously vibecoded, all of the copy was stilted, LLM-generated etc. That was really frustrating "
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-08T09:13:42Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50805980",
+      "text": "The shitification of the web is a complete disaster and a tragedy. I really miss the pioneering spirit of the 1990s, when the web seemed endless and just as diverse, and you could surf for days on end without experiencing déjà vu. No matter what topic you searched for, Google spit out page after page with results in the thousands. Info and fact gathering were just a click away, as was knowledge. T"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-08T02:51:44Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50803685",
+      "text": "&gt; and the comments were about AI Perhaps it's the case you let the AI \"help\" you a little too much? There are authors who use it to help them write portions of large and information dense articles. There are authors who seem to allow it to spit it out an entire post from a single prompt. Obviously there is a spectrum of quality that results. &gt; Should we disclose every time we click the squig"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-07T00:40:37Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50789525",
+      "text": "It's also very frustrating to see billions of dollars worth of GPU cards flying through the skies when you cannot even buy a single one."
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-06T04:49:25Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50781082",
+      "text": "I've been using 2.5 since yesterday and it's a total winner, but yeah, it's so frustrating to get rate limited by openrouter. The macOS client that I created makes parallel queries to different providers to ameliorate this issue."
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-06T00:48:59Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50779697",
+      "text": "People read books for different things. If you're used to and want what's considered \"very good\" in literary fiction or literary classics... you'll find that sci-fi recommendations and best-of lists are a minefield of books that mostly don't even come close to qualifying as even \"kinda good\" in many respects. Meanwhile, if you're used to page-turner pulpy action, or read novels largely for the sak"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-05T13:40:58Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50773421",
+      "text": "Oh I hadn't checked if the 17GB files were temporary or not. IIRC, it required 17GB but even after freeing up that much space, it continued asking for me which frustrated me and thus even after I had installed the installer, I just ended up uninstalling the installer and stalling my update. Maybe, I will update again but man the experience of updating was quite frustrating to me and just felt like"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-05T13:30:42Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50773317",
+      "text": "It’s always frustrating to me how I cannot try all of these alternative harnesses, because Anthropic locks me into theirs with the subscriptions. I cannot even fathom paying for my usage in API prices, so that’s out of the question. It also means, though, I can never try tools like these…"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-04T13:52:07Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50760717",
+      "text": "I was very surprised. The people questioning hardly ever let him get in a word. They ask a question he start to answer and they start talking over him. It was incredibly frustrating to watch and felt more like a humiliation ritual than anything else."
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-04T13:44:41Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50760625",
+      "text": "They are pretty limited. and frustrating to use I do hope someday Apple provides good old-fashioned code macro means of doing things. Here's an example of a shortcut I made last week that I use several times a day. I would have conversations with Google AI that got much more complicated and long than originally intended - like tens of pages long. I used to very tediously drag to select all that te"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "comment",
+      "date": "2026-12-04T11:56:05Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50759620",
+      "text": "It is really frustrating to watch people who would likely be horrified if their private and intimate photos and data were published as a global curiosity argue vhemently that someone else's private and intimate data is fair game."
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2025-02-06T19:07:58Z",
+      "points": 2,
+      "title": "Solana development too frustrating to learn",
+      "url": "https://old.reddit.com/r/solana/comments/1e3rgun/solana_development_too_frustrating_to_learn/",
+      "text": "Solana development too frustrating to learn"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2025-02-07T18:23:40Z",
+      "points": 321,
+      "title": "Show HN: A website that heatmaps your city based on your housing preferences",
+      "url": "https://theretowhere.com/",
+      "text": "Show HN: A website that heatmaps your city based on your housing preferences"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2025-04-03T13:19:05Z",
+      "points": 311,
+      "title": "Show HN: OpenNutrition – A free, public nutrition database",
+      "url": "https://www.opennutrition.app/search",
+      "text": "Show HN: OpenNutrition – A free, public nutrition database"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2026-07-25T17:34:34Z",
+      "points": 228,
+      "title": "Show HN: Brolly, a plain-text weather forecast site",
+      "url": "https://brolly.sh/forecast/RWFP2qW8",
+      "text": "Show HN: Brolly, a plain-text weather forecast site"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2025-07-23T16:04:30Z",
+      "points": 95,
+      "title": "Show HN: The missing link of a bookstore's tech stack",
+      "url": "https://bookhead.net/",
+      "text": "Show HN: The missing link of a bookstore's tech stack"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2026-01-04T13:08:12Z",
+      "points": 84,
+      "title": "Show HN: I replaced Beads with a faster, simpler Markdown-based task tracker",
+      "url": "https://github.com/wedow/ticket",
+      "text": "Show HN: I replaced Beads with a faster, simpler Markdown-based task tracker"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2025-06-12T00:32:43Z",
+      "points": 21,
+      "title": "Why Companies Use AI to Cut Costs Instead of Building Ambitious Projects",
+      "url": "https://news.ycombinable.com/item?id=44253283",
+      "text": "Why Companies Use AI to Cut Costs Instead of Building Ambitious Projects"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2025-09-05T05:29:59Z",
+      "points": 7,
+      "title": "Show HN: Webapp to organize search for properties when renting/buying",
+      "url": "https://dash.collabnest.app/demo_project/1b0b7472-b2c9-4de5-920d-b0020b7e2186",
+      "text": "Show HN: Webapp to organize search for properties when renting/buying"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2026-03-01T17:19:51Z",
+      "points": 6,
+      "title": "Show HN: I built a tool that turns any API into a CLI for agents",
+      "url": "https://instantcli.com",
+      "text": "Show HN: I built a tool that turns any API into a CLI for agents"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2026-10-25T00:58:57Z",
+      "points": 6,
+      "title": "Ask HN: Why a Great Product Won't Succeed Without a Community",
+      "url": "https://news.ycombinable.com/item?id=50227131",
+      "text": "Ask HN: Why a Great Product Won't Succeed Without a Community"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2026-11-23T09:34:05Z",
+      "points": 6,
+      "title": "Ask HN: How are tech recruiters assessed on their recruiting skills?",
+      "url": "https://news.ycombinable.com/item?id=50609394",
+      "text": "Ask HN: How are tech recruiters assessed on their recruiting skills?"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2025-04-30T08:10:30Z",
+      "points": 6,
+      "title": "Show HN: I got tired of the RabbitMQ web UI, so I built a real IDE",
+      "url": "https://rabbitgui.com/",
+      "text": "Show HN: I got tired of the RabbitMQ web UI, so I built a real IDE"
+    },
+    {
+      "query": "\"frustrating to\"",
+      "type": "story",
+      "date": "2026-09-24T23:59:24Z",
+      "points": 5,
+      "title": "Ask HN: How do you feel about the new $500 OpenAI subscription?",
+      "url": "https://news.ycombinable.com/item?id=49838409",
+      "text": "Ask HN: How do you feel about the new $500 OpenAI subscription?"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-11-19T15:21:50Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50561266",
+      "text": "Interesting that Zoom (sorry I did not use Teams) uses popups when you try to join from the browser so I have to manually open that popup blocked by my browser. While in a browser version of Element I can make calls without any stupid popups and having to reject suggestions to install an app."
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-11-11T14:19:50Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50453742",
+      "text": "I've waited for Internet-connected devices to get better but honestly, the experience continues to be terrible. A few anecdotes: 1. I bought some highly-rated smart plugs on Amazon. They make their own Wifi network to connect to to configure. Never got them to work. They're sitting in a box somewhere; 2. I bought a new LG washer&#x2F;dryer that happened to be Internet connected. I tried to connect"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-11-11T01:07:35Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50448563",
+      "text": "Little tangent but I have how every Steam auto-update resets Blender to default state, so I have to manually reinstall all my plugins again."
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-11-07T23:40:40Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50409112",
+      "text": "You are sorely missing the point. You made the constraint the specific and only focus of the task. The example from the OP pertains to non-filename-related-tasks that have an additional specification added on to them. If your filenames need to be lowercase for all tasks, not just specifically filename-related tasks, you start running into problems. &gt; you're expecting to use it without steering "
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-10-22T00:18:02Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50189433",
+      "text": "It's crazy how bad Dot has been with stuff like this. You'd think it would be able to (and need to be able to) edit a lot of environment settings, tunnels, plugins, etc., but I keep running into issues. For example, I wanted to make a Codex plugin to give it the ability to steer Codex agents running within my own infrastructure, tunneling in via Tailscale. Ended up just giving up and going with a "
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-10-19T08:10:10Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50149676",
+      "text": "My only problem with herdr is its propensity to randomly crash and take out the whole session. At one point it was crashing once or twice a day, recently it’s more like every two weeks, but it still crashes. I have auto session resume on but that still means ongoing work is interrupted and I have to manually restart all the long running non-agent processes. As a result I still run sessions and pro"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-10-13T20:52:51Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50078568",
+      "text": "CheckIn IS great, I use it daily since \"when are you coming home\" is otherwise something I'd be asked. Infuriatingly though it appears to have zero data saving of preferences. I have to manually type my home address and select driving mode, every single time. It's like 30 taps when it could be 1. I sent them a Radar. I'm sure it will never be looked at. Just now, I realized I can just vibecode my "
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-10-13T19:18:26Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50077120",
+      "text": "Here are some reasons I don't use Safari in place of Chrome for certain things: - it doesn't like to serialize the state of tabs. Chrome is pretty good at somehow snapshotting the entire state of tabs to the point where it can be reconstructed after relaunch, even offline. - webpage loading is sort of janky. Chrome will show the webpage streaming in live, but Safari will simply freeze in place unt"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-10-07T21:00:16Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49998743",
+      "text": "Did I get this wrong, is this not meant for manual pointing? In which case corrected does not seem the right description, it will observe the sky rotation and add 15\" to the pointing error every second, I have to manually correct that when things move out of the field of view."
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-10-03T14:00:34Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49944342",
+      "text": "The feature I don't want to pay for but would be nice to have: deeper level proxied wildcards. &gt; If you want to proxy a wildcard DNS record on a deeper level like .www.mycoolwebpage.xyz you can subscribe to Cloudflare Advanced Certificate Manager and get a certificate that is covering that wildcard ¹ ² When building out services in my smart home, I started with something like 'home.domain.com'."
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-09-29T17:05:47Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49896566",
+      "text": "&gt; Gambling is genuinely the scariest drug Every personality has something, it seems, that it tends to get addicted to if given the chance. Gambling has never been that to me. I get bored with most of the games and upset at losing money—even if I net win, I’m irritated about the incremental losses. On the other hand, I have to manually keep track of how many days in a month I drink because if I "
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-09-23T20:50:11Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49822382",
+      "text": "I'm not necessarily a software engineer, but I do a lot of coding for my cybersecurity projects. I find it's very helpful to have AI generate the first \"batch\" of code, but I do it in a very unusual manner. I don't use agents, I just use an LLM, and I review the code before I ever hit \"copy\" so I ensure I'm not outsourcing my thinking to a bot. Anyway, when it comes time to make a project, I first"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-09-21T20:15:52Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49792767",
+      "text": "Every time I turn on my M5 I have to manually turn apple intelligence off. Clearly a poor buy on my part"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-09-17T07:10:21Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49737423",
+      "text": "I see Work as the mode where you can generate and edit files without manual intervention. I tell chat to recommend me some books based on some of my favourites. Chat does it. I read some of them, liked some, disliked few. I give chat that information, it recommends me based on those, now I don't know which of the entries are relevant or not. I don't want lock-in, so I try my best to tell it to gen"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "comment",
+      "date": "2026-09-14T23:29:06Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49705660",
+      "text": "Just launched an endless Mad Libs style fill-in-the-blank story generator. My kiddos (and we parents) love the format, but we never carried around the paper booklets, and this way we can write them about whatever we want (obviously mostly spaceships and farts). I built out a family library so everything's synced regardless of which parent drove to practice that day. Getting all the product right ("
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "story",
+      "date": "2026-06-17T23:14:37Z",
+      "points": 13,
+      "title": "Show HN: ML condenses billions of logs into a tiny snapshot your LLM can debug",
+      "url": "https://github.com/Rocketgraph/rocketgraph",
+      "text": "Show HN: ML condenses billions of logs into a tiny snapshot your LLM can debug"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "story",
+      "date": "2025-05-08T21:37:17Z",
+      "points": 5,
+      "title": "Why do websites prevent pasting via onpaste=\"return false;\"",
+      "url": "https://news.ycombinable.com/item?id=43931609",
+      "text": "Why do websites prevent pasting via onpaste=\"return false;\""
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "story",
+      "date": "2026-06-16T14:06:30Z",
+      "points": 4,
+      "title": "Ask HN: Why aren't hardware passkeys used for access token creation?",
+      "url": "https://news.ycombinable.com/item?id=48555543",
+      "text": "Ask HN: Why aren't hardware passkeys used for access token creation?"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "story",
+      "date": "2026-06-28T09:46:53Z",
+      "points": 3,
+      "title": "Show HN: Claudete – Command a legion of Claude Code instances and shells",
+      "url": "https://claudete.co",
+      "text": "Show HN: Claudete – Command a legion of Claude Code instances and shells"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "story",
+      "date": "2026-10-24T18:17:19Z",
+      "points": 3,
+      "title": "Ask HN: Windows Signing for FOSS Projects",
+      "url": "https://news.ycombinable.com/item?id=50223730",
+      "text": "Ask HN: Windows Signing for FOSS Projects"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "story",
+      "date": "2026-10-11T13:19:34Z",
+      "points": 2,
+      "title": "Show HN: A Safari extension to accelerate animated WebP images",
+      "url": "https://github.com/IliaMManolov/safari-animated-webp-extension",
+      "text": "Show HN: A Safari extension to accelerate animated WebP images"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "story",
+      "date": "2026-02-26T04:09:16Z",
+      "points": 2,
+      "title": "Show HN: Oh-My-OpenClaw – agent orchestration for coding, from Discord/Telegram",
+      "url": "https://github.com/happycastle114/oh-my-openclaw",
+      "text": "Show HN: Oh-My-OpenClaw – agent orchestration for coding, from Discord/Telegram"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "story",
+      "date": "2025-12-24T16:34:59Z",
+      "points": 1,
+      "title": "Show HN: I built the fastest AI app builder that I can find",
+      "url": "https://vibes.higashi.blog/",
+      "text": "Show HN: I built the fastest AI app builder that I can find"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "story",
+      "date": "2026-02-11T04:06:42Z",
+      "points": 1,
+      "title": "Show HN: Obsidian Visual Skills – Generate Canvas, Excalidraw, Mermaid from Text",
+      "url": "https://github.com/axtonliu/axton-obsidian-visual-skills",
+      "text": "Show HN: Obsidian Visual Skills – Generate Canvas, Excalidraw, Mermaid from Text"
+    },
+    {
+      "query": "\"I have to manually\"",
+      "type": "story",
+      "date": "2026-01-28T18:12:00Z",
+      "points": 1,
+      "title": "Show HN: Built an app to replace our failed group podcast experiment",
+      "url": "https://roadsaudio.com/college",
+      "text": "Show HN: Built an app to replace our failed group podcast experiment"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-11-13T21:00:29Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50489581",
+      "text": "That's a lot of emotional appeal -- people who believe there's a reasonable explanation are \"apologizing\" (which is bizarre, because they obviously are not), Google is \"bullying\" and of course the old think of the children. There has to be a better way to disagree with people?"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-11-12T15:51:12Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50469394",
+      "text": "I see the merit in keeping a decentralized archive for open models. But there has to be a better way to do it vs keeping it behind auth and an application form."
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-11-09T16:09:45Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50427477",
+      "text": "But cultivating those takes so much time and is geographically limited. The quality is also less, as the pool of people is so much smaller. But I admit, in-person is more rewarding (for me personally, in the longer term). I'm debating living in a van to have continued geographic flexibility in choosing social interactions of quality. But there has to be a better way, right? As for now, I cling dea"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-11-01T00:33:09Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50321641",
+      "text": "It's still far cheaper, faster, and less wasteful to wash by hand. It's just that the technique required to achieve that is... controversial? It's definitely always so misrepresented you'd swear it's the \"before\" part of a 90s informercial shot in black and white with a frustrated idiot failing at a simple task before throwing their hands up and pleading that \"there has to be a better way\". Dishwa"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-10-28T16:58:22Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50276750",
+      "text": "The better way then comes with the drawback where one vendor has all the power. Then someone would ask \"there has to be a better way\" again, when the reason for the new inconvenience gets forgotten, and it oscillates."
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-10-28T15:59:58Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50275856",
+      "text": "Following the eMudhra incident I made a tool to distrust all except the 30 most essential CAs on my Linux and Windows systems ( https:&#x2F;&#x2F;github.com&#x2F;hyperreality&#x2F;distrust ). I was shocked at how messy the situation is on Linux, with browsers, CLI tools, programming languages all having their own stores and distros building the bundles differently (update-ca-certificates in Debian"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-10-10T17:24:25Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50035073",
+      "text": "Yes, always felt this was ridiculous. There has to be a better way to solve this."
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-10-08T20:00:54Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=50011266",
+      "text": "Considering how many of these adds have more than a hundred of local applicants, and still end up hiring people that are not from North America it is quite clear they do not intend to follow the intent of the law. Let's be honest they want a captive workforce that depends upon them to stay in the USA and build a life. There has to be a better way to does not make them captive, and allows Americans"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-09-23T09:50:16Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49813664",
+      "text": "I keep googling the same tc commands. I keep copy-pasting things I didn't want to understand again. I keep thinking: \"there has to be a better way to say this.\" So I wrote netbad. This is the tool that worked for me. It may or may not work for you. That's fine."
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-09-11T12:58:16Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49657687",
+      "text": "As if CSS is pinnacle of software engineering. You can't learn it, you have to keep up all the damn time. It was an elegant concept for its time but it ran off rails, hence all the hacks. Can't we move on? FE webdev is duct tape over duct tape with chewing gum here and there. These days, when I fire up the inspector, the output is panic-inducing. There has to be a better way."
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-08-14T18:13:03Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49302545",
+      "text": "There has to be a better way of sharing config , a profile of sorts you can upload and share"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-08-08T20:09:05Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49225409",
+      "text": "PKL files and the entire multiprocessing paradigm is one of the worst experiences I’ve ever had with a programming language feature. Surely there has to be a better way."
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-08-07T06:22:05Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=49206576",
+      "text": "While I'm impressed with Framework's handling of this issue, I can't help but notice how this was yet another analytics platform breach. CRM tools and analytics platforms (Salesforce, Mixpanel, now Metabase - I'm sure I'm forgetting some) are common vectors to get access to customer metadata these days. I don't see a solution to this in the near future. I initially thought up something quite simpl"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-07-04T03:38:32Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=48782449",
+      "text": "Seems like Wikipedia sucks at enforcing its policy from what I am reading? There has to be a better way to do this at that scale than just \"oh we forgot to notice it and now its too awkward to remove it\"? Maybe i am missing something idk"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "comment",
+      "date": "2026-06-18T21:41:51Z",
+      "points": 0,
+      "title": "",
+      "url": "https://news.ycombinable.com/item?id=48592035",
+      "text": "There has to be a better way of representing a population than our current system. There is just no way you can represent real, complex, demographics in a fair and proportional way -- there are an unlimited number of ways to categorize people, and by grouping them one way you will often exclude grouping them in other, and perhaps not less significant ways. What you end up with is a very skewed rep"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "story",
+      "date": "2025-11-09T11:22:18Z",
+      "points": 40,
+      "title": "There has to be a better way to make titanium",
+      "url": "https://www.orcasciences.com/articles/there-has-to-be-a-better-way-to-make-titanium",
+      "text": "There has to be a better way to make titanium"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "story",
+      "date": "2025-11-14T20:22:34Z",
+      "points": 13,
+      "title": "There has to be a better way to make titanium",
+      "url": "https://www.orcasciences.com/articles/there-has-to-be-a-better-way-to-make-titanium",
+      "text": "There has to be a better way to make titanium"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "story",
+      "date": "2025-11-06T21:24:50Z",
+      "points": 9,
+      "title": "There has to be a better way to make titanium",
+      "url": "https://www.orcasciences.com/articles/there-has-to-be-a-better-way-to-make-titanium",
+      "text": "There has to be a better way to make titanium"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "story",
+      "date": "2025-03-11T09:46:11Z",
+      "points": 1,
+      "title": "Created 6 GoogleDocs guides for my mom's new laptop there has to be a better way",
+      "url": "https://inxtruc.com/en/survey",
+      "text": "Created 6 GoogleDocs guides for my mom's new laptop there has to be a better way"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "story",
+      "date": "2025-10-09T19:03:38Z",
+      "points": 14,
+      "title": "Ask HN: Does anyone want to take on the payment processing networks with me?",
+      "url": "https://news.ycombinable.com/item?id=45531720",
+      "text": "Ask HN: Does anyone want to take on the payment processing networks with me?"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "story",
+      "date": "2025-12-26T14:22:49Z",
+      "points": 3,
+      "title": "Ask HN: If browsers had an alternative to JavaScript, what would that be?",
+      "url": "https://news.ycombinable.com/item?id=46392217",
+      "text": "Ask HN: If browsers had an alternative to JavaScript, what would that be?"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "story",
+      "date": "2025-04-10T13:53:12Z",
+      "points": 3,
+      "title": "Show HN: KeyboardStack – Control your macOS mouse with keyboard",
+      "url": "https://keyboardstack.com",
+      "text": "Show HN: KeyboardStack – Control your macOS mouse with keyboard"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "story",
+      "date": "2025-10-15T02:42:50Z",
+      "points": 2,
+      "title": "Ask HN: Parents, have you ever missed deadlines to book kids' summer programs?",
+      "url": "https://news.ycombinable.com/item?id=45587540",
+      "text": "Ask HN: Parents, have you ever missed deadlines to book kids' summer programs?"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "story",
+      "date": "2025-12-18T14:18:48Z",
+      "points": 2,
+      "title": "Ask HN: How to manage inbound calls/ emails/ texts etc.",
+      "url": "https://news.ycombinable.com/item?id=46312972",
+      "text": "Ask HN: How to manage inbound calls/ emails/ texts etc."
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "story",
+      "date": "2025-12-05T08:42:54Z",
+      "points": 2,
+      "title": "Show HN: The Forge Calculator – Instant results for complex crafting math",
+      "url": "https://theforgecalculator.online",
+      "text": "Show HN: The Forge Calculator – Instant results for complex crafting math"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "story",
+      "date": "2026-09-05T01:08:49Z",
+      "points": 1,
+      "title": "Show HN: Video Wall Live – View all your Ring cameras at once, on the big screen",
+      "url": "https://ring.com/pages/appstore/video-wall-live",
+      "text": "Show HN: Video Wall Live – View all your Ring cameras at once, on the big screen"
+    },
+    {
+      "query": "\"there has to be a better way\"",
+      "type": "story",
+      "date": "2025-03-19T20:12:49Z",
+      "points": 1,
+      "title": "Show HN: Twistail – React UI components that blend Tremor and shadcn/UI",
+      "url": "https://twistail.com/",
+      "text": "Show HN: Twistail – React UI components that blend Tremor and shadcn/UI"
+    }
+  ],
+  "se": [
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "How Can I add HTML And CSS Into PDF",
+      "views": 962866,
+      "answers": 30,
+      "accepted": true,
+      "score": 1724,
+      "tags": "php,html,css,pdf,pdf-generation",
+      "url": "https://stackoverflow.com/questions/391005/how-can-i-add-html-and-css-into-pdf",
+      "body": "I have an HTML (not XHTML) document that renders fine in Firefox 3 and IE 7. It uses fairly basic CSS to style it and renders fine in HTML. I'm now after a way of converting it to PDF. I have tried: DOMPDF : it had huge problems with tables. I factored out my large nested tables and it helped (befor"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "Merge / convert multiple PDF files into one PDF",
+      "views": 1364785,
+      "answers": 23,
+      "accepted": true,
+      "score": 1667,
+      "tags": "linux,pdf,merge,command-line-interface",
+      "url": "https://stackoverflow.com/questions/2507766/merge-convert-multiple-pdf-files-into-one-pdf",
+      "body": "How could I merge / convert multiple PDF files into one large PDF file? I tried the following, but the content of the target file was not as expected: convert file1.pdf file2.pdf merged.pdf I need a very simple/basic command line (CLI) solution. Best would be if I could pipe the output of the merge "
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "Proper MIME media type for PDF files",
+      "views": 1284787,
+      "answers": 3,
+      "accepted": true,
+      "score": 1534,
+      "tags": "pdf,http-headers,mime-types,content-type",
+      "url": "https://stackoverflow.com/questions/312230/proper-mime-media-type-for-pdf-files",
+      "body": "When working with PDFs, I've run across the MIME types application/pdf and application/x-pdf among others. Is there a difference between these two types, and if so what is it? Is one preferred over the other? I'm working on a web app which must deliver huge amounts of PDFs and I want to do it the co"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "Recommended way to embed PDF in HTML?",
+      "views": 2020104,
+      "answers": 24,
+      "accepted": true,
+      "score": 1398,
+      "tags": "html,pdf",
+      "url": "https://stackoverflow.com/questions/291813/recommended-way-to-embed-pdf-in-html",
+      "body": "What is the recommended way to embed PDF in HTML? iFrame? Object? Embed? What does Adobe say itself about it? In my case, the PDF is generated on the fly, so it can't be uploaded to a third-party solution prior to flushing it."
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "ImageMagick security policy &#39;PDF&#39; blocking conversion",
+      "views": 486712,
+      "answers": 16,
+      "accepted": true,
+      "score": 916,
+      "tags": "linux,ubuntu,pdf,imagemagick,imagemagick-convert",
+      "url": "https://stackoverflow.com/questions/52998331/imagemagick-security-policy-pdf-blocking-conversion",
+      "body": "The Imagemagick security policy seems to be not allowing me perform this conversion from pdf to png. Converting other extensions seem to be working, just not from pdf. I haven't changed any of the imagemagick settings since I installed it... I am using Arch Linux, if the OS matters. user@machine $ c"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "Inserting a PDF file in LaTeX",
+      "views": 1297588,
+      "answers": 7,
+      "accepted": true,
+      "score": 756,
+      "tags": "pdf,latex,include",
+      "url": "https://stackoverflow.com/questions/2739159/inserting-a-pdf-file-in-latex",
+      "body": "I am trying to insert a PDF or doc file as an appendix in my LaTeX file. Do you know how I can do this?"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "Convert HTML to PDF in .NET",
+      "views": 964322,
+      "answers": 26,
+      "accepted": false,
+      "score": 529,
+      "tags": "c#,html,pdf,itext",
+      "url": "https://stackoverflow.com/questions/564650/convert-html-to-pdf-in-net",
+      "body": "I want to generate a PDF by passing HTML contents to a function. I have made use of iTextSharp for this but it does not perform well when it encounters tables and the layout just gets messy. Is there a better way?"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "Convert PDF to image with high resolution",
+      "views": 553151,
+      "answers": 24,
+      "accepted": true,
+      "score": 462,
+      "tags": "pdf,imagemagick",
+      "url": "https://stackoverflow.com/questions/6605006/convert-pdf-to-image-with-high-resolution",
+      "body": "I'm trying to use the command line program convert to take a PDF into an image (JPEG or PNG). Here is one of the PDFs that I'm trying to convert. I want the program to trim off the excess white-space and return a high enough quality image that the superscripts can be read with ease. This is my curre"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "Python module for converting PDF to text",
+      "views": 468906,
+      "answers": 13,
+      "accepted": true,
+      "score": 420,
+      "tags": "python,pdf,text-extraction,pdf-scraping",
+      "url": "https://stackoverflow.com/questions/25665/python-module-for-converting-pdf-to-text",
+      "body": "Is there any python module to convert PDF files into text? I tried one piece of code found in Activestate which uses pypdf but the text generated had no space between and was of no use."
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "How to extract text from a PDF file via python?",
+      "views": 862007,
+      "answers": 31,
+      "accepted": false,
+      "score": 397,
+      "tags": "python,pdf",
+      "url": "https://stackoverflow.com/questions/34837707/how-to-extract-text-from-a-pdf-file-via-python",
+      "body": "I'm extracting this PDF 's text using the PyPDF2 Python package (version 1.27.2): import PyPDF2 with open(&quot;sample.pdf&quot;, &quot;rb&quot;) as pdf_file: read_pdf = PyPDF2.PdfFileReader(pdf_file) number_of_pages = read_pdf.getNumPages() page = read_pdf.pages[0] page_content = page.extractText()"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "Fast and Lean PDF Viewer for iPhone / iPad / iOS - tips and hints?",
+      "views": 104461,
+      "answers": 3,
+      "accepted": true,
+      "score": 379,
+      "tags": "ios,swift,pdf,calayer,apple-pdfkit",
+      "url": "https://stackoverflow.com/questions/3889634/fast-and-lean-pdf-viewer-for-iphone-ipad-ios-tips-and-hints",
+      "body": "There has been many Questions recently about drawing PDF's. Yes, you can render PDF's very easily with a UIWebView but this cant give the performance and functionality that you would expect from a good PDF viewer. You can draw a PDF page to a CALayer or to a UIImage . Apple even have sample code to "
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "How can I convert a series of images to a PDF from the command line on Linux?",
+      "views": 250480,
+      "answers": 2,
+      "accepted": true,
+      "score": 355,
+      "tags": "image,bash,pdf",
+      "url": "https://stackoverflow.com/questions/8955425/how-can-i-convert-a-series-of-images-to-a-pdf-from-the-command-line-on-linux",
+      "body": "I have a scanning server I wrote in CGI and Bash. I want to be able to convert a bunch of images (all in one folder) to a PDF from the command line. How can that be done?"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "How to display PDF file in HTML?",
+      "views": 1226751,
+      "answers": 17,
+      "accepted": false,
+      "score": 336,
+      "tags": "html,pdf",
+      "url": "https://stackoverflow.com/questions/17784037/how-to-display-pdf-file-in-html",
+      "body": "I have an auto generated PDF file by itext and I need to display that PDF file in HTML. My question is: How to display a local PDF file in HTML using pdf.js ? Should that PDF file be generated by some standards?"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "Generating PDF files with JavaScript",
+      "views": 614943,
+      "answers": 6,
+      "accepted": true,
+      "score": 334,
+      "tags": "tooling-recommendation,javascript,pdf,pdf-generation",
+      "url": "https://stackoverflow.com/questions/742271/generating-pdf-files-with-javascript",
+      "body": "I’m trying to convert XML data into PDF files from a web page and I was hoping I could do this entirely within JavaScript. I need to be able to draw text, images and simple shapes. I would love to be able to do this entirely in the browser."
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "How do I force files to open in the browser instead of downloading (PDF)?",
+      "views": 541769,
+      "answers": 14,
+      "accepted": false,
+      "score": 329,
+      "tags": "pdf,http-headers,browser,embed,embedding",
+      "url": "https://stackoverflow.com/questions/6293893/how-do-i-force-files-to-open-in-the-browser-instead-of-downloading-pdf",
+      "body": "Is there a way to force PDF files to open in the browser when the option \"Display PDF in browser\" is unchecked? I tried using the embed tag and an iframe, but it only works when that option is checked. What can I do?"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "How to search contents of multiple pdf files?",
+      "views": 151947,
+      "answers": 15,
+      "accepted": true,
+      "score": 309,
+      "tags": "linux,pdf,full-text-search,grep,debian",
+      "url": "https://stackoverflow.com/questions/4643438/how-to-search-contents-of-multiple-pdf-files",
+      "body": "How could I search the contents of PDF files in a directory/subdirectory? I am looking for some command line tools. It seems that grep can't search PDF files."
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "Merge PDF files",
+      "views": 427009,
+      "answers": 18,
+      "accepted": true,
+      "score": 308,
+      "tags": "python,pdf,file-io,pypdf",
+      "url": "https://stackoverflow.com/questions/3444645/merge-pdf-files",
+      "body": "Is it possible, using Python, to merge separate PDF files? Assuming so, I need to extend this a little further. I am hoping to loop through folders in a directory and repeat this procedure. And I may be pushing my luck, but is it possible to exclude a page that is contained in each of the PDFs (my r"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "Is it possible to embed animated GIFs in PDFs?",
+      "views": 746251,
+      "answers": 8,
+      "accepted": true,
+      "score": 257,
+      "tags": "pdf,animated-gif",
+      "url": "https://stackoverflow.com/questions/9009771/is-it-possible-to-embed-animated-gifs-in-pdfs",
+      "body": "Is it possible to embed animated GIFs in PDFs? And how might I go about such a thing? are there any dangers I should be aware of? For some more details on why I think it's a good thing and how it helps feel free to see this post . I didn't think it was appropriately well-formed enough for SE. As an "
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "How to convert a Markdown file to PDF",
+      "views": 528818,
+      "answers": 15,
+      "accepted": false,
+      "score": 255,
+      "tags": "pdf,markdown,pandoc",
+      "url": "https://stackoverflow.com/questions/17630486/how-to-convert-a-markdown-file-to-pdf",
+      "body": "I have a Markdown file that I wish to convert to PDF so that I can upload it on Speakerdeck. I am using Pandoc to convert from markdown to PDF. My problem is I can't specify what content should go on what page of the PDF, because Markdown doesn't provide any feature like that. E.g., Markdown: ###Hel"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "pdf",
+      "title": "How do I convert Word files to PDF programmatically?",
+      "views": 418247,
+      "answers": 8,
+      "accepted": true,
+      "score": 235,
+      "tags": "c#,vb.net,pdf,ms-word",
+      "url": "https://stackoverflow.com/questions/607669/how-do-i-convert-word-files-to-pdf-programmatically",
+      "body": "I have found several open-source/freeware programs that allow you to convert .doc files to .pdf files, but they're all of the application/printer driver variety, with no SDK attached. I have found several programs that do have an SDK allowing you to convert .doc files to .pdf files, but they're all "
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "TypeError: Could not build a TypeSpec with type KerasTensor",
+      "views": 24604,
+      "answers": 6,
+      "accepted": true,
+      "score": 14,
+      "tags": "python,tensorflow,machine-learning,image-processing,deep-learning",
+      "url": "https://stackoverflow.com/questions/65383964/typeerror-could-not-build-a-typespec-with-type-kerastensor",
+      "body": "I am a newbie to deep learning so while I am trying to build a Masked R-CNN model for training my Custom Dataset I am getting an error which reads: TypeError: Could not build a TypeSpec for &lt;KerasTensor: shape=(None, None, 4) dtype=float32 (created by layer 'tf.math.truediv')&gt; with type KerasT"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "Fastest way to create animated gifs from mp4",
+      "views": 11205,
+      "answers": 4,
+      "accepted": false,
+      "score": 13,
+      "tags": "linux,image-processing,ffmpeg,imagemagick,animated-gif",
+      "url": "https://stackoverflow.com/questions/17221481/fastest-way-to-create-animated-gifs-from-mp4",
+      "body": "I have to batch process a very high number(200,000+) of short mp4s(less then 10s) into animated gifs. I think I have tried every possible command line way of doing it, but it still takes too long to produce quality gifs. Currently I use ffmpeg to unpack image(jpg) frames, and image magick convert to"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "Converting Jpeg images to Bmp - some images come out blue",
+      "views": 14107,
+      "answers": 4,
+      "accepted": true,
+      "score": 10,
+      "tags": "delphi,image-processing,graphics,jpeg",
+      "url": "https://stackoverflow.com/questions/8915466/converting-jpeg-images-to-bmp-some-images-come-out-blue",
+      "body": "There are some Jpg images which Delphi doesn't seem to like. It appears to be specific with the files I'm loading. And the procedure is simple - a) load Jpg image to TJpegImage , b) Assign Jpg object to a TBitmap object, and c) Save and/or display Bmp image. For some reason, these pictures keep comi"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "How to convert my photos to webp format of Google in windows 8.1?",
+      "views": 14500,
+      "answers": 3,
+      "accepted": true,
+      "score": 10,
+      "tags": "powershell,image-processing,cmd,image-compression,webp",
+      "url": "https://stackoverflow.com/questions/24484272/how-to-convert-my-photos-to-webp-format-of-google-in-windows-8-1",
+      "body": "I want to convert my photos from jpg, gif, and png to WebP format. When I'm trying to use CMD for using cwebp command, I got this error message : 'cwebp' is not recognized as an internal or external command, operable program or batch file. What should do I do? I've downloaded all the files needed su"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "Why bilinear scaling of images with PIL and pytorch produces different results?",
+      "views": 9386,
+      "answers": 3,
+      "accepted": true,
+      "score": 8,
+      "tags": "python,image-processing,pytorch,python-imaging-library",
+      "url": "https://stackoverflow.com/questions/60949936/why-bilinear-scaling-of-images-with-pil-and-pytorch-produces-different-results",
+      "body": "In order to feed an image to the pytorch network I first need to downscale it to some fixed size. At first I've done it using PIL.Image.resize() method, with interpolation mode set to BILINEAR. Then I though it would be more convenient to first convert a batch of images to pytorch tensor and then us"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "Remove all except one colour from an image (commandline or code)",
+      "views": 6358,
+      "answers": 2,
+      "accepted": true,
+      "score": 6,
+      "tags": "image-processing,imagemagick",
+      "url": "https://stackoverflow.com/questions/29742123/remove-all-except-one-colour-from-an-image-commandline-or-code",
+      "body": "I would like to extract a single colour (e.g. #a87830) from an image, changing every other colour to white. The input can be a bit noisy, so adjacent pixels of a close colour could be included. Ideally all non-white pixels at the end would be converted to black (i.e. output is a 1-bit-depth image). "
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "Image classification in Caffe always returns same class",
+      "views": 2272,
+      "answers": 1,
+      "accepted": false,
+      "score": 5,
+      "tags": "python,image-processing,deep-learning,caffe,pycaffe",
+      "url": "https://stackoverflow.com/questions/36917601/image-classification-in-caffe-always-returns-same-class",
+      "body": "I have an issue with an image classification in caffe. I use the imagenet model (from the caffe tutorial) for classification of data I created, but I always get the same classification result (same class, i.e. class 3). This is how I proceed: I use caffe for windows and Python as an interface (1) I "
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "To convert a batch Labelme json files to a set of images and labels using anaconda prompt",
+      "views": 8592,
+      "answers": 5,
+      "accepted": true,
+      "score": 5,
+      "tags": "python,image-processing,cmd",
+      "url": "https://stackoverflow.com/questions/61537887/to-convert-a-batch-labelme-json-files-to-a-set-of-images-and-labels-using-anacon",
+      "body": "I have a dataset of image masks that were generated by the Labelme tool as JSON files and on the Github tutorial ( https://github.com/wkentaro/labelme/tree/master/examples/tutorial ) it shows to change the JSON file into an image file we use the following command line code labelme_json_to_dataset ap"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "How to convert an .ICO to .PNG with Python?",
+      "views": 4171,
+      "answers": 2,
+      "accepted": true,
+      "score": 4,
+      "tags": "python,image,image-processing,png,ico",
+      "url": "https://stackoverflow.com/questions/4631683/how-to-convert-an-ico-to-png-with-python",
+      "body": "I'm trying to convert a batch of .ICO images over to .PNG images in Python. I have quite a few images to go through so I'd like to find a programmatic solution. I've tried using PIL but I can't seem to get the images and transparency to come out correctly. I'd prefer to use Python but if it can't be"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "Is there a way to set some data into an image",
+      "views": 137,
+      "answers": 2,
+      "accepted": true,
+      "score": 4,
+      "tags": "php,image-processing",
+      "url": "https://stackoverflow.com/questions/8832427/is-there-a-way-to-set-some-data-into-an-image",
+      "body": "Let me explain what I am trying to do, I am building a command line tool with PHP that uses these programs to optimize images for the web... imagemagick to determine file type and convert non-animated gif's to png gifsicle to optimize Animated Gif images jpegtran to optimize jpg images pngcrush to o"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "How can I convert from a Netpbm image to a Gtk pixbuf (in Haskell)?",
+      "views": 360,
+      "answers": 1,
+      "accepted": true,
+      "score": 4,
+      "tags": "haskell,image-processing,gtk",
+      "url": "https://stackoverflow.com/questions/16386738/how-can-i-convert-from-a-netpbm-image-to-a-gtk-pixbuf-in-haskell",
+      "body": "I'm working on an application in which the best way I have (so far) found to manipulate images is with the Graphics.Netpbm library. I'll be delegating many operations, such as raw file development, to an external application, and I just wanted a very clean well-supported format. I actually got it wo"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "Converting raw images with Electron js",
+      "views": 1468,
+      "answers": 2,
+      "accepted": false,
+      "score": 4,
+      "tags": "image-processing,electron",
+      "url": "https://stackoverflow.com/questions/34064432/converting-raw-images-with-electron-js",
+      "body": "I'd like to build an Electron app that batch converts raw (CR2 in specific) images to JPG and than resizes them. But all the image processing libraries I've seen use some external image processing library such as imagemagick. Is there a way to ship these libraries along the Electron app, or work aro"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "Convert image to proper dimension PyTorch",
+      "views": 11773,
+      "answers": 1,
+      "accepted": true,
+      "score": 4,
+      "tags": "python,numpy,image-processing,deep-learning,pytorch",
+      "url": "https://stackoverflow.com/questions/50657449/convert-image-to-proper-dimension-pytorch",
+      "body": "I have an input image, as numpy array of shape [H, W, C] where H - height, W - width and C - channels. I want to convert it into [B, C, H, W] where B - batch size, which should be equal to 1 every time, and changing the place for C. _image = np.array(_image) h, w, c = _image.shape image = torch.from"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "Alternative method to detect small grains beside larger ones in HED algorithm",
+      "views": 832,
+      "answers": 1,
+      "accepted": false,
+      "score": 3,
+      "tags": "python,image,opencv,image-processing,computer-vision",
+      "url": "https://stackoverflow.com/questions/60270336/alternative-method-to-detect-small-grains-beside-larger-ones-in-hed-algorithm",
+      "body": "My main task in my project is to detect the properties of the polygons encountered in the images of soil particles ,I use HED algorithm to detect the borders of the grains in the image as it is very intelligent in detecting the borders efficiently and is not affected by the noise in the image ,and i"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "Convert internal transparent pixels to white pixels",
+      "views": 724,
+      "answers": 1,
+      "accepted": true,
+      "score": 2,
+      "tags": "image,image-processing,imagemagick",
+      "url": "https://stackoverflow.com/questions/22153469/convert-internal-transparent-pixels-to-white-pixels",
+      "body": "I've a number of images with transparent pixels both inside the graphics and outside. One example is: and So now I want to fill only the internal transparent pixels (the ones within the black boarder), is there any batch processing way to do it? I tried imagemagick convert tool, but didn't figure ou"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "Tensor Flow Mninst external image prediction not working",
+      "views": 676,
+      "answers": 1,
+      "accepted": false,
+      "score": 2,
+      "tags": "python,image-processing,classification,tensorflow,conv-neural-network",
+      "url": "https://stackoverflow.com/questions/36937463/tensor-flow-mninst-external-image-prediction-not-working",
+      "body": "i am new to neural networks. i have gone through TensorFlow mninst ML Beginners used tensorflow basic mnist tutorial and trying to get prediction using external image enter image description here I have the updated the mnist example provided by tensorflow On top of that i have added few things : 1. "
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "regarding the image scaling operations for running vgg model",
+      "views": 1028,
+      "answers": 3,
+      "accepted": false,
+      "score": 2,
+      "tags": "tensorflow,image-processing,deep-learning,computer-vision,vgg-net",
+      "url": "https://stackoverflow.com/questions/38711525/regarding-the-image-scaling-operations-for-running-vgg-model",
+      "body": "While reading the Tensorflow implmentation of VGG model , I noticed that author performs some scaling operation for the input RGB images, such as following. I have two questions: what does VGG_MEAN mean and how to get that setup? Secondly, why we need to subtract these mean values to get bgr VGG_MEA"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "Resize n-dimensional array of images",
+      "views": 747,
+      "answers": 0,
+      "accepted": false,
+      "score": 2,
+      "tags": "python,c++,numpy,opencv,image-processing",
+      "url": "https://stackoverflow.com/questions/55349145/resize-n-dimensional-array-of-images",
+      "body": "I am working with face crops of different sizes, which are generated at inference time from a video. The number of face crops per frame can vary. Lets say I have n = 3 face crops of sizes (127,321,3), (119,258,3), (135,127,3) . I need to resize them in a single go to a new size (new_w,new_h,3) . The"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "How to smoothen and slow down a video",
+      "views": 3653,
+      "answers": 1,
+      "accepted": false,
+      "score": 2,
+      "tags": "python,opencv,image-processing,video-processing",
+      "url": "https://stackoverflow.com/questions/55617330/how-to-smoothen-and-slow-down-a-video",
+      "body": "Im using this code to convert a batch of images to video :- import cv2 import numpy as np import glob img_array = [] for filename in glob.glob('C:/New folder/Images/*.jpg'): img = cv2.imread(filename) height, width, layers = img.shape size = (width,height) img_array.append(img) out = cv2.VideoWriter"
+    },
+    {
+      "site": "stackoverflow",
+      "q": "image convert batch",
+      "title": "How to perform image convolution on an image using opencv python",
+      "views": 742,
+      "answers": 0,
+      "accepted": false,
+      "score": 2,
+      "tags": "python,opencv,image-processing",
+      "url": "https://stackoverflow.com/questions/59005140/how-to-perform-image-convolution-on-an-image-using-opencv-python",
+      "body": "I am trying to perform edge detection for my images of soil grains using holistically nested edge detection method HED as shown however when using combined fine and coarse soil grains , the region of fine particles is not clear so I suggest making image convolution by cutting the image into smaller "
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "How to convert djvu file to pdf or other more common file format?",
+      "views": 103265,
+      "answers": 7,
+      "accepted": false,
+      "score": 36,
+      "tags": "pdf,file-conversion,djvu",
+      "url": "https://superuser.com/questions/185523/how-to-convert-djvu-file-to-pdf-or-other-more-common-file-format",
+      "body": "I have downloaded file which is in djvu format. I want to convert it to pdf or some other more common format, so I can read the document from other devices (e.g. my phone etc). I found a conversion utility at Lizardtech, but when I converted the doc using the lizardtech software, every page had a wa"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "How to convert Markdown files to Dokuwiki, on a PC",
+      "views": 14987,
+      "answers": 3,
+      "accepted": true,
+      "score": 18,
+      "tags": "file-conversion,markdown,dokuwiki",
+      "url": "https://superuser.com/questions/402097/how-to-convert-markdown-files-to-dokuwiki-on-a-pc",
+      "body": "I'm looking for a tool or script to convert Markdown files to Dokuwiki format, that will run on a PC. This is so that I can use MarkdownPad on a PC to create initial drafts of documents, and then convert them to Dokuwiki format, to upload to a Dokuwiki installation that I have no control over. (This"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "How to view Adobe Shockwave file (dcr file extension)",
+      "views": 46426,
+      "answers": 5,
+      "accepted": false,
+      "score": 11,
+      "tags": "file-conversion",
+      "url": "https://superuser.com/questions/1114354/how-to-view-adobe-shockwave-file-dcr-file-extension",
+      "body": "I have some ancient Adobe Shockwave files with .dcr file extensions. I managed to view them with the official Adobe player (download the full version, not the slim version). However, Chrome refuses to open the files (showing the save file dialog instead). Other browsers can view the Shockwave files,"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "How can I convert AVI files into MPGs with ffmpeg?",
+      "views": 25306,
+      "answers": 4,
+      "accepted": false,
+      "score": 6,
+      "tags": "ffmpeg,avi,file-conversion",
+      "url": "https://superuser.com/questions/257962/how-can-i-convert-avi-files-into-mpgs-with-ffmpeg",
+      "body": "I have this problem with some AVI files. The output of ffmpeg -i file.avi contains the line [NULL @ 0x97c4d40]Invalid and inefficient vfw-avi packed B frames detected. Someone advised me to use ffmpeg -i file.avi -vcodec h263 -acodec aac -f mpg output.mpg to convert the file to the correct format, b"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "RAW disk image and .Img format, Difference?",
+      "views": 22807,
+      "answers": 2,
+      "accepted": false,
+      "score": 6,
+      "tags": "virtualization,disk-image,file-conversion",
+      "url": "https://superuser.com/questions/753148/raw-disk-image-and-img-format-difference",
+      "body": "So I need .img file to use with xen hypervisor. Currently I have a vmdk disk image of my current installation. It seems qemu can convert from vmdk to raw disk image, and as far as I read, .img file is also a raw disk image format. My question is if the output of qemu conversion (which has .raw exten"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "How can I convert a .txt file to .csv format without using Excel?",
+      "views": 48076,
+      "answers": 1,
+      "accepted": false,
+      "score": 5,
+      "tags": "csv,file-conversion",
+      "url": "https://superuser.com/questions/581702/how-can-i-convert-a-txt-file-to-csv-format-without-using-excel",
+      "body": "I have a .txt file consisting of very long paragraphs, with a single newline character separating each paragraph. I would like to convert this to a .csv format so that the file effectively has one column holding all the paragrahs, i.e., the first cell in each \"row\" contains the entire paragraph. How"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "Convert PDF to ePub",
+      "views": 1238,
+      "answers": 4,
+      "accepted": true,
+      "score": 4,
+      "tags": "pdf,epub,file-conversion",
+      "url": "https://superuser.com/questions/168863/convert-pdf-to-epub",
+      "body": "I would like to convert a PDF file to ePub format for reading it on an iPhone. Is there an online/desktop tool that will allow me to do that?"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "How to convert fxg to svg?",
+      "views": 1599,
+      "answers": 0,
+      "accepted": false,
+      "score": 4,
+      "tags": "svg,file-conversion",
+      "url": "https://superuser.com/questions/516818/how-to-convert-fxg-to-svg",
+      "body": "I need to convert fxg files to svg. How can I do that? They are similar formats. I am wondering if there are any tools that will convert from one to another."
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "Can I open a Corel Draw file in Adobe Photoshop?",
+      "views": 36078,
+      "answers": 2,
+      "accepted": false,
+      "score": 3,
+      "tags": "images,adobe-photoshop,conversion,file-conversion",
+      "url": "https://superuser.com/questions/120892/can-i-open-a-corel-draw-file-in-adobe-photoshop",
+      "body": "I have a Corel Draw file, but I don't have Corel Draw software with me. Is it possible to open this file in Photoshop or convert it to a PSD or other image format? I searched on the internet but didn't find any free software or plug-in that would do this."
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "Is it possible to play a .wax file in Mac Os X?",
+      "views": 2985,
+      "answers": 1,
+      "accepted": true,
+      "score": 3,
+      "tags": "mac,audio,file-format,file-conversion",
+      "url": "https://superuser.com/questions/210015/is-it-possible-to-play-a-wax-file-in-mac-os-x",
+      "body": "I'm trying to build a listening quiz for some of my students and I found a great site with lots of possible activities for them. But the files are in .wax format. Is there any way I can get these files to play on my Mac? Or is there some converter I can use to convert them to plain old mp3?"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "How to convert .PDF and .doc/.docx files to .HTML files?",
+      "views": 11777,
+      "answers": 3,
+      "accepted": false,
+      "score": 3,
+      "tags": "php,linux,file-conversion",
+      "url": "https://superuser.com/questions/351671/how-to-convert-pdf-and-doc-docx-files-to-html-files",
+      "body": "Does anyone know of any software (preferably open source, Linux or PHP) that can convert both PDF and/or DOC/DOCX (and maybe other document formats too: rtf, txt, etc.) to HTML? I've got \"PDFtoHTML\" software working but this not appear to also convert DOC/DOCX files."
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "Converting .docx,.pptx to .doc,.ppt files online",
+      "views": 14188,
+      "answers": 3,
+      "accepted": true,
+      "score": 2,
+      "tags": "microsoft-office,file-conversion",
+      "url": "https://superuser.com/questions/457323/converting-docx-pptx-to-doc-ppt-files-online",
+      "body": "I do not have the latest version of Microsoft Office and because of that I am not able to view a few files I download from the net or which my colleges send me. While, downloading OpenOffice or LibreOffice is always an option. I was wondering if there is any online tool that can convert your .pptx,."
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "Batch conversion of smartboard notebook files",
+      "views": 5272,
+      "answers": 5,
+      "accepted": true,
+      "score": 2,
+      "tags": "windows,conversion,file-conversion",
+      "url": "https://superuser.com/questions/630402/batch-conversion-of-smartboard-notebook-files",
+      "body": "Is there any way, how to convert SMART *.notebook (file format to create presentations for Smartboard) to PDF in a batch? I have about thousand of such files to convert to pdf and the software distributed with Smartboard allows only to export to pdf one-by-one."
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "Is there an easy way to convert ESC/P spool files to an image format on command line?",
+      "views": 365,
+      "answers": 0,
+      "accepted": false,
+      "score": 2,
+      "tags": "conversion,file-conversion",
+      "url": "https://superuser.com/questions/1028570/is-there-an-easy-way-to-convert-esc-p-spool-files-to-an-image-format-on-command",
+      "body": "I am currently trying to convert ESC/P spool files from an old machine, which only has a parallel printer port, to an image format (I don't really care which). At the moment all I have found are closed source commercial programs or not really functioning scripts, I can't get to run. Are there any (e"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "Extract data from PDF document to CSV",
+      "views": 1121,
+      "answers": 1,
+      "accepted": false,
+      "score": 1,
+      "tags": "pdf,csv,file-conversion,parsing",
+      "url": "https://superuser.com/questions/274573/extract-data-from-pdf-document-to-csv",
+      "body": "I would like to convert a stack of financial documents, identically formated, into a CSV file. Here is an example: I have a program to do the OCR (optical character recognition) so that is not the major concern. What I need help with is parsing the PDF document into a CSV. Any ideas?"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "How to convert a text file to ASCII, and nothing more, in Sublime Text?",
+      "views": 23511,
+      "answers": 1,
+      "accepted": false,
+      "score": 1,
+      "tags": "text-editors,sublime-text-2,character-encoding,ascii,file-conversion",
+      "url": "https://superuser.com/questions/537179/how-to-convert-a-text-file-to-ascii-and-nothing-more-in-sublime-text",
+      "body": "We have a project where we need to convert weird characters generated from all kinds of file formats into ASCII due to compatibility issues. Is it possible in Sublime Text 2 to convert the encoding of a document to ASCII? We can't convert it to any extended/non-ASCII character set if it includes mor"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "How to convert/format files back to programs,and other stuff?",
+      "views": 141,
+      "answers": 1,
+      "accepted": false,
+      "score": 1,
+      "tags": "windows-registry,database,file-conversion,file-unlocking",
+      "url": "https://superuser.com/questions/1489118/how-to-convert-format-files-back-to-programs-and-other-stuff",
+      "body": "I dunno if this was asked (excuse me if yes), I did checked first 3 pages but nothing found so... I have SSD (C:) and HDD(D:).I hided files and programs, with program HIDE FILES(by vovsoft) which was installed on my C: and I hided files that are on D: Well I did gave a laptop for repair, and they re"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "How to make `unoconv` to produce exact output on every run?",
+      "views": 594,
+      "answers": 1,
+      "accepted": false,
+      "score": 0,
+      "tags": "linux,documents,file-conversion",
+      "url": "https://superuser.com/questions/370311/how-to-make-unoconv-to-produce-exact-output-on-every-run",
+      "body": "I came across the unoconv linux utility for converting document formats. I found that unoconv produces different output everytime it is called with same input file. bash$ unoconv -f doc test.html bash$ md5sum test.doc 5895dee91a64699d04dfdb71c2be780b bash$ rm test.doc bash$ unoconv -f doc test.html "
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "how to convert .to files to a popular audio format",
+      "views": 148,
+      "answers": 1,
+      "accepted": false,
+      "score": 0,
+      "tags": "file-extension,file-conversion,audio-conversion",
+      "url": "https://superuser.com/questions/884365/how-to-convert-to-files-to-a-popular-audio-format",
+      "body": "I have received an audio file with extension .To from a friend. I have found a player for this file type, but I want to convert it to a popular audio format in order to play it in my other gadgets. I googled and found nothing! Is there anyone to help me out in this?"
+    },
+    {
+      "site": "superuser",
+      "q": "convert file format",
+      "title": "How to convert from .aif files in OS X?",
+      "views": 365,
+      "answers": 1,
+      "accepted": false,
+      "score": 0,
+      "tags": "macos,audio,file-conversion",
+      "url": "https://superuser.com/questions/1159977/how-to-convert-from-aif-files-in-os-x",
+      "body": "I have these two .aif [AIFF-C audio] files that I need converted into lighter formats in macOS 10.11 (El Capitan). Exporting to seemingly any format in Audacity results in no more than harsh static. http://audino.us/site/assets/files/1229/54_wores.aif http://audino.us/site/assets/files/1227/band_pra"
+    }
+  ],
+  "suggest": {
+    "how to convert": [
+      "how to convert money to robux",
+      "how to convert int to string c++",
+      "how to convert mp3 to ogg",
+      "how to convert webp to png",
+      "how to convert mp4 to gif",
+      "how to convert mbr to gpt",
+      "how to convert mkv to mp4",
+      "how to convert nsz to nsp",
+      "how to convert jpg to pdf",
+      "how to convert pdf to word"
+    ],
+    "how to calculate": [
+      "how to calculate day of the week",
+      "how to calculate pi",
+      "how to calculate gpa",
+      "how to calculate bmi",
+      "how to calculate variance",
+      "how to calculate p value",
+      "how to calculate ebitda",
+      "how to calculate body fat percentage",
+      "how to calculate life path number",
+      "how to calculate standard deviation"
+    ],
+    "free online": [
+      "free online image editor",
+      "free online games",
+      "free online video downloader",
+      "free online space planner",
+      "free online ocr",
+      "free online proxy",
+      "free online video editor",
+      "free online courses with certificates",
+      "free online stl repair",
+      "free online web proxy"
+    ],
+    "convert pdf to": [
+      "convert pdf to word",
+      "convert pdf to jpg",
+      "convert pdf to png",
+      "convert pdf to excel",
+      "convert pdf to pptx",
+      "convert pdf to docx",
+      "convert pdf to epub",
+      "convert pdf to dxf free",
+      "convert pdf to powerpoint",
+      "convert pdf to md"
+    ],
+    "compress pdf": [
+      "compress pdf",
+      "compress pdf online",
+      "compress pdf file",
+      "compress pdf free",
+      "compress pdf adobe",
+      "compress pdf size",
+      "compress pdf online free",
+      "compress pdf to 1 mb",
+      "compress pdf linux",
+      "compress pdf file size"
+    ],
+    "image converter": [
+      "image converter",
+      "image converter online",
+      "image converter obsidian",
+      "image converter to png",
+      "image converter size",
+      "image converter скачать",
+      "image converter 4pda",
+      "image converter github",
+      "image converter windows",
+      "image converter heic to jpg"
+    ],
+    "crypto calculator": [
+      "crypto calculator",
+      "crypto calculator profit",
+      "crypto calculator mining",
+      "crypto calculator usd",
+      "crypto calculator coinmarketcap",
+      "crypto calculator with leverage",
+      "crypto calculator uk",
+      "crypto calculator converter",
+      "crypto calculator market cap",
+      "crypto calculator tax"
+    ],
+    "percentage calculator": [
+      "percentage calculator",
+      "percentage calculator compound",
+      "percentage calculator apk",
+      "percentage calculator online",
+      "percentage calculator for school marks",
+      "percentage calculator of marks",
+      "percentage calculator formula",
+      "percentage calculator increase",
+      "percentage calculator money",
+      "percentage calculator difference"
+    ],
+    "merge pdf": [
+      "merge pdf",
+      "merge pdf online",
+      "merge pdf files",
+      "merge pdfs online",
+      "merge pdf free",
+      "merge pdf and jpg",
+      "merge pdf online free",
+      "merge pdf i love pdf",
+      "merge pdfs free",
+      "merge pdf to word"
+    ],
+    "ocr online": [
+      "ocr online",
+      "ocr online free",
+      "ocr online русский",
+      "ocr online pdf",
+      "ocr online free pdf to word",
+      "ocr online english",
+      "ocr online ai",
+      "ocr online jpg",
+      "ocr online convertio",
+      "ocr online from clipboard"
+    ],
+    "json formatter": [
+      "json formatter",
+      "json formatter online",
+      "json formatter онлайн",
+      "json formatter & validator",
+      "json formatter chrome",
+      "json formatter vscode",
+      "json formatter notepad++",
+      "json formatter скачать",
+      "json formatter offline",
+      "json formatter chrome extension"
+    ],
+    "base64": [
+      "base64 decode",
+      "base64",
+      "base64 encode",
+      "base64 decoder",
+      "base64 это",
+      "base64 to image",
+      "base64 to file",
+      "base64 декодер",
+      "base64 encode online",
+      "base64 to text"
+    ],
+    "word counter": [
+      "word counter",
+      "word counter online",
+      "word counter free",
+      "word counter grammarly",
+      "word counter pdf",
+      "word counter in text",
+      "word counter plus",
+      "word counter russian",
+      "word counter from file",
+      "word counter french"
+    ],
+    "unit converter": [
+      "unit converter",
+      "unit converter 4pda",
+      "unit converter app",
+      "unit converter download",
+      "unit converter time",
+      "unit converter app free",
+      "unit converter. net",
+      "unit converter download for windows 10",
+      "unit converter premium apk"
+    ],
+    "qr code": [
+      "qr code generator",
+      "qr code",
+      "qr code scanner",
+      "qr code monkey",
+      "qr code генератор",
+      "qr coder",
+      "qr code сканер",
+      "qr code reader",
+      "qr code generator free",
+      "qr code generator бесплатно"
+    ],
+    "password generator": [
+      "password generator",
+      "password generator online",
+      "password generator - lastpass",
+      "password generator random",
+      "password generator free",
+      "password generator google",
+      "password generator kaspersky",
+      "password generator eset",
+      "password generator linux",
+      "password generator bitwarden"
+    ]
+  }
+}

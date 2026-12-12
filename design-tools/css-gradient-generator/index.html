@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free CSS Gradient Generator - Create Linear &amp; Radial Gradients | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Create beautiful CSS gradients visually. Copy the CSS code instantly for your website. Supports linear, radial, multiple color stops, and angles." />
+  <link rel="canonical" href="https://winarty.com/design-tools/css-gradient-generator/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty CSS Gradient Generator",
+    "url": "https://winarty.com/design-tools/css-gradient-generator/",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any",
+    "description": "Create beautiful CSS gradients visually. Copy the CSS code instantly for your website. Supports linear, radial, multiple color stops, and angles.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a CSS gradient?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A CSS gradient is a smooth transition between two or more colors, rendered by the browser as a background image — no image file needed. The two main types are linear-gradient (colors blend along a line at a set angle) and radial-gradient (colors blend outward from a center point)." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I use the generated CSS?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Copy the code and paste it into any CSS rule — for example, inside a .hero { } block or a style=\"...\" attribute. The output includes the full background: declaration, so it works anywhere a normal background would." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I add more than two colors?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes — click 'Add Color Stop' to insert additional colors at any position between 0% and 100%. Each stop blends into its neighbors, which is how you create multi-color gradients like sunset or neon effects." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Design Tools", "item": "https://winarty.com/design-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "CSS Gradient Generator", "item": "https://winarty.com/design-tools/css-gradient-generator/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Gradient Studio</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Back to Winarty home</a>
+      </div>
+    </header>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Design Tools</a>
+        <span class="sep">/</span>
+        <span class="current">CSS Gradient Generator</span>
+      </nav>
+<h1 class="page-title">CSS Gradient Generator</h1>
+      <p class="page-subtitle">Design linear and radial gradients visually — copy production-ready CSS instantly.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="CSS gradient generator">
+
+        <div id="gradient-preview" class="gradient-preview" role="img" aria-label="Gradient preview"></div>
+
+        <div class="control-row">
+          <div class="control-field">
+            <label class="result-label" for="gradient-type">Gradient Type</label>
+            <select id="gradient-type" class="text-input">
+              <option value="linear" selected>Linear</option>
+              <option value="radial">Radial</option>
+            </select>
+          </div>
+          <div class="control-field" id="angle-field">
+            <label class="result-label" for="gradient-angle">Angle: <span id="angle-value">90</span>°</label>
+            <input id="gradient-angle" type="range" min="0" max="360" value="90" />
+          </div>
+        </div>
+
+        <div class="control-row" style="margin-top:14px;">
+          <div class="control-field" style="flex:1;">
+            <label class="result-label">Color Stops</label>
+            <div id="stops-list" class="stops-list"></div>
+            <button id="btn-add-stop" class="btn btn-secondary" type="button" style="margin-top:10px;">+ Add Color Stop</button>
+          </div>
+        </div>
+
+        <label class="result-label" for="css-output" style="margin-top:18px;">Generated CSS</label>
+        <div class="output-row">
+          <textarea id="css-output" class="text-area css-output" readonly rows="3" spellcheck="false"></textarea>
+          <button id="btn-copy" class="btn btn-primary" type="button">Copy CSS</button>
+        </div>
+
+        <p class="tool-status" id="status" role="status"></p>
+
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About CSS gradients">
+        <h2>Why gradients elevate modern web design</h2>
+        <p>Gradients have become one of the most powerful tools in a web designer's kit because they add depth, dimension, and visual interest without a single image file. A well-placed <code>linear-gradient</code> can turn a flat hero section into something that feels alive — think subtle dark-to-light fades behind text, brand-colored buttons that seem to glow, or smooth blends between two brand colors. Because gradients are pure CSS, they scale perfectly to any screen size, load instantly, and cost zero bandwidth compared to background images.</p>
+        <p><code>radial-gradient</code> opens another dimension entirely: colors radiating from a center point create natural focal effects — spotlight glows, vignette darkening at the edges, or soft color blooms behind cards. The real magic comes from <strong>color stops</strong>: by placing multiple colors at precise percentages, you can build complex multi-stop gradients that mimic everything from sunset skies to neon synthwave palettes. This generator lets you design visually with a live preview, tune the angle for linear gradients, stack as many stops as you need, and copy production-ready CSS with one click — all running locally in your browser.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is a CSS gradient?</h3>
+        <p>A CSS gradient is a smooth transition between two or more colors, rendered by the browser as a background image — no image file needed. The two main types are linear-gradient (colors blend along a line at a set angle) and radial-gradient (colors blend outward from a center point).</p>
+        <h3>How do I use the generated CSS?</h3>
+        <p>Copy the code and paste it into any CSS rule — for example, inside a .hero { } block or a style="..." attribute. The output includes the full background: declaration, so it works anywhere a normal background would.</p>
+        <h3>Can I add more than two colors?</h3>
+        <p>Yes — click 'Add Color Stop' to insert additional colors at any position between 0% and 100%. Each stop blends into its neighbors, which is how you create multi-color gradients like sunset or neon effects.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../color-picker-converter/index.html">Color Picker &amp; Converter</a></li>
+      <li><a href="../favicon-generator/index.html">Favicon Generator</a></li>
+      <li><a href="../../developer-tools/json-formatter/index.html">JSON Formatter</a></li>
+      <li><a href="../../text-tools/word-counter/index.html">Word Counter</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+          <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

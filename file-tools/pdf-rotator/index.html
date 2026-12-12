@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free PDF Rotator & Watermarker - Edit PDFs Online | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Rotate PDF pages and add custom text watermarks online for free. Adjust rotation, watermark text, color and opacity — 100% private, no uploads required." />
+  <link rel="canonical" href="https://winarty.com/file-tools/pdf-rotator/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty PDF Rotator & Watermarker",
+    "url": "https://winarty.com/file-tools/pdf-rotator/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Rotate PDF pages and add custom text watermarks online for free. Adjust rotation, watermark text, color and opacity — 100% private, no uploads required.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does rotating a PDF reduce its quality?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Rotation is applied as PDF page metadata — the original page content is not re-rendered or recompressed, so text stays sharp and file size stays essentially the same." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I watermark only some pages?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The watermark is applied to every page of the document. If you need per-page control, split the PDF first, watermark the parts you need, then merge them back together with the PDF Merger tool." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my PDF uploaded to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No — never. Rotation and watermarking happen entirely in your browser using the pdf-lib JavaScript library. Your document is not transmitted, stored, or logged anywhere." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "File & PDF Tools", "item": "https://winarty.com/file-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "PDF Rotator & Watermarker", "item": "https://winarty.com/file-tools/pdf-rotator/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>PDF Rotator &amp; Watermarker</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; File Tools</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <span class="sep">/</span>
+        <span class="current">PDF Rotator &amp; Watermarker</span>
+      </nav>
+
+      <h1 class="page-title">PDF Rotator &amp; Watermarker</h1>
+      <p class="page-subtitle">Fix sideways pages and stamp custom watermarks — free, private, and 100% in your browser.</p>
+
+      <!-- ===== Tool ===== -->
+      <section class="card tool-card" aria-label="PDF rotator and watermarker">
+
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Add a PDF — click or drag and drop">
+          <div class="dropzone-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <path d="M14 2v6h6"/>
+              <path d="M8 13h8M8 17h5"/>
+            </svg>
+          </div>
+          <p class="dropzone-text">Drop your PDF here or <strong>click to browse</strong></p>
+          <p class="dropzone-hint">PDF files only &middot; processed locally on your device</p>
+          <input id="file-input" type="file" accept=".pdf,application/pdf" hidden />
+        </div>
+
+        <div id="file-info" class="file-info">
+          <span class="file-name" id="file-name"></span>
+          <span class="file-meta" id="file-meta"></span>
+        </div>
+
+        <!-- Controls (enabled after PDF loads) -->
+        <div id="controls" hidden>
+
+          <!-- Rotation -->
+          <div class="field">
+            <span class="field-label">Rotate all pages</span>
+            <div class="rot-group" role="group" aria-label="Rotation controls">
+              <button type="button" class="rot-btn" id="rot-left" data-delta="-90">&#8634; 90&deg; Left</button>
+              <button type="button" class="rot-btn" id="rot-180" data-delta="180">180&deg;</button>
+              <button type="button" class="rot-btn" id="rot-right" data-delta="90">&#8635; 90&deg; Right</button>
+            </div>
+            <p class="meta-line" style="margin-top:8px;">Current rotation: <strong id="rot-indicator" class="rot-value">0&deg;</strong></p>
+          </div>
+
+          <!-- Watermark -->
+          <div class="field" style="margin-top:22px;">
+            <span class="field-label">Watermark text <span class="field-optional">(optional)</span></span>
+            <input type="text" id="wm-text" class="wm-text-input" placeholder="e.g. CONFIDENTIAL, DRAFT, © 2026 Your Name" maxlength="80" />
+          </div>
+
+          <div class="wm-row">
+            <div class="wm-field">
+              <label class="field-label" for="wm-color">Color</label>
+              <input type="color" id="wm-color" value="#808080" />
+            </div>
+            <div class="wm-field wm-field-flex">
+              <label class="field-label" for="wm-opacity">Opacity: <span id="wm-opacity-val" class="wm-opacity-val">30%</span></label>
+              <input type="range" id="wm-opacity" min="10" max="100" value="30" step="5" />
+            </div>
+          </div>
+
+          <div class="tool-actions" style="margin-top:22px;">
+            <button id="process-btn" class="btn btn-primary" type="button">Process PDF</button>
+            <button id="download-btn" class="btn btn-secondary" type="button" disabled>Download Processed PDF</button>
+          </div>
+
+          <div class="progress-bar" id="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+          <div class="progress-label" id="progress-label"></div>
+          <p class="convert-status" id="convert-status"></p>
+
+        </div>
+
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About PDF rotation and watermarking">
+        <h2>Rotate pages and watermark PDFs without the hassle</h2>
+        <p>Scanned documents often come out sideways, and drafts that leave your hands need a mark of ownership. This tool handles both in one pass: choose a rotation (90&deg; left, 90&deg; right, or 180&deg;) applied to every page, then optionally stamp a diagonal text watermark with your chosen color and opacity across the center of each page. Everything runs locally with pdf-lib — the same library trusted by thousands of browser-based PDF apps — so even sensitive contracts stay private.</p>
+        <p>Rotation in PDF is metadata, not re-rendering: the page content stream is untouched, which means rotated pages stay razor-sharp and the file barely changes size. Watermarks are drawn as real vector text, so they remain crisp at any zoom level and print cleanly. When you're done, download the finished PDF — your original upload is never stored or sent anywhere.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>Does rotating a PDF reduce its quality?</h3>
+        <p>No. Rotation is applied as PDF page metadata — the original page content is not re-rendered or recompressed, so text stays sharp and file size stays essentially the same.</p>
+        <h3>Can I watermark only some pages?</h3>
+        <p>The watermark is applied to every page of the document. If you need per-page control, split the PDF first, watermark the parts you need, then merge them back together with the PDF Merger tool.</p>
+        <h3>Is my PDF uploaded to a server?</h3>
+        <p>No — never. Rotation and watermarking happen entirely in your browser using the pdf-lib JavaScript library. Your document is not transmitted, stored, or logged anywhere.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+        <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+            'key' : 'b76668dfa47f54dfa134580d5c51658d',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">All File Tools</a></li>
+      <li><a href="../pdf-signer/index.html">PDF Signer</a></li>
+      <li><a href="../pdf-merger/index.html">PDF Merger</a></li>
+      <li><a href="../pdf-compressor/index.html">PDF Compressor</a></li>
+      <li><a href="../pdf-splitter/index.html">PDF Splitter</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

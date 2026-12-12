@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free HSL to RGB Color Converter - Instant | Winarty</title>
+  <link rel="icon" type="image/png" href="../../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg" />
+  <link rel="shortcut icon" href="../../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../../site.webmanifest" />
+  <meta name="description" content="Convert HSL colors to RGB instantly with live preview. See common conversions and when to use each color model. Free, private." />
+  <link rel="canonical" href="https://winarty.com/design-tools/color-format-converter/hsl-to-rgb/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty HSL to RGB Color Converter",
+    "url": "https://winarty.com/design-tools/color-format-converter/hsl-to-rgb/",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any",
+    "description": "Convert HSL colors to RGB instantly with live preview. See common conversions and when to use each color model. Free, private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{"@type":"Question","name":"How do I convert HSL to RGB?","acceptedAnswer":{"@type":"Answer","text":"Use the standard algorithm: hue selects the color sector, saturation scales chroma, lightness sets brightness. hsl(240,100%,50%) → rgb(0,0,255)."}},{"@type":"Question","name":"What RGB is hsl(0, 0%, 50%)?","acceptedAnswer":{"@type":"Answer","text":"rgb(128, 128, 128) — zero saturation means pure gray at medium lightness."}},{"@type":"Question","name":"Does CSS support HSL directly?","acceptedAnswer":{"@type":"Answer","text":"Yes — hsl() and hsla() are valid CSS color functions, so you often do not need to convert at all for styling."}}]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Design Tools", "item": "https://winarty.com/design-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Color Format Converter", "item": "https://winarty.com/design-tools/color-format-converter/" },
+      { "@type": "ListItem", "position": 4, "name": "HSL to RGB", "item": "https://winarty.com/design-tools/color-format-converter/hsl-to-rgb/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="../../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>HSL to RGB</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Design Tools</a>
+      </div>
+    </header>
+
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../../index.html">Design Tools</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Color Format Converter</a>
+        <span class="sep">/</span>
+        <span class="current">HSL to RGB</span>
+      </nav>
+      <h1 class="page-title">HSL to RGB Converter</h1>
+      <p class="page-subtitle">Convert HSL values to RGB — edit any field and all four formats stay in sync.</p>
+
+      <section class="card tool-card" aria-label="HSL to RGB Converter">
+
+        <div class="cf-preview" id="cf-preview" aria-label="Color preview">
+          <span class="cf-preview-code" id="cf-preview-code">#FF0000</span>
+        </div>
+
+        <div class="cf-rows">
+          <div class="cf-row">
+            <span class="cf-row-label">HEX</span>
+            <div class="cf-row-body">
+              <input id="cf-hex" class="text-input cf-hex-input" type="text" value="#FF0000" spellcheck="false" autocomplete="off" aria-label="HEX color value" />
+              <button id="cf-copy-hex" class="cf-copy" type="button">Copy</button>
+            </div>
+          </div>
+
+          <div class="cf-row">
+            <span class="cf-row-label">RGB</span>
+            <div class="cf-row-body">
+              <div class="cf-num-grid cols-3">
+                <div><span class="mini-label">R</span><input id="cf-r" class="text-input" type="number" min="0" max="255" step="1" value="255" aria-label="Red value" /></div>
+                <div><span class="mini-label">G</span><input id="cf-g" class="text-input" type="number" min="0" max="255" step="1" value="0" aria-label="Green value" /></div>
+                <div><span class="mini-label">B</span><input id="cf-b" class="text-input" type="number" min="0" max="255" step="1" value="0" aria-label="Blue value" /></div>
+              </div>
+              <button id="cf-copy-rgb" class="cf-copy" type="button">Copy</button>
+            </div>
+          </div>
+
+          <div class="cf-row">
+            <span class="cf-row-label">HSL</span>
+            <div class="cf-row-body">
+              <div class="cf-num-grid cols-3">
+                <div><span class="mini-label">H</span><input id="cf-h" class="text-input" type="number" min="0" max="360" step="1" value="0" aria-label="Hue value" /></div>
+                <div><span class="mini-label">S</span><input id="cf-s" class="text-input" type="number" min="0" max="100" step="1" value="100" aria-label="Saturation value" /></div>
+                <div><span class="mini-label">L</span><input id="cf-l" class="text-input" type="number" min="0" max="100" step="1" value="50" aria-label="Lightness value" /></div>
+              </div>
+              <button id="cf-copy-hsl" class="cf-copy" type="button">Copy</button>
+            </div>
+          </div>
+
+          <div class="cf-row">
+            <span class="cf-row-label">CMYK</span>
+            <div class="cf-row-body">
+              <div class="cf-num-grid cols-4">
+                <div><span class="mini-label">C</span><input id="cf-c" class="text-input" type="number" min="0" max="100" step="1" value="0" aria-label="Cyan value" /></div>
+                <div><span class="mini-label">M</span><input id="cf-m" class="text-input" type="number" min="0" max="100" step="1" value="100" aria-label="Magenta value" /></div>
+                <div><span class="mini-label">Y</span><input id="cf-y" class="text-input" type="number" min="0" max="100" step="1" value="100" aria-label="Yellow value" /></div>
+                <div><span class="mini-label">K</span><input id="cf-k" class="text-input" type="number" min="0" max="100" step="1" value="0" aria-label="Black value" /></div>
+              </div>
+              <button id="cf-copy-cmyk" class="cf-copy" type="button">Copy</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="tool-status" id="cf-status" role="status"></p>
+      </section>
+
+      <section class="card market-card" aria-label="HSL to RGB conversion table">
+        <h2>HSL to RGB conversion table</h2>
+        <table class="conv-table">
+          <thead><tr><th>HSL</th><th>RGB</th></tr></thead>
+          <tbody>
+          <tr><td>hsl(0, 100%, 50%)</td><td>rgb(255, 0, 0)</td></tr>
+          <tr><td>hsl(120, 100%, 50%)</td><td>rgb(0, 255, 0)</td></tr>
+          <tr><td>hsl(240, 100%, 50%)</td><td>rgb(0, 0, 255)</td></tr>
+          <tr><td>hsl(0, 0%, 100%)</td><td>rgb(255, 255, 255)</td></tr>
+          <tr><td>hsl(0, 0%, 50%)</td><td>rgb(128, 128, 128)</td></tr>
+          <tr><td>hsl(30, 100%, 50%)</td><td>rgb(255, 128, 0)</td></tr>
+          <tr><td>hsl(180, 100%, 50%)</td><td>rgb(0, 255, 255)</td></tr>
+          <tr><td>hsl(300, 100%, 25%)</td><td>rgb(128, 0, 127)</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card market-card" aria-label="About HSL to RGB">
+        <h2>Converting HSL to RGB</h2>
+        <p>Converting HSL to RGB uses the sector algorithm: hue (0-360) picks a position on the color wheel, saturation stretches the color away from gray, and lightness sets overall brightness. The algorithm computes two helper values (chroma endpoints) and blends the RGB channels accordingly. hsl(240, 100%, 50%) produces rgb(0, 0, 255) — pure blue.</p>
+        <p>You will use HSL-to-RGB whenever CSS needs concrete channel values — modern CSS actually accepts hsl() directly, but JavaScript canvas APIs, SVG attributes and many design tools want rgb(). The converter handles the math and simultaneously gives you HEX, HSL and CMYK equivalents for free.</p>
+      </section>
+
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I convert HSL to RGB?</h3>
+        <p>Use the standard algorithm: hue selects the color sector, saturation scales chroma, lightness sets brightness. hsl(240,100%,50%) → rgb(0,0,255).</p>
+        <h3>What RGB is hsl(0, 0%, 50%)?</h3>
+        <p>rgb(128, 128, 128) — zero saturation means pure gray at medium lightness.</p>
+        <h3>Does CSS support HSL directly?</h3>
+        <p>Yes — hsl() and hsla() are valid CSS color functions, so you often do not need to convert at all for styling.</p>
+      </section>
+
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+    </main>
+  </div>
+
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">Color Format Converter</a></li>
+      <li><a href="../../color-picker-converter/index.html">Color Picker &amp; Converter</a></li>
+      <li><a href="../../css-gradient-generator/index.html">CSS Gradient Generator</a></li>
+      <li><a href="../../image-color-extractor/index.html">Image Color Extractor</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../../games/index.html">Games</a>
+        <a href="../../index.html">Design Tools</a>
+        <a href="../../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../../text-tools/index.html">Text Tools</a>
+        <a href="../../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../../blog/index.html">Blog</a>
+        <a href="../../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../../about/index.html">About Us</a>
+        <a href="../../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../../changelog/index.html">Changelog</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="../../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../../about/index.html">About</a>
+        <a href="../../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script>window.CF_HSL = [240,100,50];</script>
+  <script src="../script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

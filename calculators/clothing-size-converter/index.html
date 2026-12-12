@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Clothing Size Converter - US, UK, EU, JP | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Convert clothing sizes between US, UK, EU and JP for men and women instantly. Standard size charts, free and private." />
+  <link rel="canonical" href="https://winarty.com/calculators/clothing-size-converter/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Clothing Size Converter",
+    "url": "https://winarty.com/calculators/clothing-size-converter/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Convert clothing sizes between US, UK, EU and JP for men and women instantly. Standard size charts, free and private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do US and EU clothing sizes compare?",
+        "acceptedAnswer": { "@type": "Answer", "text": "US sizes run roughly 8-10 numbers higher than EU for the same garment — a US women's 8 is about EU 38-40, while men's US M maps to EU 48-50. Letter sizes (S/M/L) are more consistent across Western brands, but numeric conversions always need the brand's own chart." }
+      },
+      {
+        "@type": "Question",
+        "name": "What does a JP clothing size mean?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Japanese sizing uses free-size letter labels (F for free, plus S-XL) or numeric measurements in centimeters — a JP size chart often lists bust/waist/hip in cm rather than S/M/L. Japanese brands tend to cut slimmer than US equivalents, so consider sizing up." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is my size different between brands?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Clothing sizes are voluntary standards, not regulations — every brand designs its own 'size 8' or 'medium'. Fit also depends on garment cut (slim vs relaxed), fabric stretch, and whether the brand follows US, EU or Asian sizing blocks. Always check the specific brand's size chart before ordering." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Clothing Size Converter", "item": "https://winarty.com/calculators/clothing-size-converter/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Clothing Size Converter</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Calculators</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <span class="current">Clothing Size Converter</span>
+      </nav>
+
+      <h1 class="page-title">Clothing Size Converter</h1>
+      <p class="page-subtitle">Convert clothing sizes between US, UK, EU and JP for men and women.</p>
+
+      <!-- ===== Converter ===== -->
+      <section class="card tool-card" aria-label="Clothing size converter">
+
+        <div class="tz-grid">
+          <div>
+            <label class="result-label" for="cs-gender">Gender</label>
+            <select id="cs-gender" class="text-input" aria-label="Gender">
+              <option value="men">Men</option>
+              <option value="women">Women</option>
+            </select>
+          </div>
+          <div>
+            <label class="result-label" for="cs-from">From Size System</label>
+            <select id="cs-from" class="text-input" aria-label="From size system">
+              <option value="us">US</option>
+              <option value="uk">UK</option>
+              <option value="eu">EU</option>
+              <option value="jp">JP</option>
+            </select>
+          </div>
+          <div>
+            <label class="result-label" for="cs-size">Size</label>
+            <input id="cs-size" class="text-input" type="text" value="M" spellcheck="false" autocomplete="off" placeholder="e.g. M, 8, 38" aria-label="Clothing size to convert" />
+          </div>
+          <div>
+            <label class="result-label" for="cs-to">To Size System</label>
+            <select id="cs-to" class="text-input" aria-label="To size system">
+              <option value="us">US</option>
+              <option value="uk">UK</option>
+              <option value="eu">EU</option>
+              <option value="jp">JP</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="cs-btn" class="btn btn-primary" type="button">Convert</button>
+          <button id="cs-swap" class="btn btn-secondary" type="button">⇄ Swap Systems</button>
+        </div>
+
+        <div class="vr-output-grid" id="cs-results" hidden>
+          <div class="vr-card vr-card--accent vr-card--wide">
+            <div class="vr-card-label">Converted Size</div>
+            <div class="vr-card-value" id="cs-out">—</div>
+            <div class="vr-card-sub" id="cs-detail"></div>
+          </div>
+        </div>
+
+        <p class="tool-status" id="cs-status" role="status"></p>
+        <p class="conv-table-note" style="margin-top:14px;">Sizing varies by brand. Always check the specific brand's size chart for the best fit.</p>
+      </section>
+
+      <!-- ===== Popular conversions ===== -->
+      <section class="card market-card" aria-label="Popular clothing size conversions">
+        <h2>Popular conversions</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="./us-to-eu-men/index.html">US to EU (men)</a>
+          <a class="uc-link" href="./eu-to-us-men/index.html">EU to US (men)</a>
+          <a class="uc-link" href="./uk-to-us-men/index.html">UK to US (men)</a>
+          <a class="uc-link" href="./us-to-uk-men/index.html">US to UK (men)</a>
+          <a class="uc-link" href="./us-to-eu-women/index.html">US to EU (women)</a>
+          <a class="uc-link" href="./eu-to-us-women/index.html">EU to US (women)</a>
+          <a class="uc-link" href="./uk-to-us-women/index.html">UK to US (women)</a>
+          <a class="uc-link" href="./us-to-uk-women/index.html">US to UK (women)</a>
+          <a class="uc-link" href="./us-to-jp-women/index.html">US to JP (women)</a>
+          <a class="uc-link" href="./eu-to-uk-women/index.html">EU to UK (women)</a>
+        </div>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About clothing sizes">
+        <h2>Clothing size systems explained</h2>
+        <p>Apparel sizing is the wild west of measurement: the US uses numbers (women's 2-12) or letters (XS-XXL for men), the UK adds roughly 4 to the US women's number, the EU uses its own numeric scale (roughly US + 30-40 depending on gender), and Japan mixes letter sizes with centimeter measurements. There is no legal standard — each brand interprets these systems differently, which is why a "medium" at one store fits like a "large" at another.</p>
+        <p>This converter uses the standard alpha-numeric size chart: men's US letters XS-XXL map to UK 34-44, EU 44-54 and JP letters; women's US 2-12 map to UK 6-16, EU 34-44 and JP 5-15. It is a solid starting point for international shopping, but always defer to the brand's own size guide — especially for fitted garments like dresses, jeans and tailoring where cut matters as much as the size label.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do US and EU clothing sizes compare?</h3>
+        <p>US sizes run roughly 8-10 numbers higher than EU for the same garment — a US women's 8 is about EU 38-40, while men's US M maps to EU 48-50. Letter sizes (S/M/L) are more consistent across Western brands, but numeric conversions always need the brand's own chart.</p>
+        <h3>What does a JP clothing size mean?</h3>
+        <p>Japanese sizing uses free-size letter labels (F for free, plus S-XL) or numeric measurements in centimeters — a JP size chart often lists bust/waist/hip in cm rather than S/M/L. Japanese brands tend to cut slimmer than US equivalents, so consider sizing up.</p>
+        <h3>Why is my size different between brands?</h3>
+        <p>Clothing sizes are voluntary standards, not regulations — every brand designs its own 'size 8' or 'medium'. Fit also depends on garment cut (slim vs relaxed), fabric stretch, and whether the brand follows US, EU or Asian sizing blocks. Always check the specific brand's size chart before ordering.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../shoe-size-converter/index.html">Shoe Size Converter</a></li>
+      <li><a href="../unit-converter/index.html">Unit Converter</a></li>
+      <li><a href="../number-to-words/index.html">Number to Words</a></li>
+      <li><a href="../percentage-calculator/index.html">Percentage Calculator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../index.html">Calculators</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

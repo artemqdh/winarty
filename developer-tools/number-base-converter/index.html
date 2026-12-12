@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Number Base Converter - Binary, Octal, Decimal, Hex | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Convert numbers between binary, octal, decimal, hexadecimal and ASCII instantly in your browser. See the step-by-step logic. Free, private, no sign-up." />
+  <link rel="canonical" href="https://winarty.com/developer-tools/number-base-converter/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Number Base Converter",
+    "url": "https://winarty.com/developer-tools/number-base-converter/",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Any",
+    "description": "Convert numbers between binary, octal, decimal, hexadecimal and ASCII instantly in your browser. See the step-by-step logic. Free, private, no sign-up.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a number base?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A number base is the number of distinct digits a numeral system uses. Decimal uses base 10 (0-9), hexadecimal uses base 16 (0-9, A-F), octal uses base 8 (0-7) and binary uses base 2 (0 and 1). Computers work natively in binary because digital circuits have two stable states: on and off." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I convert hex to decimal?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Multiply each hex digit by its place value (powers of 16) and add them together. For example, 0x1A = 1 x 16 + 10 x 1 = 26 in decimal. This converter does that math for you and shows the intermediate decimal step." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is ASCII and how does it relate to hex?",
+        "acceptedAnswer": { "@type": "Answer", "text": "ASCII assigns every character a numeric code. 'A' is 65 in decimal or 0x41 in hex. Converting text to ASCII reveals the raw byte values computers use to store it, which is handy for debugging, encoding work, and understanding how data is represented." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Developer Tools", "item": "https://winarty.com/developer-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Number Base Converter", "item": "https://winarty.com/developer-tools/number-base-converter/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Number Base Converter</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Developer Tools</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Developer Tools</a>
+        <span class="sep">/</span>
+        <span class="current">Number Base Converter</span>
+      </nav>
+
+      <h1 class="page-title">Number Base Converter</h1>
+      <p class="page-subtitle">Convert between binary, octal, decimal, hexadecimal and ASCII — with the full conversion steps.</p>
+
+      <!-- ===== Converter ===== -->
+      <section class="card tool-card" aria-label="Number base converter">
+
+        <div class="cu-grid">
+          <div>
+            <label class="result-label" for="nb-value">Value</label>
+            <input id="nb-value" class="text-input" type="text" value="255" spellcheck="false" autocomplete="off" aria-label="Value to convert" />
+          </div>
+          <div>
+            <label class="result-label" for="nb-from">From Base</label>
+            <select id="nb-from" class="text-input" aria-label="From base"></select>
+          </div>
+          <div>
+            <label class="result-label" for="nb-to">To Base</label>
+            <select id="nb-to" class="text-input" aria-label="To base"></select>
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="nb-btn" class="btn btn-primary" type="button">Convert</button>
+          <button id="nb-swap" class="btn btn-secondary" type="button">⇄ Swap Bases</button>
+        </div>
+
+        <div id="nb-result" class="cu-result" hidden>
+          <div class="cu-result-value" id="nb-out">—</div>
+          <div class="cu-result-formula" id="nb-steps"></div>
+        </div>
+
+        <p class="tool-status" id="nb-status" role="status"></p>
+      </section>
+
+      <!-- ===== Popular conversions ===== -->
+      <section class="card market-card" aria-label="Popular number base conversions">
+        <h2>Popular base conversions</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="./decimal-to-hex/index.html">decimal to hex</a>
+          <a class="uc-link" href="./hex-to-decimal/index.html">hex to decimal</a>
+          <a class="uc-link" href="./decimal-to-binary/index.html">decimal to binary</a>
+          <a class="uc-link" href="./binary-to-decimal/index.html">binary to decimal</a>
+          <a class="uc-link" href="./hex-to-binary/index.html">hex to binary</a>
+          <a class="uc-link" href="./binary-to-hex/index.html">binary to hex</a>
+          <a class="uc-link" href="./decimal-to-octal/index.html">decimal to octal</a>
+          <a class="uc-link" href="./octal-to-decimal/index.html">octal to decimal</a>
+          <a class="uc-link" href="./hex-to-octal/index.html">hex to octal</a>
+          <a class="uc-link" href="./octal-to-hex/index.html">octal to hex</a>
+        </div>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About number bases">
+        <h2>Number bases explained</h2>
+        <p>A numeral system's base is the number of digits it uses. Humans count in decimal (base 10) because we have ten fingers; computers count in binary (base 2) because transistors have two stable states. Every number can be expressed in any base — 255 decimal is FF in hexadecimal, 377 in octal and 11111111 in binary — and the value never changes, only the notation.</p>
+        <p>Developers live in hex and binary daily: colors are #RRGGBB, memory addresses and permissions are octal (chmod 755), and bitwise operations work on binary. ASCII sits above all of these — it maps every character to a decimal code, which you can then view in hex or binary to see exactly what bytes your text becomes. This converter handles all five representations, including multi-character ASCII strings, and shows you the intermediate steps so you can verify the math yourself.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is a number base?</h3>
+        <p>A number base is the number of distinct digits a numeral system uses. Decimal uses base 10 (0-9), hexadecimal uses base 16 (0-9, A-F), octal uses base 8 (0-7) and binary uses base 2 (0 and 1). Computers work natively in binary because digital circuits have two stable states: on and off.</p>
+        <h3>How do I convert hex to decimal?</h3>
+        <p>Multiply each hex digit by its place value (powers of 16) and add them together. For example, 0x1A = 1 x 16 + 10 x 1 = 26 in decimal. This converter does that math for you and shows the intermediate decimal step.</p>
+        <h3>What is ASCII and how does it relate to hex?</h3>
+        <p>ASCII assigns every character a numeric code. 'A' is 65 in decimal or 0x41 in hex. Converting text to ASCII reveals the raw byte values computers use to store it, which is handy for debugging, encoding work, and understanding how data is represented.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../json-formatter/index.html">JSON Formatter</a></li>
+      <li><a href="../regex-tester/index.html">Regex Tester</a></li>
+      <li><a href="../base64-encoder/index.html">Base64 Encoder</a></li>
+      <li><a href="../serp-og-tester/index.html">SERP &amp; OG Tester</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

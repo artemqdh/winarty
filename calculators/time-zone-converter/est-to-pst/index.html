@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free EST to PST Time Converter - Exact Conversion | Winarty</title>
+  <link rel="icon" type="image/png" href="../../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg" />
+  <link rel="shortcut icon" href="../../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../../site.webmanifest" />
+  <meta name="description" content="Convert EST to PST instantly. See the exact time difference (3 hours behind), a conversion table, and daylight saving notes. Free, private, no sign-up." />
+  <link rel="canonical" href="https://winarty.com/calculators/time-zone-converter/est-to-pst/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty EST to PST Time Converter",
+    "url": "https://winarty.com/calculators/time-zone-converter/est-to-pst/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Convert EST to PST instantly. See the exact time difference (3 hours behind), a conversion table, and daylight saving notes. Free, private, no sign-up.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{"@type":"Question","name":"What time is PST when it is noon EST?","acceptedAnswer":{"@type":"Answer","text":"It is 9:00 AM PST. Subtract 3 hours from the Eastern time."}},{"@type":"Question","name":"Does EST to PST change during daylight saving?","acceptedAnswer":{"@type":"Answer","text":"No — both US zones spring forward and fall back together, so the 3-hour difference is constant year-round."}},{"@type":"Question","name":"What is 6 PM EST in PST?","acceptedAnswer":{"@type":"Answer","text":"It is 3:00 PM PST — a common end-of-day handoff time for East Coast to West Coast workflows."}}]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Time Zone Converter", "item": "https://winarty.com/calculators/time-zone-converter/" },
+      { "@type": "ListItem", "position": 4, "name": "EST to PST", "item": "https://winarty.com/calculators/time-zone-converter/est-to-pst/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>EST to PST</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../../index.html">&larr; Calculators</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Time Zone Converter</a>
+        <span class="sep">/</span>
+        <span class="current">EST to PST</span>
+      </nav>
+
+      <h1 class="page-title">EST to PST Converter</h1>
+      <p class="page-subtitle">Convert Eastern Standard Time (EST) to Pacific Standard Time (PST) — pick a date and time, get the exact result instantly.</p>
+
+      <!-- ===== Converter ===== -->
+      <section class="card tool-card" aria-label="EST to PST Converter">
+
+        <div class="tz-grid">
+          <div>
+            <label class="result-label" for="dt-input">Date &amp; Time</label>
+            <input id="dt-input" class="text-input" type="datetime-local" aria-label="Date and time to convert" />
+          </div>
+          <div>
+            <label class="result-label" for="from-zone">From Time Zone</label>
+            <select id="from-zone" class="text-input" aria-label="From time zone"></select>
+          </div>
+          <div>
+            <label class="result-label" for="to-zone">To Time Zone</label>
+            <select id="to-zone" class="text-input" aria-label="To time zone"></select>
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="convert-btn" class="btn btn-primary" type="button">Convert Time</button>
+          <button id="swap-btn" class="btn btn-secondary" type="button">⇄ Swap Zones</button>
+        </div>
+
+        <div id="tz-result" class="tz-result" hidden>
+          <div class="tz-result-main">
+            <span id="res-from"></span>
+            <span class="tz-result-arrow">→</span>
+            <span id="res-to"></span>
+          </div>
+          <div class="tz-result-sub" id="res-sub"></div>
+        </div>
+
+        <p class="tool-status" id="status" role="status"></p>
+      </section>
+
+      <!-- ===== Conversion table ===== -->
+      <section class="card market-card" aria-label="EST to PST conversion table">
+        <h2>EST to PST conversion table</h2>
+        <p class="conv-table-note">The PST time is 3 hours behind of EST. Times marked with a day note cross midnight.</p>
+        <table class="conv-table">
+          <thead><tr><th>EST time</th><th>PST time</th></tr></thead>
+          <tbody>
+          <tr><td>12:00 AM EST</td><td>9:00 PM PST <span class="day-note">(−1 day)</span></td></tr>
+          <tr><td>6:00 AM EST</td><td>3:00 AM PST</td></tr>
+          <tr><td>9:00 AM EST</td><td>6:00 AM PST</td></tr>
+          <tr><td>12:00 PM EST</td><td>9:00 AM PST</td></tr>
+          <tr><td>3:00 PM EST</td><td>12:00 PM PST</td></tr>
+          <tr><td>6:00 PM EST</td><td>3:00 PM PST</td></tr>
+          <tr><td>9:00 PM EST</td><td>6:00 PM PST</td></tr>
+          <tr><td>11:30 PM EST</td><td>8:30 PM PST</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About EST to PST conversion">
+        <h2>Understanding EST and PST</h2>
+        <p>This is the reverse of the classic US cross-country question: if it is 9:00 AM in New York, what time is it in Los Angeles? EST (UTC−5) runs 3 hours ahead of PST (UTC−8), so the answer is 6:00 AM — which is why so many West Coast workers start early for East Coast meetings.</p>
+        <p>The 3-hour gap is rock-solid because both coasts switch to daylight saving on identical dates. In summer the labels become EDT and PDT but the offset difference is unchanged. When you convert EST to PST, just subtract 3 hours — and if the result lands before midnight, the date shifts back one day, which is exactly what this tool shows you.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What time is PST when it is noon EST?</h3>
+        <p>It is 9:00 AM PST. Subtract 3 hours from the Eastern time.</p>
+        <h3>Does EST to PST change during daylight saving?</h3>
+        <p>No — both US zones spring forward and fall back together, so the 3-hour difference is constant year-round.</p>
+        <h3>What is 6 PM EST in PST?</h3>
+        <p>It is 3:00 PM PST — a common end-of-day handoff time for East Coast to West Coast workflows.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">Time Zone Converter</a></li>
+      <li><a href="../../unit-converter/index.html">Unit Converter</a></li>
+      <li><a href="../../age-calculator/index.html">Age Calculator</a></li>
+      <li><a href="../../compound-interest-calculator/index.html">Compound Interest Calculator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../../games/index.html">Games</a>
+        <a href="../../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../../text-tools/index.html">Text Tools</a>
+        <a href="../../index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../../blog/index.html">Blog</a>
+        <a href="../../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../../about/index.html">About Us</a>
+        <a href="../../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../../about/index.html">About</a>
+        <a href="../../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script>window.TZ_FROM = 'EST'; window.TZ_TO = 'PST';</script>
+  <script src="../script.js"></script>
+  <script>
+  (function () {
+    document.getElementById('convert-btn').click();
+  })();
+  </script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Video Resolution Converter - 4K, 1080p, 720p &amp; More | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Convert between video resolutions instantly. See pixel dimensions, scale factor, megapixels and aspect ratio for 8K, 4K, 1440p, 1080p, 720p, 480p and 360p." />
+  <link rel="canonical" href="https://winarty.com/calculators/video-resolution-converter/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Video Resolution Converter",
+    "url": "https://winarty.com/calculators/video-resolution-converter/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Convert between video resolutions instantly. See pixel dimensions, scale factor, megapixels and aspect ratio for 8K, 4K, 1440p, 1080p, 720p, 480p and 360p.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between 1080p and 4K?",
+        "acceptedAnswer": { "@type": "Answer", "text": "1080p is 1920×1080 pixels (about 2 megapixels) while 4K (UHD) is 3840×2160 pixels (about 8.3 megapixels) — exactly 4× the pixels. 4K delivers dramatically more detail on larger screens, while 1080p remains the standard for streaming, gaming monitors and most displays." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is 1440p better than 1080p?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes — 1440p (2560×1440) has 1.78× the pixels of 1080p (1920×1080), giving noticeably sharper text and images on monitors 24 inches and larger. It's become the sweet spot for gaming and productivity monitors, sitting between Full HD and 4K." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do platforms use different resolution names?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The 'p' naming refers to progressive scan lines (1080p = 1080 lines shown simultaneously). 'K' names like 4K and 8K refer to horizontal pixel counts in thousands (3840 or 7680 wide). Both describe the same thing — total pixel dimensions in a 16:9 frame." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Video Resolution Converter", "item": "https://winarty.com/calculators/video-resolution-converter/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Video Resolution</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <a class="back-link" href="../index.html">&larr; Calculators</a>
+      </div>
+    </header>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <span class="current">Video Resolution Converter</span>
+      </nav>
+
+      <h1 class="page-title">Video Resolution Converter</h1>
+      <p class="page-subtitle">Compare any two video resolutions — dimensions, scale factor, megapixels and more.</p>
+
+      <!-- ===== Converter ===== -->
+      <section class="card tool-card" aria-label="Video resolution converter">
+
+        <div class="tz-grid">
+          <div>
+            <label class="result-label" for="from-res">From Resolution</label>
+            <select id="from-res" class="text-input" aria-label="From resolution"></select>
+          </div>
+          <div>
+            <label class="result-label" for="to-res">To Resolution</label>
+            <select id="to-res" class="text-input" aria-label="To resolution"></select>
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="calc-btn" class="btn btn-primary" type="button">Calculate Dimensions</button>
+          <button id="swap-btn" class="btn btn-secondary" type="button">⇄ Swap Resolutions</button>
+        </div>
+
+        <div class="vr-output-grid" id="vr-output" hidden>
+          <div class="vr-card">
+            <div class="vr-card-label">From Dimensions</div>
+            <div class="vr-card-value" id="out-from-dims">—</div>
+            <div class="vr-card-sub" id="out-from-mp">— MP</div>
+          </div>
+          <div class="vr-card vr-card--accent">
+            <div class="vr-card-label">Scale Factor</div>
+            <div class="vr-card-value" id="out-scale">—</div>
+            <div class="vr-card-sub">to-resolution ÷ from-resolution</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">To Dimensions</div>
+            <div class="vr-card-value" id="out-to-dims">—</div>
+            <div class="vr-card-sub" id="out-to-mp">— MP</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">Aspect Ratio</div>
+            <div class="vr-card-value" id="out-aspect">—</div>
+            <div class="vr-card-sub">standard 16:9 frame</div>
+          </div>
+        </div>
+
+        <p class="tool-status" id="status" role="status"></p>
+      </section>
+
+      <!-- ===== Popular pairs ===== -->
+      <section class="card market-card" aria-label="Popular resolution conversions">
+        <h2>Popular resolution conversions</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="./4k-to-1080p/index.html">4K to 1080p</a>
+          <a class="uc-link" href="./1080p-to-4k/index.html">1080p to 4K</a>
+          <a class="uc-link" href="./1080p-to-720p/index.html">1080p to 720p</a>
+          <a class="uc-link" href="./720p-to-1080p/index.html">720p to 1080p</a>
+          <a class="uc-link" href="./4k-to-720p/index.html">4K to 720p</a>
+          <a class="uc-link" href="./8k-to-4k/index.html">8K to 4K</a>
+          <a class="uc-link" href="./1440p-to-1080p/index.html">1440p to 1080p</a>
+          <a class="uc-link" href="./480p-to-1080p/index.html">480p to 1080p</a>
+          <a class="uc-link" href="./1080p-to-1440p/index.html">1080p to 1440p</a>
+          <a class="uc-link" href="./720p-to-480p/index.html">720p to 480p</a>
+        </div>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About video resolutions">
+        <h2>Understanding video resolutions</h2>
+        <p>Video resolution describes the number of pixels that make up each frame — and pixels are detail. A 4K frame contains 8.3 megapixels; a 1080p frame contains 2.1; a 720p frame just 0.9. More pixels mean sharper images, but they also demand more bandwidth to stream, more storage to record, and more processing power to encode. That's why every platform — YouTube, Netflix, Twitch, your phone camera — offers a ladder of resolutions trading quality against size.</p>
+        <p>This converter shows you exactly what changes between any two resolutions: the pixel dimensions, how much you're scaling (0.5× downscale vs 2× upscale), the megapixel counts, and confirmation that everything shares the same 16:9 aspect ratio. Use it to decide what resolution to export for a platform, whether an upscale is worth the quality loss, or how much storage different settings will consume.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is the difference between 1080p and 4K?</h3>
+        <p>1080p is 1920×1080 pixels (about 2 megapixels) while 4K (UHD) is 3840×2160 pixels (about 8.3 megapixels) — exactly 4× the pixels. 4K delivers dramatically more detail on larger screens, while 1080p remains the standard for streaming, gaming monitors and most displays.</p>
+        <h3>Is 1440p better than 1080p?</h3>
+        <p>Yes — 1440p (2560×1440) has 1.78× the pixels of 1080p (1920×1080), giving noticeably sharper text and images on monitors 24 inches and larger. It's become the sweet spot for gaming and productivity monitors, sitting between Full HD and 4K.</p>
+        <h3>Why do platforms use different resolution names?</h3>
+        <p>The 'p' naming refers to progressive scan lines (1080p = 1080 lines shown simultaneously). 'K' names like 4K and 8K refer to horizontal pixel counts in thousands (3840 or 7680 wide). Both describe the same thing — total pixel dimensions in a 16:9 frame.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../unit-converter/index.html">Unit Converter</a></li>
+      <li><a href="../time-zone-converter/index.html">Time Zone Converter</a></li>
+      <li><a href="../fiat-currency-converter/index.html">Fiat Currency Converter</a></li>
+      <li><a href="../age-calculator/index.html">Age Calculator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>
