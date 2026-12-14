@@ -374,3 +374,24 @@ div > footer {
     .gh-menu { position: static; transform: none; box-shadow: none;
         border: 1px solid rgba(148,163,184,0.16); margin-top: 6px; }
 }
+
+/* ==========================================================================
+   Homepage category card gradients — duplicated here with !important so the
+   CDN-cached stylesheet always wins over any generic .card/.tool-card rule.
+   ========================================================================== */
+.tool-card[href="./developer-tools/index.html"].cat-card,
+.tool-card.cat-card[href$="/developer-tools/index.html"] { background: linear-gradient(135deg, #1e3a8a, #3b82f6) !important; border-color: rgba(147,197,253,0.35) !important; }
+.tool-card[href="./file-tools/index.html"].cat-card,
+.tool-card.cat-card[href$="/file-tools/index.html"] { background: linear-gradient(135deg, #064e3b, #10b981) !important; border-color: rgba(110,231,183,0.35) !important; }
+.tool-card[href="./crypto-tools/index.html"].cat-card,
+.tool-card.cat-card[href$="/crypto-tools/index.html"] { background: linear-gradient(135deg, #78350f, #f59e0b) !important; border-color: rgba(252,211,77,0.35) !important; }
+.tool-card[href="./text-tools/index.html"].cat-card,
+.tool-card.cat-card[href$="/text-tools/index.html"] { background: linear-gradient(135deg, #4c1d95, #8b5cf6) !important; border-color: rgba(196,181,253,0.35) !important; }
+.tool-card[href="./calculators/index.html"].cat-card,
+.tool-card.cat-card[href$="/calculators/index.html"] { background: linear-gradient(135deg, #831843, #ec4899) !important; border-color: rgba(249,168,212,0.35) !important; }
+.tool-card[href="./design-tools/index.html"].cat-card,
+.tool-card.cat-card[href$="/design-tools/index.html"] { background: linear-gradient(135deg, #164e63, #06b6d4) !important; border-color: rgba(103,232,249,0.35) !important; }
+.tool-card[href="./productivity/index.html"].cat-card,
+.tool-card.cat-card[href$="/productivity/index.html"] { background: linear-gradient(135deg, #7f1d1d, #ef4444) !important; border-color: rgba(252,165,165,0.35) !important; }
+.tool-card[href="./games/index.html"].cat-card,
+.tool-card.cat-card[href$="/games/index.html"] { background: linear-gradient(135deg, #3b0764, #d946ef) !important; border-color: rgba(240,171,252,0.35) !important; }

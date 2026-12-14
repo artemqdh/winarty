@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free CSS Mask Generator - Linear, Radial & Conic Masks | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Create CSS mask-image gradients visually. Customize linear, radial, and conic masks with stops and opacity, then copy clean CSS. 100% free." />
+  <link rel="canonical" href="https://winarty.com/design-tools/css-mask-generator/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty CSS Mask Generator",
+    "url": "https://winarty.com/design-tools/css-mask-generator/",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any",
+    "description": "Create CSS mask-image gradients visually. Customize linear, radial, and conic masks with stops and opacity, then copy clean CSS. 100% free.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is CSS mask-image?",
+        "acceptedAnswer": { "@type": "Answer", "text": "mask-image is a CSS property that uses an image, gradient, or SVG as a luminance or alpha mask to hide parts of an element. It lets you create fades, shaped reveals, and complex transparency effects without editing the underlying image." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need the -webkit- prefix?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The generator outputs both the standard mask-image property and the -webkit-mask-image prefix so your masks work in all modern browsers, including Safari which still requires the prefixed version." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my mask data sent to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Everything runs locally in your browser with vanilla JavaScript. Your gradient stops, angles, and SVG markup never leave your device." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Design Tools", "item": "https://winarty.com/design-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "CSS Mask Generator", "item": "https://winarty.com/design-tools/css-mask-generator/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>CSS Mask Generator</small>
+        </span>
+      </a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../../developer-tools/index.html">Developer Tools</a>
+            <a href="../../file-tools/index.html">File & PDF Tools</a>
+            <a href="../../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../../text-tools/index.html">Text & Writing Tools</a>
+            <a href="../../calculators/index.html">Calculators</a>
+            <a href="../../design-tools/index.html">Design Tools</a>
+            <a href="../../productivity/index.html">Productivity</a>
+            <a href="../../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-431" aria-label="Categories">
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File & PDF Tools</a>
+        <a href="../../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../../text-tools/index.html">Text & Writing Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../design-tools/index.html">Design Tools</a>
+        <a href="../../productivity/index.html">Productivity</a>
+        <a href="../../games/index.html">Games</a>
+      </nav>
+    </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-431');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Design Tools</a>
+        <span class="sep">/</span>
+        <span class="current">CSS Mask Generator</span>
+      </nav>
+<h1 class="page-title">CSS Mask Generator</h1>
+      <p class="page-subtitle">Build mask-image gradients visually — linear, radial, or conic — with editable color stops, transparency, and SVG masks. Copy clean, prefixed CSS instantly.</p>
+
+      <div class="tool-grid">
+
+        <!-- ===== Editor ===== -->
+        <section class="card tool-card mask-editor-card" aria-label="Mask editor">
+          <div class="mask-tabs" role="tablist" aria-label="Mask type">
+            <button type="button" class="mask-tab is-active" data-mask="linear" role="tab" aria-selected="true">Linear</button>
+            <button type="button" class="mask-tab" data-mask="radial" role="tab" aria-selected="false">Radial</button>
+            <button type="button" class="mask-tab" data-mask="conic" role="tab" aria-selected="false">Conic</button>
+            <button type="button" class="mask-tab" data-mask="svg" role="tab" aria-selected="false">SVG Mask</button>
+          </div>
+
+          <div class="mask-stage">
+            <div class="mask-preview" id="mask-preview"></div>
+          </div>
+
+          <!-- Gradient stop editor (hidden for SVG) -->
+          <div id="stops-editor">
+            <div class="stops-head">
+              <span class="clip-label">Color Stops</span>
+              <button id="add-stop-btn" class="btn btn-secondary btn-sm" type="button">+ Add Stop</button>
+            </div>
+            <div id="stops-list" class="stops-list"></div>
+          </div>
+
+          <!-- Linear controls -->
+          <div class="mask-controls" id="ctrl-linear">
+            <div class="clip-slider-row">
+              <label class="clip-label" for="lin-angle">Angle</label>
+              <input type="range" id="lin-angle" class="clip-slider" min="0" max="360" value="90" step="1">
+              <span class="clip-value" id="lin-angle-val">90°</span>
+            </div>
+          </div>
+
+          <!-- Radial controls -->
+          <div class="mask-controls" id="ctrl-radial" hidden>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="rad-shape">Shape</label>
+              <select id="rad-shape" class="builder-select">
+                <option value="circle" selected>circle</option>
+                <option value="ellipse">ellipse</option>
+              </select>
+              <span></span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="rad-x">Center X</label>
+              <input type="range" id="rad-x" class="clip-slider" min="0" max="100" value="50" step="1">
+              <span class="clip-value" id="rad-x-val">50%</span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="rad-y">Center Y</label>
+              <input type="range" id="rad-y" class="clip-slider" min="0" max="100" value="50" step="1">
+              <span class="clip-value" id="rad-y-val">50%</span>
+            </div>
+          </div>
+
+          <!-- Conic controls -->
+          <div class="mask-controls" id="ctrl-conic" hidden>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="con-angle">From Angle</label>
+              <input type="range" id="con-angle" class="clip-slider" min="0" max="360" value="0" step="1">
+              <span class="clip-value" id="con-angle-val">0°</span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="con-x">Center X</label>
+              <input type="range" id="con-x" class="clip-slider" min="0" max="100" value="50" step="1">
+              <span class="clip-value" id="con-x-val">50%</span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="con-y">Center Y</label>
+              <input type="range" id="con-y" class="clip-slider" min="0" max="100" value="50" step="1">
+              <span class="clip-value" id="con-y-val">50%</span>
+            </div>
+          </div>
+
+          <!-- SVG controls -->
+          <div class="mask-controls" id="ctrl-svg" hidden>
+            <label class="clip-label" for="svg-input">Inline SVG markup</label>
+            <textarea id="svg-input" class="text-area text-area--code" rows="7" spellcheck="false">&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"&gt;
+  &lt;defs&gt;&lt;linearGradient id="g" x1="0" y1="0" x2="1" y2="0"&gt;
+    &lt;stop offset="0" stop-color="white"/&gt;&lt;stop offset="1" stop-color="black"/&gt;
+  &lt;/linearGradient&gt;&lt;/defs&gt;
+  &lt;rect width="100" height="100" fill="url(#g)"/&gt;
+&lt;/svg&gt;</textarea>
+            <p class="clip-hint">Paste any inline SVG — it is encoded as a data URL and used as mask-image. White areas stay visible, black/transparent areas are masked out.</p>
+          </div>
+        </section>
+
+        <!-- ===== Output ===== -->
+        <section class="card tool-card" aria-label="Generated CSS">
+          <h2 class="tool-heading">Generated CSS</h2>
+          <pre id="css-output" class="clip-output"></pre>
+          <div class="tool-actions">
+            <button id="copy-css-btn" class="btn btn-primary" type="button">Copy CSS</button>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- ===== SEO text ===== -->
+      <section class="card market-card seo-card" aria-label="About CSS masks">
+        <h2>What can CSS masks do?</h2>
+        <p>A <code>mask-image</code> tells the browser which parts of an element to keep visible and which to hide, using the mask's transparency or luminance. That single property unlocks effects that used to require image editing: soft gradient fades on hero images, shaped photo reveals, text-filled masks, vignettes, and UI elements that dissolve into the background. Because masks are pure CSS, they stay resolution-independent and respond to layout changes automatically.</p>
+        <p>This generator gives you a visual editor for the most common mask types — linear, radial, and conic gradients — plus raw SVG masks for full control. Add up to four color stops, mark any stop transparent, and drag positions until the preview looks right. The output includes both the standard property and the <code>-webkit-</code> prefix so it works in every modern browser.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is CSS mask-image?</h3>
+        <p>mask-image is a CSS property that uses an image, gradient, or SVG as a luminance or alpha mask to hide parts of an element. It lets you create fades, shaped reveals, and complex transparency effects without editing the underlying image.</p>
+        <h3>Do I need the -webkit- prefix?</h3>
+        <p>The generator outputs both the standard mask-image property and the -webkit-mask-image prefix so your masks work in all modern browsers, including Safari which still requires the prefixed version.</p>
+        <h3>Is my mask data sent to a server?</h3>
+        <p>No. Everything runs locally in your browser with vanilla JavaScript. Your gradient stops, angles, and SVG markup never leave your device.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../css-clip-path/index.html">CSS Clip-Path Generator</a></li>
+      <li><a href="../css-gradient-generator/index.html">CSS Gradient Generator</a></li>
+      <li><a href="../inverted-border-radius/index.html">Inverted Border Radius</a></li>
+      <li><a href="../color-format-converter/index.html">Color Format Converter</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../index.html">Design Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+          <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

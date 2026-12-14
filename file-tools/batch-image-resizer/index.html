@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Batch Image Resizer & Compressor | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Resize and compress hundreds of images at once in your browser. Maintain aspect ratio and download as a ZIP. 100% free, private, and no uploads." />
+  <link rel="canonical" href="https://winarty.com/file-tools/batch-image-resizer/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Batch Image Resizer & Compressor",
+    "url": "https://winarty.com/file-tools/batch-image-resizer/",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web Browser",
+    "description": "Resize and compress hundreds of images at once in your browser. Maintain aspect ratio and download as a ZIP. 100% free, private, and no uploads.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Will resizing stretch or distort my images?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. The resizer always preserves aspect ratio — each image is scaled down proportionally to fit inside your Max Width and Max Height, and images already smaller than the target are never upscaled." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is the quality slider disabled for PNG?",
+        "acceptedAnswer": { "@type": "Answer", "text": "PNG is a lossless format, so a quality slider would have no effect. For smaller file sizes, choose JPG or WebP and adjust the quality percentage — 80% is a good balance of size and visual quality." }
+      },
+      {
+        "@type": "Question",
+        "name": "Are my images uploaded to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. All resizing and compression happens locally in your browser using the Canvas API, and the ZIP is packaged client-side with JSZip. Your images never leave your device." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "File & PDF Tools", "item": "https://winarty.com/file-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Batch Image Resizer", "item": "https://winarty.com/file-tools/batch-image-resizer/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Batch Image Resizer</small>
+        </span>
+      </a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../../developer-tools/index.html">Developer Tools</a>
+            <a href="../../file-tools/index.html">File & PDF Tools</a>
+            <a href="../../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../../text-tools/index.html">Text & Writing Tools</a>
+            <a href="../../calculators/index.html">Calculators</a>
+            <a href="../../design-tools/index.html">Design Tools</a>
+            <a href="../../productivity/index.html">Productivity</a>
+            <a href="../../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-batch" aria-label="Categories">
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File & PDF Tools</a>
+        <a href="../../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../../text-tools/index.html">Text & Writing Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../design-tools/index.html">Design Tools</a>
+        <a href="../../productivity/index.html">Productivity</a>
+        <a href="../../games/index.html">Games</a>
+      </nav>
+    </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-batch');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <span class="sep">/</span>
+        <span class="current">Batch Image Resizer</span>
+      </nav>
+<h1 class="page-title">Batch Image Resizer &amp; Compressor</h1>
+      <p class="page-subtitle">Drop in dozens of images, set a max size and quality, and download them all as one ZIP — resized proportionally and compressed, entirely in your browser.</p>
+
+      <!-- ===== Upload ===== -->
+      <section class="card tool-card" aria-label="Upload images">
+        <h2 class="tool-heading">Upload Images</h2>
+        <div class="drop-zone" id="drop-zone">
+          <p class="drop-text">Drag &amp; drop JPG, PNG, or WebP images here</p>
+          <p class="drop-or">or</p>
+          <label class="btn btn-secondary drop-btn" for="file-input">Choose Images</label>
+          <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" multiple hidden>
+        </div>
+        <div id="error-banner" class="error-banner" role="alert"></div>
+      </section>
+
+      <!-- ===== File list ===== -->
+      <section class="card tool-card" id="list-section" hidden aria-label="Uploaded images">
+        <h2 class="tool-heading">Images (<span id="file-count">0</span>)</h2>
+        <div id="file-list" class="file-list"></div>
+      </section>
+
+      <!-- ===== Settings & actions ===== -->
+      <section class="card tool-card" id="settings-section" hidden aria-label="Resize settings">
+        <h2 class="tool-heading">Settings</h2>
+        <div class="settings-grid">
+          <label class="builder-field">
+            <span class="builder-label">Max Width (px)</span>
+            <input type="number" id="max-width" class="builder-input" value="1200" min="1" step="1">
+          </label>
+          <label class="builder-field">
+            <span class="builder-label">Max Height (px)</span>
+            <input type="number" id="max-height" class="builder-input" value="1200" min="1" step="1">
+          </label>
+          <label class="builder-field">
+            <span class="builder-label">Output Format</span>
+            <select id="output-format" class="builder-select">
+              <option value="jpeg" selected>JPG</option>
+              <option value="png">PNG</option>
+              <option value="webp">WebP</option>
+            </select>
+          </label>
+          <label class="builder-field" id="quality-field">
+            <span class="builder-label">Quality: <span id="quality-value">80</span>%</span>
+            <input type="range" id="quality" class="quality-slider" min="10" max="100" value="80">
+          </label>
+        </div>
+        <p class="settings-note">Images already smaller than the max dimensions are not upscaled. Aspect ratio is always preserved.</p>
+
+        <div class="progress-wrap" id="progress-wrap" hidden>
+          <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
+          <p id="progress-text" class="progress-text"></p>
+        </div>
+
+        <div class="tool-actions">
+          <button id="process-btn" class="btn btn-primary" type="button">Process All Images</button>
+          <button id="zip-btn" class="btn btn-secondary" type="button" disabled>Download All as ZIP</button>
+          <button id="clear-btn" class="btn btn-secondary" type="button">Clear All</button>
+        </div>
+      </section>
+
+      <!-- ===== SEO text ===== -->
+      <section class="card market-card seo-card" aria-label="About batch image resizing">
+        <h2>Why batch image resizing matters for online businesses</h2>
+        <p>E-commerce sellers and web developers know that page speed is revenue — every extra second of load time costs conversions, and unoptimized product photos are the biggest culprit on most storefronts. Manually resizing hundreds of product images one at a time in Photoshop or Preview is hours of tedious work that scales terribly with catalog size.</p>
+        <p>This tool automates the whole workflow: drop in your entire image folder, set one max dimension and quality level, and every image is proportionally resized and compressed in parallel in your browser. No uploads means no privacy concerns for unreleased product shots, and the single ZIP download drops straight into your CMS or deployment pipeline.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>Will resizing stretch or distort my images?</h3>
+        <p>No. The resizer always preserves aspect ratio — each image is scaled down proportionally to fit inside your Max Width and Max Height, and images already smaller than the target are never upscaled.</p>
+        <h3>Why is the quality slider disabled for PNG?</h3>
+        <p>PNG is a lossless format, so a quality slider would have no effect. For smaller file sizes, choose JPG or WebP and adjust the quality percentage — 80% is a good balance of size and visual quality.</p>
+        <h3>Are my images uploaded to a server?</h3>
+        <p>No. All resizing and compression happens locally in your browser using the Canvas API, and the ZIP is packaged client-side with JSZip. Your images never leave your device.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../image-resizer/index.html">Image Resizer</a></li>
+      <li><a href="../image-compressor/index.html">Image Compressor</a></li>
+      <li><a href="../image-cropper/index.html">Image Cropper</a></li>
+      <li><a href="../webp-converter/index.html">WebP Converter</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+          <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

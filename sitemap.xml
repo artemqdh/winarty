@@ -956,6 +956,10 @@
   <url><loc>https://winarty.com/developer-tools/number-base-converter/octal-to-decimal/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://winarty.com/developer-tools/number-base-converter/hex-to-octal/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://winarty.com/developer-tools/number-base-converter/octal-to-hex/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/developer-tools/html-table-converter/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/developer-tools/jwt-decoder/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/developer-tools/sql-query-builder/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/developer-tools/csv-diff-merge/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://winarty.com/calculators/tire-size-calculator/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://winarty.com/calculators/tire-size-calculator/225-45r17/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://winarty.com/calculators/tire-size-calculator/205-55r16/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -1000,4 +1004,18 @@
   <url><loc>https://winarty.com/calculators/roman-numeral-converter/40-in-roman-numerals/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://winarty.com/calculators/roman-numeral-converter/10-in-roman-numerals/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://winarty.com/calculators/roman-numeral-converter/9-in-roman-numerals/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/calculators/spreadsheet-invoice-generator/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/file-tools/scan-to-pdf/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/file-tools/batch-image-resizer/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/file-tools/video-compressor/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/design-tools/css-clip-path/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/design-tools/inverted-border-radius/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/design-tools/css-mask-generator/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/design-tools/svg-path-generator/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/text-tools/hashtag-generator/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://winarty.com/text-tools/slogan-generator/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://winarty.com/design-tools/certificate-generator/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://winarty.com/productivity/gantt-chart-generator/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://winarty.com/productivity/kanban-board/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://winarty.com/productivity/project-timeline-calculator/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

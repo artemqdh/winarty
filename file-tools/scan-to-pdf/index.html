@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Scan to PDF with OCR - Camera to PDF Online | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Scan documents with your camera or upload a photo and convert them to PDF instantly. Extract text with OCR. 100% free, private, and no uploads required." />
+  <link rel="canonical" href="https://winarty.com/file-tools/scan-to-pdf/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Scan to PDF",
+    "url": "https://winarty.com/file-tools/scan-to-pdf/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web Browser",
+    "description": "Scan documents with your camera or upload a photo and convert them to PDF instantly. Extract text with OCR. 100% free, private, and no uploads required.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does the camera photo or document get uploaded anywhere?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Photos are captured locally in your browser and OCR runs entirely on your device using Tesseract.js. Nothing is sent to a server, so sensitive documents like contracts, IDs, or medical records stay private." }
+      },
+      {
+        "@type": "Question",
+        "name": "How accurate is the OCR text extraction?",
+        "acceptedAnswer": { "@type": "Answer", "text": "OCR accuracy depends on image quality — well-lit, flat, high-contrast photos of printed text work best. Handwriting is harder to recognize than printed text. You can always review the extracted text before copying it." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use this on my phone?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. On mobile devices, the camera option uses your phone's rear camera for document scanning, and uploaded photos work the same way. The PDF is generated right in the browser and downloaded to your device." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "File & PDF Tools", "item": "https://winarty.com/file-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "Scan to PDF", "item": "https://winarty.com/file-tools/scan-to-pdf/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Scan to PDF</small>
+        </span>
+      </a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../../developer-tools/index.html">Developer Tools</a>
+            <a href="../../file-tools/index.html">File & PDF Tools</a>
+            <a href="../../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../../text-tools/index.html">Text & Writing Tools</a>
+            <a href="../../calculators/index.html">Calculators</a>
+            <a href="../../design-tools/index.html">Design Tools</a>
+            <a href="../../productivity/index.html">Productivity</a>
+            <a href="../../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-scan" aria-label="Categories">
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File & PDF Tools</a>
+        <a href="../../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../../text-tools/index.html">Text & Writing Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../design-tools/index.html">Design Tools</a>
+        <a href="../../productivity/index.html">Productivity</a>
+        <a href="../../games/index.html">Games</a>
+      </nav>
+    </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-scan');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <span class="sep">/</span>
+        <span class="current">Scan to PDF</span>
+      </nav>
+<h1 class="page-title">Scan to PDF with Camera &amp; OCR</h1>
+      <p class="page-subtitle">Snap a photo of any document or upload an image, extract the text with OCR, and download a clean PDF — all on your device, nothing uploaded.</p>
+
+      <!-- ===== Input ===== -->
+      <section class="card tool-card" aria-label="Scan source">
+        <div class="scan-source-tabs">
+          <button id="tab-camera" class="format-toggle-btn active" type="button">Use Camera</button>
+          <button id="tab-upload" class="format-toggle-btn" type="button">Upload Image</button>
+        </div>
+
+        <!-- Camera panel -->
+        <div id="panel-camera" class="scan-panel">
+          <div id="camera-start">
+            <p class="scan-hint">Use your device camera to photograph a document. The video stream stays on your device.</p>
+            <button id="camera-btn" class="btn btn-primary" type="button">Start Camera</button>
+          </div>
+          <div id="camera-live" hidden>
+            <video id="camera-video" autoplay playsinline muted></video>
+            <div class="tool-actions">
+              <button id="capture-btn" class="btn btn-primary" type="button">Take Photo</button>
+              <button id="camera-stop" class="btn btn-secondary" type="button">Stop Camera</button>
+            </div>
+          </div>
+          <div id="camera-error" class="error-banner" role="alert"></div>
+        </div>
+
+        <!-- Upload panel -->
+        <div id="panel-upload" class="scan-panel" hidden>
+          <div class="drop-zone" id="drop-zone">
+            <p class="drop-text">Drag &amp; drop a JPG or PNG image here</p>
+            <p class="drop-or">or</p>
+            <label class="btn btn-secondary drop-btn" for="file-input">Choose Image</label>
+            <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" hidden>
+          </div>
+        </div>
+
+        <div id="input-error" class="error-banner" role="alert"></div>
+      </section>
+
+      <!-- ===== Preview & actions ===== -->
+      <section class="card tool-card" id="preview-section" hidden aria-label="Scan preview">
+        <h2 class="tool-heading">Preview</h2>
+        <div class="scan-preview-wrap">
+          <img id="preview-img" class="scan-preview-img" alt="Scanned document preview">
+        </div>
+        <div class="tool-actions">
+          <button id="ocr-btn" class="btn btn-primary" type="button">Scan &amp; Extract Text (OCR)</button>
+          <button id="pdf-btn" class="btn btn-secondary" type="button">Download as PDF</button>
+          <button id="clear-btn" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+        <div id="ocr-status" class="tool-status"></div>
+      </section>
+
+      <!-- ===== OCR output ===== -->
+      <section class="card tool-card" id="output-section" hidden aria-label="Extracted text">
+        <h2 class="tool-heading">Extracted Text</h2>
+        <textarea id="ocr-output" class="text-area text-area--code" readonly spellcheck="false" placeholder="OCR text will appear here..."></textarea>
+        <div class="tool-actions">
+          <button id="copy-text-btn" class="btn btn-secondary" type="button">Copy Text</button>
+        </div>
+      </section>
+
+      <!-- ===== SEO text ===== -->
+      <section class="card market-card seo-card" aria-label="About scanning documents privately">
+        <h2>Digitize paper documents without cloud scanners</h2>
+        <p>Turning paper documents into digital files usually means either a dedicated scanner app that uploads your photos to someone else's server, or a cloud scanning service that stores your documents remotely. For contracts, IDs, medical paperwork, or anything personal, that upload is a real privacy risk — your documents sit on third-party infrastructure you don't control.</p>
+        <p>This tool keeps everything on your device. Your camera feed is processed locally, OCR runs in your browser via Tesseract.js, and the PDF is generated with jsPDF without a single byte leaving your machine. Snap a photo, extract the text, and download a PDF — the whole workflow works offline after the libraries load.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>Does the camera photo or document get uploaded anywhere?</h3>
+        <p>No. Photos are captured locally in your browser and OCR runs entirely on your device using Tesseract.js. Nothing is sent to a server, so sensitive documents like contracts, IDs, or medical records stay private.</p>
+        <h3>How accurate is the OCR text extraction?</h3>
+        <p>OCR accuracy depends on image quality — well-lit, flat, high-contrast photos of printed text work best. Handwriting is harder to recognize than printed text. You can always review the extracted text before copying it.</p>
+        <h3>Can I use this on my phone?</h3>
+        <p>Yes. On mobile devices, the camera option uses your phone's rear camera for document scanning, and uploaded photos work the same way. The PDF is generated right in the browser and downloaded to your device.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../pdf-compressor/index.html">PDF Compressor</a></li>
+      <li><a href="../pdf-merger/index.html">PDF Merger</a></li>
+      <li><a href="../image-to-text/index.html">Image to Text (OCR)</a></li>
+      <li><a href="../jpg-to-pdf/index.html">JPG to PDF</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../index.html">File &amp; PDF Tools</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+          <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Project Timeline Calculator - Critical Path &amp; Dates | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Calculate project duration, end date, and critical path instantly in your browser. Add tasks and dependencies to see the timeline. 100% free and private." />
+  <link rel="canonical" href="https://winarty.com/productivity/project-timeline-calculator/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Project Timeline Calculator",
+    "url": "https://winarty.com/productivity/project-timeline-calculator/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "description": "Calculate project duration, end date, and critical path instantly in your browser. Add tasks and dependencies to see the timeline. 100% free and private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the critical path in project management?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The critical path is the longest chain of dependent tasks in a project. Any delay on a critical-path task delays the whole project, while non-critical tasks have slack they can absorb without affecting the end date." }
+      },
+      {
+        "@type": "Question",
+        "name": "How does this calculator handle task dependencies?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Each task can depend on one earlier task. The calculator schedules every task at its earliest possible start, detects circular dependencies, and highlights the zero-slack critical path in cyan." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my project data uploaded anywhere?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. All calculations run locally in your browser — task names, durations, and dates never leave your device." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Productivity", "item": "https://winarty.com/productivity/" },
+      { "@type": "ListItem", "position": 3, "name": "Project Timeline Calculator", "item": "https://winarty.com/productivity/project-timeline-calculator/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Timeline Calculator</small>
+        </span>
+      </a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../../developer-tools/index.html">Developer Tools</a>
+            <a href="../../file-tools/index.html">File & PDF Tools</a>
+            <a href="../../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../../text-tools/index.html">Text & Writing Tools</a>
+            <a href="../../calculators/index.html">Calculators</a>
+            <a href="../../design-tools/index.html">Design Tools</a>
+            <a href="../../productivity/index.html">Productivity</a>
+            <a href="../../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-903" aria-label="Categories">
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File & PDF Tools</a>
+        <a href="../../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../../text-tools/index.html">Text & Writing Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../design-tools/index.html">Design Tools</a>
+        <a href="../../productivity/index.html">Productivity</a>
+        <a href="../../games/index.html">Games</a>
+      </nav>
+    </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-903');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Productivity</a>
+        <span class="sep">/</span>
+        <span class="current">Project Timeline Calculator</span>
+      </nav>
+<h1 class="page-title">Project Timeline Calculator</h1>
+      <p class="page-subtitle">Map tasks and dependencies to find your project duration, end date, and critical path.</p>
+
+      <!-- ===== Inputs ===== -->
+      <section class="card tool-card tl-controls" aria-label="Project settings and tasks">
+        <div class="tl-settings">
+          <label class="tl-field">
+            <span class="tl-label">Project Name</span>
+            <input type="text" id="project-name" class="text-input" value="New Project" maxlength="60">
+          </label>
+          <label class="tl-field">
+            <span class="tl-label">Project Start Date</span>
+            <input type="date" id="project-start" class="tl-date">
+          </label>
+        </div>
+
+        <div class="tl-table-wrap">
+          <table class="tl-table">
+            <thead>
+              <tr>
+                <th>Task Name</th>
+                <th>Duration (days)</th>
+                <th>Depends On</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="task-body"></tbody>
+          </table>
+        </div>
+
+        <div class="tl-actions">
+          <button id="add-task-btn" class="btn btn-secondary" type="button">+ Add Task</button>
+          <button id="calculate-btn" class="btn btn-primary" type="button">Calculate Timeline</button>
+          <button id="clear-btn" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+        <div id="error-banner" class="error-banner" role="alert"></div>
+      </section>
+
+      <!-- ===== Results ===== -->
+      <section class="card tool-card tl-results" aria-label="Timeline results">
+        <div id="results-empty" class="gantt-empty">Add at least one task to calculate your timeline.</div>
+        <div id="results-content" hidden>
+
+          <div class="tl-summary">
+            <div class="tl-stat"><span class="tl-stat-value" id="stat-duration">—</span><span class="tl-stat-label">Total Duration (days)</span></div>
+            <div class="tl-stat"><span class="tl-stat-value" id="stat-enddate">—</span><span class="tl-stat-label">Estimated End Date</span></div>
+            <div class="tl-stat"><span class="tl-stat-value" id="stat-critical">—</span><span class="tl-stat-label">Critical Tasks</span></div>
+          </div>
+
+          <div class="gantt-wrap">
+            <svg id="tl-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project timeline"></svg>
+          </div>
+          <p class="gantt-hint">Cyan bars are on the critical path (zero slack). Slate bars have float and can slip without delaying the project.</p>
+
+          <div class="tl-table-wrap tl-breakdown-wrap">
+            <table class="tl-table tl-breakdown">
+              <thead>
+                <tr>
+                  <th>Task</th>
+                  <th>Duration</th>
+                  <th>Earliest Start</th>
+                  <th>Earliest Finish</th>
+                  <th>Slack (days)</th>
+                  <th>Critical?</th>
+                </tr>
+              </thead>
+              <tbody id="breakdown-body"></tbody>
+            </table>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===== SEO text ===== -->
+      <section class="card market-card seo-card" aria-label="About critical path analysis">
+        <h2>Spot bottlenecks before they happen</h2>
+        <p>The Critical Path Method (CPM) is one of the oldest and most reliable techniques in project management: list every task, map what depends on what, and mathematics reveals which tasks can slip and which cannot. The tasks with zero slack — the critical path — are where a single day's delay cascades into a missed deadline.</p>
+        <p>This calculator implements CPM in your browser: enter tasks with durations and dependencies, hit Calculate, and instantly see the project duration, estimated end date, per-task slack, and a color-coded timeline. No spreadsheet formulas, no project-management subscription — just the scheduling math that keeps real projects on track.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is the critical path in project management?</h3>
+        <p>The critical path is the longest chain of dependent tasks in a project. Any delay on a critical-path task delays the whole project, while non-critical tasks have slack they can absorb without affecting the end date.</p>
+        <h3>How does this calculator handle task dependencies?</h3>
+        <p>Each task can depend on one earlier task. The calculator schedules every task at its earliest possible start, detects circular dependencies, and highlights the zero-slack critical path in cyan.</p>
+        <h3>Is my project data uploaded anywhere?</h3>
+        <p>No. All calculations run locally in your browser — task names, durations, and dates never leave your device.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../gantt-chart-generator/index.html">Gantt Chart Generator</a></li>
+      <li><a href="../kanban-board/index.html">Kanban Board</a></li>
+      <li><a href="../habit-tracker/index.html">Habit Tracker</a></li>
+      <li><a href="../daily-planner/index.html">Daily Planner</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+          <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

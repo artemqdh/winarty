@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free CSS Clip-Path Generator - Visual Polygon Editor | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Create custom CSS clip-path shapes visually. Drag vertices, pick presets, and copy clean polygon, circle, ellipse, or inset CSS instantly. 100% free." />
+  <link rel="canonical" href="https://winarty.com/design-tools/css-clip-path/">
+      <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty CSS Clip-Path Generator",
+    "url": "https://winarty.com/design-tools/css-clip-path/",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any",
+    "description": "Create custom CSS clip-path shapes visually. Drag vertices, pick presets, and copy clean polygon, circle, ellipse, or inset CSS instantly. 100% free.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is CSS clip-path?",
+        "acceptedAnswer": { "@type": "Answer", "text": "clip-path is a CSS property that clips an element to a custom shape — a polygon, circle, ellipse, or inset rectangle — hiding everything outside the defined path. It is widely used for image masks, decorative shapes, tooltips, and UI cutouts without needing image editing." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the generated CSS work in all browsers?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The generator outputs both the standard clip-path property and the -webkit-clip-path prefix, so the shapes render correctly in all modern browsers including Safari, Chrome, Firefox, and Edge." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my design data sent to a server?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Everything runs locally in your browser with vanilla JavaScript. Your shape coordinates, slider values, and generated CSS never leave your device." }
+      }
+    ]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Design Tools", "item": "https://winarty.com/design-tools/" },
+      { "@type": "ListItem", "position": 3, "name": "CSS Clip-Path Generator", "item": "https://winarty.com/design-tools/css-clip-path/" }
+    ]
+  }
+  </script>    <link rel="stylesheet" href="./styles.css">
+
+    <link rel="stylesheet" href="../../styles.css">
+  </head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>CSS Clip-Path Generator</small>
+        </span>
+      </a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../../developer-tools/index.html">Developer Tools</a>
+            <a href="../../file-tools/index.html">File & PDF Tools</a>
+            <a href="../../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../../text-tools/index.html">Text & Writing Tools</a>
+            <a href="../../calculators/index.html">Calculators</a>
+            <a href="../../design-tools/index.html">Design Tools</a>
+            <a href="../../productivity/index.html">Productivity</a>
+            <a href="../../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-402" aria-label="Categories">
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File & PDF Tools</a>
+        <a href="../../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../../text-tools/index.html">Text & Writing Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../design-tools/index.html">Design Tools</a>
+        <a href="../../productivity/index.html">Productivity</a>
+        <a href="../../games/index.html">Games</a>
+      </nav>
+    </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-402');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
+
+    <main>
+
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Design Tools</a>
+        <span class="sep">/</span>
+        <span class="current">CSS Clip-Path Generator</span>
+      </nav>
+<h1 class="page-title">CSS Clip-Path Generator</h1>
+      <p class="page-subtitle">Draw custom clip-path shapes visually — drag polygon vertices, tune circles and insets with sliders, and copy production-ready CSS instantly.</p>
+
+      <div class="tool-grid">
+
+        <!-- ===== Editor ===== -->
+        <section class="card tool-card clip-editor-card" aria-label="Clip-path editor">
+          <div class="shape-tabs" role="tablist" aria-label="Shape type">
+            <button type="button" class="shape-tab is-active" data-shape="polygon" role="tab" aria-selected="true">Polygon</button>
+            <button type="button" class="shape-tab" data-shape="circle" role="tab" aria-selected="false">Circle</button>
+            <button type="button" class="shape-tab" data-shape="ellipse" role="tab" aria-selected="false">Ellipse</button>
+            <button type="button" class="shape-tab" data-shape="inset" role="tab" aria-selected="false">Inset</button>
+          </div>
+
+          <div class="clip-stage" id="clip-stage">
+            <div class="clip-shape" id="clip-shape"></div>
+            <div class="clip-handles" id="clip-handles"></div>
+          </div>
+          <p class="clip-hint" id="clip-hint">Drag the dots to reshape the polygon. Right-click a dot (or tap its ×) to delete it.</p>
+
+          <!-- Polygon controls -->
+          <div class="shape-controls" id="controls-polygon">
+            <label class="clip-field">
+              <span class="clip-label">Preset</span>
+              <select id="preset-select" class="builder-select">
+                <option value="custom">Custom</option>
+                <option value="diamond" selected>Diamond</option>
+                <option value="triangle">Triangle</option>
+                <option value="hexagon">Hexagon</option>
+                <option value="star">Star</option>
+                <option value="arrow">Arrow Right</option>
+                <option value="bubble">Message Bubble</option>
+                <option value="trapezoid">Trapezoid</option>
+              </select>
+            </label>
+            <button id="add-point-btn" class="btn btn-secondary" type="button">Add Point</button>
+          </div>
+
+          <!-- Circle controls -->
+          <div class="shape-controls" id="controls-circle" hidden>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="circle-radius">Radius</label>
+              <input type="range" id="circle-radius" class="clip-slider" min="5" max="75" value="40" step="1">
+              <span class="clip-value" id="circle-radius-val">40%</span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="circle-x">Position X</label>
+              <input type="range" id="circle-x" class="clip-slider" min="0" max="100" value="50" step="1">
+              <span class="clip-value" id="circle-x-val">50%</span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="circle-y">Position Y</label>
+              <input type="range" id="circle-y" class="clip-slider" min="0" max="100" value="50" step="1">
+              <span class="clip-value" id="circle-y-val">50%</span>
+            </div>
+          </div>
+
+          <!-- Ellipse controls -->
+          <div class="shape-controls" id="controls-ellipse" hidden>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="ellipse-rx">Radius X</label>
+              <input type="range" id="ellipse-rx" class="clip-slider" min="5" max="75" value="45" step="1">
+              <span class="clip-value" id="ellipse-rx-val">45%</span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="ellipse-ry">Radius Y</label>
+              <input type="range" id="ellipse-ry" class="clip-slider" min="5" max="75" value="30" step="1">
+              <span class="clip-value" id="ellipse-ry-val">30%</span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="ellipse-x">Position X</label>
+              <input type="range" id="ellipse-x" class="clip-slider" min="0" max="100" value="50" step="1">
+              <span class="clip-value" id="ellipse-x-val">50%</span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="ellipse-y">Position Y</label>
+              <input type="range" id="ellipse-y" class="clip-slider" min="0" max="100" value="50" step="1">
+              <span class="clip-value" id="ellipse-y-val">50%</span>
+            </div>
+          </div>
+
+          <!-- Inset controls -->
+          <div class="shape-controls" id="controls-inset" hidden>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="inset-top">Top</label>
+              <input type="range" id="inset-top" class="clip-slider" min="0" max="45" value="10" step="1">
+              <span class="clip-value" id="inset-top-val">10%</span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="inset-right">Right</label>
+              <input type="range" id="inset-right" class="clip-slider" min="0" max="45" value="20" step="1">
+              <span class="clip-value" id="inset-right-val">20%</span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="inset-bottom">Bottom</label>
+              <input type="range" id="inset-bottom" class="clip-slider" min="0" max="45" value="10" step="1">
+              <span class="clip-value" id="inset-bottom-val">10%</span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="inset-left">Left</label>
+              <input type="range" id="inset-left" class="clip-slider" min="0" max="45" value="20" step="1">
+              <span class="clip-value" id="inset-left-val">20%</span>
+            </div>
+            <div class="clip-slider-row">
+              <label class="clip-label" for="inset-round">Round</label>
+              <input type="range" id="inset-round" class="clip-slider" min="0" max="50" value="0" step="1">
+              <span class="clip-value" id="inset-round-val">0%</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== Output ===== -->
+        <section class="card tool-card" aria-label="Generated CSS">
+          <h2 class="tool-heading">Generated CSS</h2>
+          <pre id="css-output" class="clip-output"></pre>
+          <div class="tool-actions">
+            <button id="copy-css-btn" class="btn btn-primary" type="button">Copy CSS</button>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- ===== SEO text ===== -->
+      <section class="card market-card seo-card" aria-label="About CSS clip-path">
+        <h2>What can you do with CSS clip-path?</h2>
+        <p>The <code>clip-path</code> property lets you cut any HTML element into a custom shape — a polygon, circle, ellipse, or rounded inset — hiding everything outside the path. Designers use it for photo masks, decorative section dividers, speech-bubble tooltips, hexagonal avatars, and angled cards, all without exporting image assets or writing SVG. Because the clip is pure CSS, it stays crisp at any resolution and responds to layout changes automatically.</p>
+        <p>This generator removes the hardest part of clip-path: the coordinate math. Drag polygon vertices directly on the preview, pick a preset like Star or Arrow, or fine-tune circles and insets with sliders — the exact CSS updates live as you work. The output includes both the standard property and the <code>-webkit-</code> prefix so it works everywhere, ready to paste into your stylesheet.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is CSS clip-path?</h3>
+        <p>clip-path is a CSS property that clips an element to a custom shape — a polygon, circle, ellipse, or inset rectangle — hiding everything outside the defined path. It is widely used for image masks, decorative shapes, tooltips, and UI cutouts without needing image editing.</p>
+        <h3>Does the generated CSS work in all browsers?</h3>
+        <p>Yes. The generator outputs both the standard clip-path property and the -webkit-clip-path prefix, so the shapes render correctly in all modern browsers including Safari, Chrome, Firefox, and Edge.</p>
+        <h3>Is my design data sent to a server?</h3>
+        <p>No. Everything runs locally in your browser with vanilla JavaScript. Your shape coordinates, slider values, and generated CSS never leave your device.</p>
+      </section>
+
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../css-gradient-generator/index.html">CSS Gradient Generator</a></li>
+      <li><a href="../color-picker-converter/index.html">Color Picker &amp; Converter</a></li>
+      <li><a href="../favicon-generator/index.html">Favicon Generator</a></li>
+      <li><a href="../photo-collage/index.html">Photo Collage Maker</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../index.html">Design Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+          <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>
