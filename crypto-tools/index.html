@@ -66,6 +66,11 @@ body { margin:0; background:#080b12; color:#e2e8f0; font-family:'Inter',system-u
 .site-footer { text-align:center; color:#475569; font-size:0.8rem; padding:30px 0 10px; }
 .site-footer .footer-links { display:flex; flex-wrap:wrap; gap:6px 14px; justify-content:center; margin-bottom:10px; }
 .site-footer .footer-links a { color:#a5b4fc; text-decoration:none; font-size:0.82rem; }
+.quick-links { margin: 0 0 22px; text-align:center; }
+.quick-links-label { display:block; font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#64748b; margin-bottom:10px; }
+.quick-links-row { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; }
+.quick-links-row a { padding:7px 14px; border-radius:999px; text-decoration:none; border:1px solid rgba(148,163,184,0.2); background:rgba(30,41,59,0.6); color:#cbd5e1; font-size:0.82rem; transition:border-color .15s, color .15s; }
+.quick-links-row a:hover { border-color:rgba(6,182,212,0.5); color:#67e8f9; }
 </style>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -126,13 +131,23 @@ body { margin:0; background:#080b12; color:#e2e8f0; font-family:'Inter',system-u
 })();
     </script>
     <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../index.html">Home</a><span class="sep">/</span><span class="current">Crypto Tools</span>
+      <a href="../index.html">Home</a> <span class="sep">/</span> <span class="current">Crypto Tools</span>
     </nav>
     <div class="cat-hero">
       <span class="cat-icon">₿</span>
       <h1>Free Crypto Tools</h1>
       <p>Live cryptocurrency converters, profit calculators, DCA planners and mining estimators for the modern trader.</p>
       <span class="tool-count">7 tools</span>
+    </div>
+    <div class="quick-links" aria-label="Popular crypto pages">
+      <span class="quick-links-label">Popular Crypto Pages</span>
+      <div class="quick-links-row">
+        <a href="./crypto-converter/btc-to-eur/index.html">BTC to EUR</a>
+        <a href="./crypto-converter/btc-to-usd/index.html">BTC to USD</a>
+        <a href="./crypto-converter/eth-to-usd/index.html">ETH to USD</a>
+        <a href="./crypto-converter/sol-to-usd/index.html">SOL to USD</a>
+        <a href="./crypto-converter/ltc-to-usd/index.html">LTC to USD</a>
+      </div>
     </div>
     <div class="grid">
 

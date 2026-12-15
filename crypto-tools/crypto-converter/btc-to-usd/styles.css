@@ -408,3 +408,8 @@ select optgroup { color: #64748b; font-size: 0.72rem; font-weight: 800; letter-s
 .guide-card h3 { margin-top: 22px; }
 .guide-card ol { padding-left: 22px; color: #cbd5e1; line-height: 1.7; }
 .guide-card ol li { margin-bottom: 6px; }
+
+/* ===== Programmatic SEO pages — even spacing between stacked sections ===== */
+main > section.card { margin-bottom: 40px; }
+main > section.card:last-of-type { margin-bottom: 0; }
+.faq-card { margin-top: 0; }
