@@ -56,7 +56,7 @@
         "name": "How are decimals written in words?",
         "acceptedAnswer": { "@type": "Answer", "text": "Decimals are written as 'and X/100' where X is the two-digit fractional part. So 0.75 becomes 'and 75/100', and 42.05 becomes 'Forty-Two and 05/100'. For currency amounts, the fraction becomes cents instead." }
       }
-    ]
+    ,{"@type":"Question","name":"How do I write cents in words?","acceptedAnswer":{"@type":"Answer","text":"Enter the amount with two decimal places (for example 125.75) and the converter renders it as 'one hundred twenty-five dollars and seventy-five cents', or in plain numeric-words form if you prefer no currency label."}},{"@type":"Question","name":"Does it support numbers above one million?","acceptedAnswer":{"@type":"Answer","text":"Yes. The converter handles arbitrarily large integers — millions, billions, trillions, and beyond — grouping digits correctly into thousand, million, billion, and trillion places without losing precision."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -139,6 +139,7 @@
 
       <h1 class="page-title">Number to Words Converter</h1>
       <p class="page-subtitle">Write any number in English words — integers, decimals and currency amounts.</p>
+      <p class="page-subtitle">This converter writes any number in English words — integers, decimals, and currency amounts — instantly and privately in your browser. It's the tool you reach for when a figure has to appear in words: checks, invoices, legal filings, real estate paperwork, and contracts where a numeric typo could be expensive.</p>
 
       <!-- ===== Converter ===== -->
       <section class="card tool-card" aria-label="Number to words converter">
@@ -188,7 +189,37 @@
       </section>
 
       <!-- ===== FAQ ===== -->
-      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+      
+      <section class="card market-card" aria-label="How to use this tool">
+        <h2>How to use this tool</h2>
+        <ol>
+        <li>1. Type or paste the number into the input field — integers, decimals, and negatives are all supported.</li>
+        <li>2. Choose the output style if the tool offers one (digits only, currency, or ordinal).</li>
+        <li>3. Read the spelled-out result and copy it with the copy button.</li>
+        <li>4. For checks, enter the amount, then write the words on the check's written-amount line exactly as shown.</li>
+        <li>5. For invoices, paste the words next to the numeric total so both representations match.</li>
+        </ol>
+      </section>
+
+      <section class="card market-card" aria-label="Common use cases">
+        <h2>Common use cases</h2>
+        <ul>
+        <li>Filling in the written-amount line on a paper check.</li>
+        <li>Writing totals in words on invoices and receipts.</li>
+        <li>Completing tax forms, deeds, and contracts that require spelled-out amounts.</li>
+        </ul>
+      </section>
+
+      <section class="card market-card" aria-label="Related tools">
+        <h2>Related tools</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="../spreadsheet-invoice-generator/index.html">Spreadsheet Invoice Generator</a>
+          <a class="uc-link" href="../percentage-calculator/index.html">Percentage Calculator</a>
+          <a class="uc-link" href="../fiat-currency-converter/index.html">Fiat Currency Converter</a>
+        </div>
+      </section>
+
+<section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>How do you write 1234.56 in words?</h3>
         <p>One Thousand Two Hundred Thirty-Four and 56/100. The integer part becomes words, and the decimal part is expressed as a fraction over 100. For currency, it would read 'One Thousand Two Hundred Thirty-Four Dollars and Fifty-Six Cents'.</p>
@@ -196,7 +227,11 @@
         <p>The converter handles numbers up to the trillions — any integer below 1,000,000,000,000,000 (one quadrillion). Beyond that, floating-point precision makes word conversion unreliable, so the tool stops and asks for a smaller number.</p>
         <h3>How are decimals written in words?</h3>
         <p>Decimals are written as 'and X/100' where X is the two-digit fractional part. So 0.75 becomes 'and 75/100', and 42.05 becomes 'Forty-Two and 05/100'. For currency amounts, the fraction becomes cents instead.</p>
-      </section>
+              <h3>How do I write cents in words?</h3>
+        <p>Enter the amount with two decimal places (for example 125.75) and the converter renders it as 'one hundred twenty-five dollars and seventy-five cents', or in plain numeric-words form if you prefer no currency label.</p>
+        <h3>Does it support numbers above one million?</h3>
+        <p>Yes. The converter handles arbitrarily large integers — millions, billions, trillions, and beyond — grouping digits correctly into thousand, million, billion, and trillion places without losing precision.</p>
+</section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->
       <div style="display: flex; justify-content: center; margin: 30px 0;">

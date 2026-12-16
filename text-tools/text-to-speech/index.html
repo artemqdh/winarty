@@ -56,7 +56,7 @@
         "name": "Is text-to-speech good for accessibility?",
         "acceptedAnswer": { "@type": "Answer", "text": "Yes — TTS is a core accessibility tool for people with visual impairments, dyslexia, or reading difficulties. It's also useful for proofing documents by ear, language learning, and multitasking while commuting or exercising." }
       }
-    ]
+    ,{"@type":"Question","name":"Do the voices work offline?","acceptedAnswer":{"@type":"Answer","text":"It depends on your browser. Chrome on desktop downloads voices on demand and can cache them for offline use, while Safari and Firefox rely on voices provided by the operating system — so offline support varies by platform."}},{"@type":"Question","name":"Which browsers support Web Speech API?","acceptedAnswer":{"@type":"Answer","text":"The speechSynthesis API is supported in all major browsers — Chrome, Edge, Safari, and Firefox — though the available voices differ. Chrome and Edge offer the widest selection; Safari uses macOS/iOS system voices."}}]
   }
   </script>
 <script type="application/ld+json">
@@ -136,6 +136,7 @@
       </nav>
 <h1 class="page-title">Text to Speech Reader</h1>
       <p class="page-subtitle">Paste any text and listen — choose a voice, adjust speed and pitch. Powered by your browser's built-in speech engine.</p>
+      <p class="page-subtitle">This tool reads any pasted text aloud using your browser's built-in Web Speech API — no audio files, no cloud calls, and no account required. Because synthesis happens locally on your device, it's private enough for drafts, confidential documents, and sensitive notes, and it's a handy accessibility and language-learning aid.</p>
 
       <!-- ===== Tool ===== -->
       <section class="card tool-card" aria-label="Text to speech reader">
@@ -179,7 +180,37 @@
       </section>
 
       <!-- ===== FAQ ===== -->
-      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+      
+      <section class="card market-card" aria-label="How to use this tool">
+        <h2>How to use this tool</h2>
+        <ol>
+        <li>1. Paste or type the text you want to hear into the input area.</li>
+        <li>2. Pick a voice from the dropdown — options depend on your browser and operating system.</li>
+        <li>3. Adjust the rate (speed) and pitch sliders to taste.</li>
+        <li>4. Press Play and listen; use Pause/Stop to control playback.</li>
+        <li>5. Copy the text elsewhere or edit it and press Play again to hear the new version.</li>
+        </ol>
+      </section>
+
+      <section class="card market-card" aria-label="Common use cases">
+        <h2>Common use cases</h2>
+        <ul>
+        <li>Proofreading articles by ear — mistakes are easier to hear than see.</li>
+        <li>Practicing pronunciation and listening comprehension for language learners.</li>
+        <li>Turning long documents or web articles into audio for commutes.</li>
+        </ul>
+      </section>
+
+      <section class="card market-card" aria-label="Related tools">
+        <h2>Related tools</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="../word-counter/index.html">Word Counter</a>
+          <a class="uc-link" href="../text-cleaner/index.html">Text Cleaner</a>
+          <a class="uc-link" href="../grammar-tester/index.html">Grammar Tester</a>
+        </div>
+      </section>
+
+<section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>Does text-to-speech work offline?</h3>
         <p>Yes — this tool uses your browser's built-in speech synthesis, which runs entirely on your device. No audio is sent to any server, so it works offline as long as your browser has voices installed.</p>
@@ -187,7 +218,11 @@
         <p>Available voices depend on your operating system and browser — Windows, macOS, Android, and iOS each ship different voices, and browsers like Chrome add their own cloud voices. The dropdown shows everything your device supports.</p>
         <h3>Is text-to-speech good for accessibility?</h3>
         <p>Yes — TTS is a core accessibility tool for people with visual impairments, dyslexia, or reading difficulties. It's also useful for proofing documents by ear, language learning, and multitasking while commuting or exercising.</p>
-      </section>
+              <h3>Do the voices work offline?</h3>
+        <p>It depends on your browser. Chrome on desktop downloads voices on demand and can cache them for offline use, while Safari and Firefox rely on voices provided by the operating system — so offline support varies by platform.</p>
+        <h3>Which browsers support Web Speech API?</h3>
+        <p>The speechSynthesis API is supported in all major browsers — Chrome, Edge, Safari, and Firefox — though the available voices differ. Chrome and Edge offer the widest selection; Safari uses macOS/iOS system voices.</p>
+</section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->
       <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">

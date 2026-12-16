@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">470Ω Resistor Color Code Calculator</h1>
       <p class="page-subtitle">470Ω bands: Yellow, Violet, Brown, Gold. Switch to 5-band for the precision version.</p>
+      <p class="page-subtitle">A 470-ohm resistor carries four color bands — Yellow, Violet, Brown, and a tolerance band like Gold — encoding its resistance value without any printed numbers. This page shows the exact band sequence and explains where this specific value shows up in everyday electronics.</p>
 
       <section class="card tool-card" aria-label="470Ω resistor color code calculator">
 
@@ -181,7 +182,20 @@
         <p>When precision matters — say in a voltage divider or analog sensor circuit — the 5-band version (Yellow, Violet, Black, Black, Brown) gives you three significant digits at ±1% tolerance. The temp coefficient band on 6-band parts adds stability data for precision references. Always check the band spacing: the tolerance band is usually slightly wider-separated from the others.</p>
       </section>
 
-      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+      
+      <section class="card market-card" aria-label="Why this conversion matters">
+        <h2>A concrete example</h2>
+        <p>A concrete case: yellow-violet-brown-gold decodes as 4-7-1 with a multiplier of 10, giving 470 ohms at 5% tolerance. In an LED circuit running on 5V, a 470Ω resistor limits current to roughly 10mA — a safe, standard choice for indicator LEDs and panel lights.</p>
+        <h2>Why this specific conversion matters</h2>
+        <p>Why this specific value matters: 470 ohms is one of the E24 series' most-used values in prototyping because it hits a sweet spot for LED current limiting on 5V and 9V supplies, pull-up resistors on slow digital lines, and biasing in simple transistor circuits. It's common enough that through-hole kits practically guarantee you have a strip of them, and the yellow-violet-brown pattern becomes recognizable with practice.</p>
+        <h2>Related conversions</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="../1k-resistor-color-code/index.html">1k Resistor Color Code</a>
+          <a class="uc-link" href="../4.7k-resistor-color-code/index.html">4.7k Resistor Color Code</a>
+        </div>
+      </section>
+
+<section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>What color bands make a 470Ω resistor?</h3>
         <p>A standard 4-band 470Ω uses Yellow, Violet, Brown, Gold. The 5-band precision version uses Yellow, Violet, Black, Black, Brown.</p>

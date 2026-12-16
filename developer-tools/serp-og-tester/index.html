@@ -56,7 +56,7 @@
         "name": "Why does my title get truncated in search results?",
         "acceptedAnswer": { "@type": "Answer", "text": "Google typically displays titles up to about 600 pixels wide (roughly 50–60 characters). Longer titles get cut with an ellipsis, so front-loading your most important keywords and keeping titles concise improves visibility and clicks." }
       }
-    ]
+    ,{"@type":"Question","name":"What's the ideal title length for Google?","acceptedAnswer":{"@type":"Answer","text":"Google typically displays about 50–60 characters (roughly 580 pixels) of a title before truncating with an ellipsis. Front-load your primary keyword and hook within the first 50 characters so the important part always survives."}},{"@type":"Question","name":"Does Google rewrite titles?","acceptedAnswer":{"@type":"Answer","text":"Yes — Google frequently rewrites titles it considers unhelpful, often pulling text from the page's H1, headings, or anchor text. You can't force your exact title to display, which is why your H1 and opening content should reinforce the same message."}}]
   }
   </script>
 <script type="application/ld+json">
@@ -136,6 +136,7 @@
       </nav>
 <h1 class="page-title">SERP &amp; Open Graph Preview Tool</h1>
       <p class="page-subtitle">See exactly how your page looks on Google Search and social media — before you publish.</p>
+      <p class="page-subtitle">Your page's title, meta description, and Open Graph image decide whether someone clicks your link on Google or in a social feed — before they ever reach your site. This tester renders those previews exactly as they appear in search results and social cards, so you can fix weak titles and missing OG images before publishing instead of after.</p>
 
       <!-- ===== Tester ===== -->
       <section class="card tool-card tester-layout" aria-label="SERP and OG meta preview tool">
@@ -203,7 +204,37 @@
       </section>
 
       <!-- ===== FAQ ===== -->
-      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+      
+      <section class="card market-card" aria-label="How to use this tool">
+        <h2>How to use this tool</h2>
+        <ol>
+        <li>1. Paste your page URL or enter your title, meta description, and OG image URL manually.</li>
+        <li>2. Check the Google SERP preview for how your title and snippet will be truncated.</li>
+        <li>3. Check the social card previews (Facebook, Twitter/X, LinkedIn-style) for image and text rendering.</li>
+        <li>4. Note any warnings about missing or oversized images.</li>
+        <li>5. Adjust your title, description, or OG tags and re-test until the preview looks right.</li>
+        </ol>
+      </section>
+
+      <section class="card market-card" aria-label="Common use cases">
+        <h2>Common use cases</h2>
+        <ul>
+        <li>Writing meta descriptions that won't get cut off mid-sentence on mobile.</li>
+        <li>Previewing how a blog post will look when shared on social media.</li>
+        <li>A/B testing title variants to improve click-through rate before committing.</li>
+        </ul>
+      </section>
+
+      <section class="card market-card" aria-label="Related tools">
+        <h2>Related tools</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="../url-encoder-decoder/index.html">URL Encoder & Decoder</a>
+          <a class="uc-link" href="../json-formatter/index.html">JSON Formatter</a>
+          <a class="uc-link" href="../base64-encoder/index.html">Base64 Encoder</a>
+        </div>
+      </section>
+
+<section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>What is a SERP preview?</h3>
         <p>A SERP preview shows how your page will appear in Google search results — the blue title link, the grey URL breadcrumb, and the description snippet. Titles around 50–60 characters and descriptions around 150–160 characters display without being cut off.</p>
@@ -211,7 +242,11 @@
         <p>Open Graph tags are meta tags (og:title, og:description, og:image) that control how your link looks when shared on Facebook, LinkedIn, Slack, Discord, and other platforms. They don't affect Google rankings but dramatically affect click-through rates on social media.</p>
         <h3>Why does my title get truncated in search results?</h3>
         <p>Google typically displays titles up to about 600 pixels wide (roughly 50–60 characters). Longer titles get cut with an ellipsis, so front-loading your most important keywords and keeping titles concise improves visibility and clicks.</p>
-      </section>
+              <h3>What's the ideal title length for Google?</h3>
+        <p>Google typically displays about 50–60 characters (roughly 580 pixels) of a title before truncating with an ellipsis. Front-load your primary keyword and hook within the first 50 characters so the important part always survives.</p>
+        <h3>Does Google rewrite titles?</h3>
+        <p>Yes — Google frequently rewrites titles it considers unhelpful, often pulling text from the page's H1, headings, or anchor text. You can't force your exact title to display, which is why your H1 and opening content should reinforce the same message.</p>
+</section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->
       <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">

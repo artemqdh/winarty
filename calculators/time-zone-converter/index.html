@@ -56,7 +56,7 @@
         "name": "Is my data sent to a server?",
         "acceptedAnswer": { "@type": "Answer", "text": "No. Everything runs locally in your browser. The date you enter never leaves your device, so it's safe to use for confidential schedules, travel itineraries, and business planning." }
       }
-    ]
+    ,{"@type":"Question","name":"Does this handle Daylight Saving Time automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes. Conversions are computed with real IANA time zone data through the browser's Intl API, so the tool automatically applies daylight saving rules for the specific date you pick — a July date and a January date can produce different offsets for the same zone pair."}},{"@type":"Question","name":"Can I convert times in the past or future?","acceptedAnswer":{"@type":"Answer","text":"Yes. The date-time picker accepts any date, so you can check historical offsets (useful for interpreting old logs or messages) or plan meetings years ahead. The result always reflects the daylight saving rules in effect on that exact date."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -139,6 +139,7 @@
 
       <h1 class="page-title">Time Zone Converter</h1>
       <p class="page-subtitle">Convert any date and time between world time zones — instantly and privately.</p>
+      <p class="page-subtitle">This tool converts any date and time between two world time zones instantly, using your browser's built-in Intl API — the same IANA time zone database your operating system uses, so daylight saving rules are always correct. It's built for anyone who schedules across borders: remote workers booking calls with overseas teammates, travelers checking arrival times, or freelancers invoicing clients in other countries.</p>
 
       <!-- ===== Converter ===== -->
       <section class="card tool-card" aria-label="Time zone converter">
@@ -200,7 +201,37 @@
       </section>
 
       <!-- ===== FAQ ===== -->
-      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+      
+      <section class="card market-card" aria-label="How to use this tool">
+        <h2>How to use this tool</h2>
+        <ol>
+        <li>1. Pick the date and time you want to convert using the date-time picker.</li>
+        <li>2. Choose the 'From' time zone — the zone the time is currently expressed in.</li>
+        <li>3. Choose the 'To' time zone — the zone you want the result in.</li>
+        <li>4. Press Convert Time and read the result, including the date when the conversion crosses midnight.</li>
+        <li>5. Use the Swap Zones button to flip the direction and check the reverse conversion.</li>
+        </ol>
+      </section>
+
+      <section class="card market-card" aria-label="Common use cases">
+        <h2>Common use cases</h2>
+        <ul>
+        <li>Scheduling an international video call without guessing the offset.</li>
+        <li>Planning a flight itinerary across multiple time zones.</li>
+        <li>Syncing deadlines for a distributed team in three continents.</li>
+        </ul>
+      </section>
+
+      <section class="card market-card" aria-label="Related tools">
+        <h2>Related tools</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="../days-between-dates/index.html">Days Between Dates Calculator</a>
+          <a class="uc-link" href="../age-calculator/index.html">Age Calculator</a>
+          <a class="uc-link" href="../percentage-calculator/index.html">Percentage Calculator</a>
+        </div>
+      </section>
+
+<section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>How do I convert between time zones?</h3>
         <p>Pick your date and time, choose the 'From' and 'To' time zones, and press Convert Time. The tool uses the browser's built-in Intl.DateTimeFormat engine — the same data your operating system uses — so daylight saving rules are handled automatically.</p>
@@ -208,7 +239,11 @@
         <p>Yes. Because conversions are computed with real IANA time zone data through the Intl API, the tool automatically accounts for daylight saving transitions — a date in July and the same date in January can produce different offsets.</p>
         <h3>Is my data sent to a server?</h3>
         <p>No. Everything runs locally in your browser. The date you enter never leaves your device, so it's safe to use for confidential schedules, travel itineraries, and business planning.</p>
-      </section>
+              <h3>Does this handle Daylight Saving Time automatically?</h3>
+        <p>Yes. Conversions are computed with real IANA time zone data through the browser's Intl API, so the tool automatically applies daylight saving rules for the specific date you pick — a July date and a January date can produce different offsets for the same zone pair.</p>
+        <h3>Can I convert times in the past or future?</h3>
+        <p>Yes. The date-time picker accepts any date, so you can check historical offsets (useful for interpreting old logs or messages) or plan meetings years ahead. The result always reflects the daylight saving rules in effect on that exact date.</p>
+</section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->
       <div style="display: flex; justify-content: center; margin: 30px 0;">

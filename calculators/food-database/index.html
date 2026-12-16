@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Database & Macro Finder - High Protein, High Carb Foods | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Searchable food database with calories, protein, fat, carbs and fiber per 100g. Filter for high-protein, high-carb, low-calorie foods instantly. 100% free and private." />
+  <link rel="canonical" href="https://winarty.com/calculators/food-database/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Food Database & Macro Finder",
+    "url": "https://winarty.com/calculators/food-database/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Searchable food database with calories, protein, fat, carbs and fiber per 100g. Filter for high-protein, high-carb, low-calorie foods instantly. 100% free and private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Are these values exact?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No — they’re approximate averages per 100g based on USDA FoodData Central data. Actual values vary by brand, preparation method, and portion size. Always check product packaging for precise numbers, especially for packaged foods." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I use this for cutting or bulking?",
+        "acceptedAnswer": { "@type": "Answer", "text": "For cutting, filter High Protein + Low Calorie to find filling, lean options. For bulking, High Carb + High Fat surfaces calorie-dense foods. Pair the results with the Calorie & Macro Calculator to know your daily targets first." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why are values shown per 100g?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Per-100g is the universal nutrition labeling standard, so it makes comparisons fair across foods with wildly different serving sizes. Each row also shows a typical household serving for context." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Food Database", "item": "https://winarty.com/calculators/food-database/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Food Database</small>
+        </span>
+      </a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../../developer-tools/index.html">Developer Tools</a>
+            <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+            <a href="../../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../../text-tools/index.html">Text &amp; Writing Tools</a>
+            <a href="../../calculators/index.html">Calculators</a>
+            <a href="../../design-tools/index.html">Design Tools</a>
+            <a href="../../productivity/index.html">Productivity</a>
+            <a href="../../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-901" aria-label="Categories">
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../../text-tools/index.html">Text &amp; Writing Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../design-tools/index.html">Design Tools</a>
+        <a href="../../productivity/index.html">Productivity</a>
+        <a href="../../games/index.html">Games</a>
+      </nav>
+    </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-901');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <span class="current">Food Database</span>
+      </nav>
+
+      <h1 class="page-title">Food Database & Macro Finder</h1>
+      <p class="page-subtitle">Search 120+ foods by name or filter by macros — protein, carbs, fat, fiber and calories per 100g.</p>
+
+      <!-- ===== Targets banner (shown when arriving from macro calculator) ===== -->
+      <div id="fd-banner" class="fd-banner" hidden>
+        <span id="fd-banner-text"></span>
+        <a class="fd-banner-link" href="../calorie-macro-calculator/index.html">Recalculate macros &rarr;</a>
+      </div>
+
+      <!-- ===== Search & filters ===== -->
+      <section class="card tool-card" aria-label="Food search and filters">
+        <div class="tz-grid">
+          <div>
+            <label class="result-label" for="fd-search">Search foods</label>
+            <input id="fd-search" class="text-input" type="search" placeholder="e.g. chicken, rice, almond..." />
+          </div>
+          <div>
+            <label class="result-label" for="fd-category">Category</label>
+            <select id="fd-category" class="text-input" aria-label="Food category">
+              <option value="" selected>All categories</option>
+              <option>Protein</option>
+              <option>Grains &amp; Carbs</option>
+              <option>Vegetables</option>
+              <option>Fruits</option>
+              <option>Dairy</option>
+              <option>Nuts &amp; Seeds</option>
+              <option>Fats &amp; Oils</option>
+              <option>Legumes</option>
+              <option>Snacks</option>
+              <option>Beverages</option>
+            </select>
+          </div>
+          <div>
+            <label class="result-label" for="fd-sort">Sort by</label>
+            <select id="fd-sort" class="text-input" aria-label="Sort order">
+              <option value="protein" selected>Highest Protein</option>
+              <option value="carbs">Highest Carb</option>
+              <option value="fat">Highest Fat</option>
+              <option value="fiber">Highest Fiber</option>
+              <option value="calLow">Lowest Calories</option>
+              <option value="calHigh">Highest Calories</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="fd-chips" id="fd-chips">
+          <button type="button" class="fd-chip" data-filter="highProtein">High Protein</button>
+          <button type="button" class="fd-chip" data-filter="highCarb">High Carb</button>
+          <button type="button" class="fd-chip" data-filter="highFat">High Fat</button>
+          <button type="button" class="fd-chip" data-filter="lowCal">Low Calorie</button>
+          <button type="button" class="fd-chip" data-filter="highFiber">High Fiber</button>
+          <button type="button" class="fd-chip" data-filter="lowCarb">Low Carb</button>
+        </div>
+
+        <p class="st-rate-note" id="fd-count"></p>
+        <p class="st-rate-note"><a href="../calorie-macro-calculator/index.html">Calculate your daily macros &rarr;</a></p>
+      </section>
+
+      <!-- ===== Results table ===== -->
+      <section class="card market-card" aria-label="Food database results">
+        <h2>Foods <span class="fd-per100">(values per 100g)</span></h2>
+        <div class="fd-table-wrap">
+          <table class="fd-table">
+            <thead>
+              <tr>
+                <th>Food</th>
+                <th>Category</th>
+                <th>Kcal</th>
+                <th>Protein (g)</th>
+                <th>Fat (g)</th>
+                <th>Carbs (g)</th>
+                <th>Fiber (g)</th>
+                <th>Serving</th>
+              </tr>
+            </thead>
+            <tbody id="fd-body"></tbody>
+          </table>
+        </div>
+        <p class="st-rate-note">Values are approximate per 100g from USDA data. Always check packaging for exact nutrition.</p>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="How to use the food database">
+        <h2>Build your plate around your macros</h2>
+        <p>This database lists 120+ common foods with calories, protein, fat, carbs and fiber per 100 grams — the standard unit nutrition labels use. Use the filter chips to narrow instantly: cutting? Hit Low Calorie and High Protein. Bulking? High Carb and High Fat surface calorie-dense options. The search box handles anything by name, and the category dropdown groups foods the way grocery stores do.</p>
+        <p>Arrive from the <a href="../calorie-macro-calculator/index.html">Calorie &amp; Macro Calculator</a> and your daily targets travel with you — the banner shows your protein, carb and fat goals and pre-sorts the list toward whichever macro dominates your plan. Everything runs locally: no accounts, no tracking, no data leaving your browser.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>Are these values exact?</h3>
+        <p>No — they're approximate averages per 100g based on USDA FoodData Central data. Actual values vary by brand, preparation method, and portion size. Always check product packaging for precise numbers, especially for packaged foods.</p>
+        <h3>How do I use this for cutting or bulking?</h3>
+        <p>For cutting, filter High Protein + Low Calorie to find filling, lean options. For bulking, High Carb + High Fat surfaces calorie-dense foods. Pair the results with the Calorie &amp; Macro Calculator to know your daily targets first.</p>
+        <h3>Why are values shown per 100g?</h3>
+        <p>Per-100g is the universal nutrition labeling standard, so it makes comparisons fair across foods with wildly different serving sizes. Each row also shows a typical household serving for context.</p>
+      </section>
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../calorie-macro-calculator/index.html">Calorie & Macro Calculator</a></li>
+      <li><a href="../bmi-calculator/index.html">BMI Calculator</a></li>
+      <li><a href="../percentage-calculator/index.html">Percentage Calculator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./foods.js"></script>
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

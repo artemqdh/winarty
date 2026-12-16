@@ -56,7 +56,7 @@
         "name": "What is ASCII and how does it relate to hex?",
         "acceptedAnswer": { "@type": "Answer", "text": "ASCII assigns every character a numeric code. 'A' is 65 in decimal or 0x41 in hex. Converting text to ASCII reveals the raw byte values computers use to store it, which is handy for debugging, encoding work, and understanding how data is represented." }
       }
-    ]
+    ,{"@type":"Question","name":"Can it convert negative numbers?","acceptedAnswer":{"@type":"Answer","text":"For the positional bases (binary, octal, decimal, hexadecimal) the converter works on the numeric value, so negative decimals convert with a leading minus sign. ASCII text is a character encoding rather than a positional base, so it handles printable characters and digits rather than signed arithmetic."}},{"@type":"Question","name":"Is 'ASCII text' a base?","acceptedAnswer":{"@type":"Answer","text":"Strictly speaking, no — ASCII is a character encoding that maps characters to 7-bit numbers, which is why it appears alongside the positional bases here. Treat it as a convenience: type text to see its ASCII codes, or enter ASCII codes to recover the text."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -139,6 +139,7 @@
 
       <h1 class="page-title">Number Base Converter</h1>
       <p class="page-subtitle">Convert between binary, octal, decimal, hexadecimal and ASCII — with the full conversion steps.</p>
+      <p class="page-subtitle">This converter translates values between binary, octal, decimal, hexadecimal, and ASCII text — and shows the full step-by-step conversion so you can verify the math yourself. It's aimed at developers and students debugging low-level code: reading memory addresses, decoding subnet masks, checking color codes, or following assembly-level logic.</p>
 
       <!-- ===== Converter ===== -->
       <section class="card tool-card" aria-label="Number base converter">
@@ -196,7 +197,37 @@
       </section>
 
       <!-- ===== FAQ ===== -->
-      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+      
+      <section class="card market-card" aria-label="How to use this tool">
+        <h2>How to use this tool</h2>
+        <ol>
+        <li>1. Enter the value in any of the five fields — binary, octal, decimal, hexadecimal, or ASCII text.</li>
+        <li>2. The other fields update automatically, or press Convert to recompute all representations.</li>
+        <li>3. Check the step-by-step breakdown below the result to see exactly how the conversion was performed.</li>
+        <li>4. Use the copy button next to a field to grab the representation you need.</li>
+        <li>5. Switch input fields to convert in the opposite direction — for example, paste a hex color and read its decimal channel values.</li>
+        </ol>
+      </section>
+
+      <section class="card market-card" aria-label="Common use cases">
+        <h2>Common use cases</h2>
+        <ul>
+        <li>Decoding memory addresses and pointer values in hex during debugging.</li>
+        <li>Converting subnet masks and IP octets between decimal and binary.</li>
+        <li>Checking RGB color channel values expressed in hex or decimal.</li>
+        </ul>
+      </section>
+
+      <section class="card market-card" aria-label="Related tools">
+        <h2>Related tools</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="../base64-encoder/index.html">Base64 Encoder</a>
+          <a class="uc-link" href="../hash-generator/index.html">Hash Generator</a>
+          <a class="uc-link" href="../json-formatter/index.html">JSON Formatter</a>
+        </div>
+      </section>
+
+<section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>What is a number base?</h3>
         <p>A number base is the number of distinct digits a numeral system uses. Decimal uses base 10 (0-9), hexadecimal uses base 16 (0-9, A-F), octal uses base 8 (0-7) and binary uses base 2 (0 and 1). Computers work natively in binary because digital circuits have two stable states: on and off.</p>
@@ -204,7 +235,11 @@
         <p>Multiply each hex digit by its place value (powers of 16) and add them together. For example, 0x1A = 1 x 16 + 10 x 1 = 26 in decimal. This converter does that math for you and shows the intermediate decimal step.</p>
         <h3>What is ASCII and how does it relate to hex?</h3>
         <p>ASCII assigns every character a numeric code. 'A' is 65 in decimal or 0x41 in hex. Converting text to ASCII reveals the raw byte values computers use to store it, which is handy for debugging, encoding work, and understanding how data is represented.</p>
-      </section>
+              <h3>Can it convert negative numbers?</h3>
+        <p>For the positional bases (binary, octal, decimal, hexadecimal) the converter works on the numeric value, so negative decimals convert with a leading minus sign. ASCII text is a character encoding rather than a positional base, so it handles printable characters and digits rather than signed arithmetic.</p>
+        <h3>Is 'ASCII text' a base?</h3>
+        <p>Strictly speaking, no — ASCII is a character encoding that maps characters to 7-bit numbers, which is why it appears alongside the positional bases here. Treat it as a convenience: type text to see its ASCII codes, or enter ASCII codes to recover the text.</p>
+</section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->
       <div style="display: flex; justify-content: center; margin: 30px 0;">

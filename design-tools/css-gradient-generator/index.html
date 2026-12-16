@@ -56,7 +56,7 @@
         "name": "Can I add more than two colors?",
         "acceptedAnswer": { "@type": "Answer", "text": "Yes — click 'Add Color Stop' to insert additional colors at any position between 0% and 100%. Each stop blends into its neighbors, which is how you create multi-color gradients like sunset or neon effects." }
       }
-    ]
+    ,{"@type":"Question","name":"Can I use gradients in dark mode?","acceptedAnswer":{"@type":"Answer","text":"Yes — because gradients are just CSS, they respond to media queries and CSS variables like any other property. You can define different gradient stops for light and dark themes, or drive them from custom properties so one gradient adapts automatically."}},{"@type":"Question","name":"Do CSS gradients work in all browsers?","acceptedAnswer":{"@type":"Answer","text":"Modern gradient syntax (the space-separated color-stop form) works in all current browsers. Very old browsers may need the legacy comma-separated syntax or a solid-color fallback — the generator can emit a fallback declaration if you need maximum compatibility."}}]
   }
   </script>
 <script type="application/ld+json">
@@ -136,6 +136,7 @@
       </nav>
 <h1 class="page-title">CSS Gradient Generator</h1>
       <p class="page-subtitle">Design linear and radial gradients visually — copy production-ready CSS instantly.</p>
+      <p class="page-subtitle">CSS gradients let you blend two or more colors smoothly across an element — from simple linear fades to complex radial and multi-stop designs — without a single image file. This visual builder generates the exact production-ready CSS for modern syntax, so designers can prototype a hero background or button shine and hand developers copy-paste code.</p>
 
       <!-- ===== Tool ===== -->
       <section class="card tool-card" aria-label="CSS gradient generator">
@@ -182,7 +183,37 @@
       </section>
 
       <!-- ===== FAQ ===== -->
-      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+      
+      <section class="card market-card" aria-label="How to use this tool">
+        <h2>How to use this tool</h2>
+        <ol>
+        <li>1. Choose linear or radial as the gradient type.</li>
+        <li>2. Add color stops — pick colors and drag their positions along the gradient line.</li>
+        <li>3. Adjust the angle for linear gradients or the size/position for radial ones.</li>
+        <li>4. Preview the gradient live on the sample element.</li>
+        <li>5. Copy the generated CSS — including vendor-friendly fallbacks — into your stylesheet.</li>
+        </ol>
+      </section>
+
+      <section class="card market-card" aria-label="Common use cases">
+        <h2>Common use cases</h2>
+        <ul>
+        <li>Designing hero-section and card-header backgrounds without image assets.</li>
+        <li>Creating subtle button highlights and hover states with color transitions.</li>
+        <li>Prototyping glassmorphism and overlay effects that fade into transparency.</li>
+        </ul>
+      </section>
+
+      <section class="card market-card" aria-label="Related tools">
+        <h2>Related tools</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="../color-format-converter/index.html">Color Format Converter</a>
+          <a class="uc-link" href="../css-clip-path/index.html">CSS Clip-Path Generator</a>
+          <a class="uc-link" href="../css-mask-generator/index.html">CSS Mask Generator</a>
+        </div>
+      </section>
+
+<section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>What is a CSS gradient?</h3>
         <p>A CSS gradient is a smooth transition between two or more colors, rendered by the browser as a background image — no image file needed. The two main types are linear-gradient (colors blend along a line at a set angle) and radial-gradient (colors blend outward from a center point).</p>
@@ -190,7 +221,11 @@
         <p>Copy the code and paste it into any CSS rule — for example, inside a .hero { } block or a style="..." attribute. The output includes the full background: declaration, so it works anywhere a normal background would.</p>
         <h3>Can I add more than two colors?</h3>
         <p>Yes — click 'Add Color Stop' to insert additional colors at any position between 0% and 100%. Each stop blends into its neighbors, which is how you create multi-color gradients like sunset or neon effects.</p>
-      </section>
+              <h3>Can I use gradients in dark mode?</h3>
+        <p>Yes — because gradients are just CSS, they respond to media queries and CSS variables like any other property. You can define different gradient stops for light and dark themes, or drive them from custom properties so one gradient adapts automatically.</p>
+        <h3>Do CSS gradients work in all browsers?</h3>
+        <p>Modern gradient syntax (the space-separated color-stop form) works in all current browsers. Very old browsers may need the legacy comma-separated syntax or a solid-color fallback — the generator can emit a fallback declaration if you need maximum compatibility.</p>
+</section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->
       <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">

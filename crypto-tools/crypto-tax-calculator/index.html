@@ -56,7 +56,7 @@
         "name": "Is crypto taxed as capital gains everywhere?",
         "acceptedAnswer": { "@type": "Answer", "text": "No — tax treatment varies widely by country and sometimes by how long you held the asset. Some jurisdictions treat short-term and long-term gains differently. Always check your local rules or consult a tax professional." }
       }
-    ]
+    ,{"@type":"Question","name":"Do I pay tax on unrealized gains?","acceptedAnswer":{"@type":"Answer","text":"Generally no — tax is triggered when you dispose of crypto by selling, trading, or spending it. An unrealized gain on coins you still hold is not taxable in most jurisdictions, though it becomes taxable the moment you sell."}},{"@type":"Question","name":"How do I track cost basis across multiple purchases?","acceptedAnswer":{"@type":"Answer","text":"Each purchase lot has its own cost basis. Most tax frameworks let you choose an accounting method — FIFO, LIFO, or specific identification — and crypto tax software can apply it automatically across dozens or hundreds of transactions."}}]
   }
   </script>
 <script type="application/ld+json">
@@ -136,6 +136,7 @@
       </nav>
 <h1 class="page-title">Crypto Tax &amp; Capital Gains Calculator</h1>
       <p class="page-subtitle">Estimate your capital gains tax on a crypto sale — fees included.</p>
+      <p class="page-subtitle">In most jurisdictions crypto is treated as property, not currency — every sale, trade, or spend is a taxable event measured against your cost basis. This calculator estimates the capital gains tax on a disposal by taking purchase price, sale price, fees, and holding period into account, so you can see the rough liability before filing season.</p>
 
       <!-- ===== Calculator ===== -->
       <section class="card tool-card" aria-label="Crypto tax and capital gains calculator">
@@ -199,7 +200,37 @@
       </section>
 
       <!-- ===== FAQ ===== -->
-      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+      
+      <section class="card market-card" aria-label="How to use this tool">
+        <h2>How to use this tool</h2>
+        <ol>
+        <li>1. Enter the amount of crypto you bought and the price per unit at purchase (your cost basis).</li>
+        <li>2. Enter the amount sold and the price per unit at sale, plus any trading fees on both sides.</li>
+        <li>3. Select your holding period — short-term (under one year) or long-term (over one year) — since rates usually differ.</li>
+        <li>4. Pick your tax bracket or jurisdiction preset if the tool offers one.</li>
+        <li>5. Read the estimated gain or loss and the tax owed, then record the figures for your tax software.</li>
+        </ol>
+      </section>
+
+      <section class="card market-card" aria-label="Common use cases">
+        <h2>Common use cases</h2>
+        <ul>
+        <li>Estimating tax owed before selling a large position near year-end.</li>
+        <li>Checking whether harvesting losses on one coin can offset gains on another.</li>
+        <li>Recording per-trade figures to hand to a crypto tax tool or accountant.</li>
+        </ul>
+      </section>
+
+      <section class="card market-card" aria-label="Related tools">
+        <h2>Related tools</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="../crypto-profit-calculator/index.html">Crypto Profit Calculator</a>
+          <a class="uc-link" href="../crypto-dca-calculator/index.html">Crypto DCA Calculator</a>
+          <a class="uc-link" href="../crypto-converter/index.html">Crypto Converter</a>
+        </div>
+      </section>
+
+<section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>How do I calculate crypto capital gains?</h3>
         <p>Subtract your total cost basis (what you paid, including buy fees) from your total sale proceeds (what you received, minus sell fees). The difference is your capital gain or loss. Multiply a positive gain by your local tax rate to estimate the tax owed.</p>
@@ -207,7 +238,11 @@
         <p>Yes. Buy fees increase your cost basis, which reduces your taxable gain, while sell fees reduce your proceeds. Including both gives you a more accurate picture of what you actually keep after selling.</p>
         <h3>Is crypto taxed as capital gains everywhere?</h3>
         <p>No — tax treatment varies widely by country and sometimes by how long you held the asset. Some jurisdictions treat short-term and long-term gains differently. Always check your local rules or consult a tax professional.</p>
-      </section>
+              <h3>Do I pay tax on unrealized gains?</h3>
+        <p>Generally no — tax is triggered when you dispose of crypto by selling, trading, or spending it. An unrealized gain on coins you still hold is not taxable in most jurisdictions, though it becomes taxable the moment you sell.</p>
+        <h3>How do I track cost basis across multiple purchases?</h3>
+        <p>Each purchase lot has its own cost basis. Most tax frameworks let you choose an accounting method — FIFO, LIFO, or specific identification — and crypto tax software can apply it automatically across dozens or hundreds of transactions.</p>
+</section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->
       <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">

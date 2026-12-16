@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Calorie & Macro Calculator - Daily Calories, Protein, Fat, Carbs | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Calculate your daily calories, BMR, and TDEE, plus protein, fat, and carb macros. Choose cut, maintain, or bulk. 100% free and private." />
+  <link rel="canonical" href="https://winarty.com/calculators/calorie-macro-calculator/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Calorie & Macro Calculator",
+    "url": "https://winarty.com/calculators/calorie-macro-calculator/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Calculate your daily calories, BMR, and TDEE, plus protein, fat, and carb macros. Choose cut, maintain, or bulk. 100% free and private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between BMR and TDEE?",
+        "acceptedAnswer": { "@type": "Answer", "text": "BMR is what you burn at rest — just staying alive. TDEE (Total Daily Energy Expenditure) multiplies BMR by your activity level, giving the real number of calories you burn in a normal day. Diet plans are built on TDEE, not BMR." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the Mifflin-St Jeor formula accurate?",
+        "acceptedAnswer": { "@type": "Answer", "text": "It’s the most validated BMR formula for most people — within roughly 10% of actual burn for the majority of adults. Very muscular or very lean individuals may need adjustments, which is why results are estimates, not prescriptions." }
+      },
+      {
+        "@type": "Question",
+        "name": "How much of a deficit should I use to cut?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A 500 kcal daily deficit is the standard recommendation — it produces roughly 0.5 kg (1 lb) of fat loss per week without crashing energy levels or muscle mass. Larger deficits risk muscle loss and metabolic slowdown." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Calorie & Macro Calculator", "item": "https://winarty.com/calculators/calorie-macro-calculator/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Calorie & Macro Calculator</small>
+        </span>
+      </a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../../developer-tools/index.html">Developer Tools</a>
+            <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+            <a href="../../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../../text-tools/index.html">Text &amp; Writing Tools</a>
+            <a href="../../calculators/index.html">Calculators</a>
+            <a href="../../design-tools/index.html">Design Tools</a>
+            <a href="../../productivity/index.html">Productivity</a>
+            <a href="../../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-903" aria-label="Categories">
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../../text-tools/index.html">Text &amp; Writing Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../design-tools/index.html">Design Tools</a>
+        <a href="../../productivity/index.html">Productivity</a>
+        <a href="../../games/index.html">Games</a>
+      </nav>
+    </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-903');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <span class="current">Calorie & Macro Calculator</span>
+      </nav>
+
+      <h1 class="page-title">Calorie & Macro Calculator</h1>
+      <p class="page-subtitle">Calculate BMR, TDEE, daily calories and macro split for cutting, maintaining or bulking.</p>
+
+      <!-- ===== Calculator ===== -->
+      <section class="card tool-card" aria-label="Calorie and macro calculator">
+
+        <div class="mode-tabs" role="tablist" aria-label="Units" style="margin-bottom:16px;">
+          <button type="button" class="mode-tab is-active" data-unit="metric" role="tab">Metric (cm / kg)</button>
+          <button type="button" class="mode-tab" data-unit="imperial" role="tab">Imperial (ft·in / lbs)</button>
+        </div>
+
+        <div class="tz-grid">
+          <div>
+            <label class="result-label" for="cm-age">Age</label>
+            <input id="cm-age" class="text-input" type="number" min="10" max="100" placeholder="e.g. 30" />
+          </div>
+          <div>
+            <label class="result-label" for="cm-gender">Gender</label>
+            <select id="cm-gender" class="text-input" aria-label="Gender">
+              <option value="male" selected>Male</option>
+              <option value="female">Female</option>
+            </select>
+          </div>
+          <div>
+            <label class="result-label" for="cm-height">Height (<span class="cm-unit-h">cm</span>)</label>
+            <input id="cm-height" class="text-input" type="number" step="any" min="0" placeholder="e.g. 180" />
+          </div>
+          <div>
+            <label class="result-label" for="cm-weight">Weight (<span class="cm-unit-w">kg</span>)</label>
+            <input id="cm-weight" class="text-input" type="number" step="any" min="0" placeholder="e.g. 80" />
+          </div>
+          <div>
+            <label class="result-label" for="cm-activity">Activity Level</label>
+            <select id="cm-activity" class="text-input" aria-label="Activity level">
+              <option value="1.2">Sedentary (little exercise)</option>
+              <option value="1.375">Light (1–3 days/week)</option>
+              <option value="1.55" selected>Moderate (3–5 days/week)</option>
+              <option value="1.725">Active (6–7 days/week)</option>
+              <option value="1.9">Very Active (physical job + training)</option>
+            </select>
+          </div>
+          <div>
+            <label class="result-label" for="cm-goal">Goal</label>
+            <select id="cm-goal" class="text-input" aria-label="Goal">
+              <option value="cut">Cut (−500 kcal)</option>
+              <option value="maintain" selected>Maintain</option>
+              <option value="bulk">Bulk (+300 kcal)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="cm-calc" class="btn btn-primary" type="button">Calculate</button>
+          <button id="cm-clear" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+        <div class="vr-output-grid" id="cm-results" hidden>
+          <div class="vr-card">
+            <div class="vr-card-label">BMR</div>
+            <div class="vr-card-value" id="cm-bmr">—</div>
+            <div class="vr-card-sub">Mifflin-St Jeor</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">TDEE</div>
+            <div class="vr-card-value" id="cm-tdee">—</div>
+            <div class="vr-card-sub">daily maintenance</div>
+          </div>
+          <div class="vr-card vr-card--accent">
+            <div class="vr-card-label">Target Calories</div>
+            <div class="vr-card-value" id="cm-target">—</div>
+            <div class="vr-card-sub" id="cm-target-sub">per day</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">Protein</div>
+            <div class="vr-card-value" id="cm-protein">—</div>
+            <div class="vr-card-sub" id="cm-protein-sub">grams</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">Fat</div>
+            <div class="vr-card-value" id="cm-fat">—</div>
+            <div class="vr-card-sub">grams</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">Carbs</div>
+            <div class="vr-card-value" id="cm-carbs">—</div>
+            <div class="vr-card-sub">grams</div>
+          </div>
+        </div>
+
+        <div class="cm-macros" id="cm-macros" hidden>
+          <div class="cm-macro-row"><span>Protein</span><div class="cm-macro-bar"><div class="cm-macro-fill cm-fill-p" id="cm-bar-p"></div></div><span id="cm-pct-p"></span></div>
+          <div class="cm-macro-row"><span>Fat</span><div class="cm-macro-bar"><div class="cm-macro-fill cm-fill-f" id="cm-bar-f"></div></div><span id="cm-pct-f"></span></div>
+          <div class="cm-macro-row"><span>Carbs</span><div class="cm-macro-bar"><div class="cm-macro-fill cm-fill-c" id="cm-bar-c"></div></div><span id="cm-pct-c"></span></div>
+        </div>
+
+        <div class="cm-foods-cta" id="cm-foods-cta" hidden>
+          <a id="cm-foods-link" class="btn btn-primary" href="../food-database/index.html">Find foods for your macros &rarr;</a>
+        </div>
+
+        <p class="tool-status" id="cm-status" role="status"></p>
+        <p class="st-rate-note">This calculator provides estimates for informational purposes. Consult a healthcare professional before changing your diet.</p>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About calorie and macro calculation">
+        <h2>How calorie and macro calculators work</h2>
+        <p>Your Basal Metabolic Rate (BMR) is the energy your body burns at complete rest — breathing, circulation, cell repair. The Mifflin-St Jeor equation used here is the current clinical standard, more accurate than older formulas like Harris-Benedict. Multiply BMR by an activity factor and you get TDEE: the calories you actually burn in a day.</p>
+        <p>From TDEE, your goal adjusts the target — a 500 kcal deficit for cutting, maintenance for staying the same, or a modest surplus for bulking. Macros then split those calories: protein for muscle preservation and satiety, fat for hormones, and carbs for energy. This calculator does all of it instantly with your exact stats.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is the difference between BMR and TDEE?</h3>
+        <p>BMR is what you burn at rest — just staying alive. TDEE (Total Daily Energy Expenditure) multiplies BMR by your activity level, giving the real number of calories you burn in a normal day. Diet plans are built on TDEE, not BMR.</p>
+        <h3>Is the Mifflin-St Jeor formula accurate?</h3>
+        <p>It's the most validated BMR formula for most people — within roughly 10% of actual burn for the majority of adults. Very muscular or very lean individuals may need adjustments, which is why results are estimates, not prescriptions.</p>
+        <h3>How much of a deficit should I use to cut?</h3>
+        <p>A 500 kcal daily deficit is the standard recommendation — it produces roughly 0.5 kg (1 lb) of fat loss per week without crashing energy levels or muscle mass. Larger deficits risk muscle loss and metabolic slowdown.</p>
+      </section>
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../bmi-calculator/index.html">BMI Calculator</a></li>
+      <li><a href="../percentage-calculator/index.html">Percentage Calculator</a></li>
+      <li><a href="../unit-converter/index.html">Unit Converter</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

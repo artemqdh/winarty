@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Debt Payoff Calculator - Snowball vs Avalanche | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Compare snowball vs avalanche debt payoff strategies. See total interest, months to debt-free, and payoff date instantly. 100% free and private." />
+  <link rel="canonical" href="https://winarty.com/calculators/debt-payoff-calculator/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Debt Payoff Calculator",
+    "url": "https://winarty.com/calculators/debt-payoff-calculator/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Compare snowball vs avalanche debt payoff strategies. See total interest, months to debt-free, and payoff date instantly. 100% free and private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the debt snowball method?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The snowball method pays minimums on all debts, then throws every spare dollar at the smallest balance. When that debt is gone, its payment rolls into the next smallest — like a snowball growing as it rolls downhill. It trades a little extra interest for fast, motivating wins." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the debt avalanche method?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The avalanche method does the same thing but targets the highest APR first instead of the smallest balance. It minimizes total interest paid and gets you debt-free fastest in pure math terms — the trade-off is that early progress can feel slower if your highest-rate debt is also your biggest." }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I pay extra on debt or invest instead?",
+        "acceptedAnswer": { "@type": "Answer", "text": "If your debt APR is higher than your expected investment return — credit cards at 20%+ almost always are — paying debt first is the mathematically better move. For low-rate debts like a 3% mortgage, investing the difference may make sense instead." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Debt Payoff Calculator", "item": "https://winarty.com/calculators/debt-payoff-calculator/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Debt Payoff Calculator</small>
+        </span>
+      </a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../../developer-tools/index.html">Developer Tools</a>
+            <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+            <a href="../../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../../text-tools/index.html">Text &amp; Writing Tools</a>
+            <a href="../../calculators/index.html">Calculators</a>
+            <a href="../../design-tools/index.html">Design Tools</a>
+            <a href="../../productivity/index.html">Productivity</a>
+            <a href="../../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-903" aria-label="Categories">
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../../text-tools/index.html">Text &amp; Writing Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../design-tools/index.html">Design Tools</a>
+        <a href="../../productivity/index.html">Productivity</a>
+        <a href="../../games/index.html">Games</a>
+      </nav>
+    </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-903');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <span class="current">Debt Payoff Calculator</span>
+      </nav>
+
+      <h1 class="page-title">Debt Payoff Calculator</h1>
+      <p class="page-subtitle">Compare snowball and avalanche payoff strategies — months, interest, and your debt-free date.</p>
+
+      <!-- ===== Calculator ===== -->
+      <section class="card tool-card" aria-label="Debt payoff calculator">
+
+        <div class="debt-table-wrap">
+          <table class="debt-table" id="dp-table">
+            <thead>
+              <tr>
+                <th>Debt Name</th>
+                <th>Balance ($)</th>
+                <th>APR (%)</th>
+                <th>Min Payment ($)</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="dp-rows"></tbody>
+          </table>
+        </div>
+
+        <div class="tool-actions" style="margin-top:12px;">
+          <button id="dp-add" class="btn btn-secondary" type="button">+ Add Debt</button>
+        </div>
+
+        <div class="tz-grid" style="margin-top:16px;">
+          <div>
+            <label class="result-label" for="dp-extra">Extra Monthly Payment ($)</label>
+            <input id="dp-extra" class="text-input" type="number" step="any" min="0" placeholder="0" value="0" />
+          </div>
+          <div>
+            <label class="result-label">Strategy</label>
+            <div class="mode-tabs" role="tablist" aria-label="Payoff strategy">
+              <button type="button" class="mode-tab is-active" data-strategy="snowball" role="tab">Snowball</button>
+              <button type="button" class="mode-tab" data-strategy="avalanche" role="tab">Avalanche</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="dp-calc" class="btn btn-primary" type="button">Calculate</button>
+          <button id="dp-clear" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+        <div class="vr-output-grid" id="dp-results" hidden>
+          <div class="vr-card">
+            <div class="vr-card-label">Total Debt</div>
+            <div class="vr-card-value" id="dp-total-debt">—</div>
+            <div class="vr-card-sub">all balances</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">Total Interest Paid</div>
+            <div class="vr-card-value" id="dp-interest">—</div>
+            <div class="vr-card-sub" id="dp-interest-sub">snowball strategy</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">Months to Debt-Free</div>
+            <div class="vr-card-value" id="dp-months">—</div>
+            <div class="vr-card-sub" id="dp-months-sub">snowball strategy</div>
+          </div>
+          <div class="vr-card vr-card--accent">
+            <div class="vr-card-label">Debt-Free Date</div>
+            <div class="vr-card-value" id="dp-date">—</div>
+            <div class="vr-card-sub" id="dp-date-sub">snowball strategy</div>
+          </div>
+        </div>
+
+        <p class="tool-status" id="dp-status" role="status"></p>
+        <p class="st-rate-note">This calculator provides estimates for educational purposes. Actual payoff timing may vary based on how lenders apply payments and rounding.</p>
+      </section>
+
+      <!-- ===== Comparison ===== -->
+      <section class="card market-card" id="dp-compare-card" aria-label="Strategy comparison" hidden>
+        <h2>Snowball vs Avalanche</h2>
+        <table class="conv-table">
+          <thead>
+            <tr><th>Strategy</th><th>Months</th><th>Total Interest</th><th>vs Other</th></tr>
+          </thead>
+          <tbody id="dp-compare-body"></tbody>
+        </table>
+      </section>
+
+      <!-- ===== Chart ===== -->
+      <section class="card market-card" id="dp-chart-card" aria-label="Balance over time" hidden>
+        <h2>Remaining balance over time</h2>
+        <div id="dp-chart" class="dp-chart"></div>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About debt payoff strategies">
+        <h2>Snowball vs avalanche: which is better?</h2>
+        <p>Two famous payoff strategies dominate personal finance: the snowball method pays off your smallest balance first for quick psychological wins, while the avalanche method targets the highest interest rate first to minimize total interest mathematically. In pure dollar terms, avalanche almost always wins — every extra dollar goes to the debt costing you the most. But behavioral research shows snowball's early victories keep people motivated, and a strategy you actually stick with beats a theoretically optimal one you abandon.</p>
+        <p>This calculator simulates both month by month — applying minimum payments, then rolling your extra payment into whichever debt the strategy prioritizes — so you can see the real trade-off: how many months and how much interest each approach costs with your actual balances and rates. Add an extra monthly payment to see how quickly either strategy accelerates your path to zero.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is the debt snowball method?</h3>
+        <p>The snowball method pays minimums on all debts, then throws every spare dollar at the smallest balance. When that debt is gone, its payment rolls into the next smallest — like a snowball growing as it rolls downhill. It trades a little extra interest for fast, motivating wins.</p>
+        <h3>What is the debt avalanche method?</h3>
+        <p>The avalanche method does the same thing but targets the highest APR first instead of the smallest balance. It minimizes total interest paid and gets you debt-free fastest in pure math terms — the trade-off is that early progress can feel slower if your highest-rate debt is also your biggest.</p>
+        <h3>Should I pay extra on debt or invest instead?</h3>
+        <p>If your debt APR is higher than your expected investment return — credit cards at 20%+ almost always are — paying debt first is the mathematically better move. For low-rate debts like a 3% mortgage, investing the difference may make sense instead. This calculator helps you see the guaranteed "return" of eliminating a given APR.</p>
+      </section>
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../loan-calculator/index.html">Loan Calculator</a></li>
+      <li><a href="../compound-interest-calculator/index.html">Compound Interest Calculator</a></li>
+      <li><a href="../inflation-calculator/index.html">Inflation Calculator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Roofing Calculator - Roof Area, Squares & Shingles | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Calculate roof area, pitch-adjusted squares, and how many shingles or sheets you need. Supports metric and imperial. 100% free and private." />
+  <link rel="canonical" href="https://winarty.com/calculators/roofing-calculator/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Winarty Roofing Calculator",
+    "url": "https://winarty.com/calculators/roofing-calculator/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "Calculate roof area, pitch-adjusted squares, and how many shingles or sheets you need. Supports metric and imperial. 100% free and private.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a roofing square?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A square is 100 square feet of roof surface — the standard unit roofing materials are sold in. A 2,000 ft² roof is 20 squares, and most asphalt shingle bundles cover about one-third of a square, so that roof needs roughly 60 bundles." }
+      },
+      {
+        "@type": "Question",
+        "name": "How does roof pitch affect material quantity?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Steeper roofs have more surface area than their ground-level footprint. A 4:12 pitch adds about 5%, while a 12:12 pitch adds about 41%. The calculator applies the exact multiplier for your selected pitch before computing material." }
+      },
+      {
+        "@type": "Question",
+        "name": "How much extra should I add for waste?",
+        "acceptedAnswer": { "@type": "Answer", "text": "10% is the standard allowance for cut edges, valleys, and starter courses. Complex roofs with many dormers, chimneys, or hips may need 15–20%. The waste percentage field lets you adjust for your roof’s complexity." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://winarty.com/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": "Roofing Calculator", "item": "https://winarty.com/calculators/roofing-calculator/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Roofing Calculator</small>
+        </span>
+      </a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../../developer-tools/index.html">Developer Tools</a>
+            <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+            <a href="../../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../../text-tools/index.html">Text &amp; Writing Tools</a>
+            <a href="../../calculators/index.html">Calculators</a>
+            <a href="../../design-tools/index.html">Design Tools</a>
+            <a href="../../productivity/index.html">Productivity</a>
+            <a href="../../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-904" aria-label="Categories">
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../../text-tools/index.html">Text &amp; Writing Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../design-tools/index.html">Design Tools</a>
+        <a href="../../productivity/index.html">Productivity</a>
+        <a href="../../games/index.html">Games</a>
+      </nav>
+    </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-904');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Calculators</a>
+        <span class="sep">/</span>
+        <span class="current">Roofing Calculator</span>
+      </nav>
+
+      <h1 class="page-title">Roofing Calculator</h1>
+      <p class="page-subtitle">Calculate roof area, pitch-adjusted squares and material quantities — metric or imperial.</p>
+
+      <!-- ===== Calculator ===== -->
+      <section class="card tool-card" aria-label="Roofing calculator">
+
+        <div class="mode-tabs" role="tablist" aria-label="Units" style="margin-bottom:16px;">
+          <button type="button" class="mode-tab" data-unit="imperial" role="tab">Imperial (ft)</button>
+          <button type="button" class="mode-tab is-active" data-unit="metric" role="tab">Metric (m)</button>
+        </div>
+
+        <div class="tz-grid">
+          <div>
+            <label class="result-label" for="rf-length">Roof Length (<span class="rf-unit-l">ft</span>)</label>
+            <input id="rf-length" class="text-input" type="number" step="any" min="0" placeholder="e.g. 40" />
+          </div>
+          <div>
+            <label class="result-label" for="rf-width">Roof Width (<span class="rf-unit-w">ft</span>)</label>
+            <input id="rf-width" class="text-input" type="number" step="any" min="0" placeholder="e.g. 30" />
+          </div>
+          <div>
+            <label class="result-label" for="rf-pitch">Roof Pitch</label>
+            <select id="rf-pitch" class="text-input" aria-label="Roof pitch">
+              <option value="1.054">4:12 (low)</option>
+              <option value="1.083">5:12</option>
+              <option value="1.118" selected>6:12</option>
+              <option value="1.158">7:12</option>
+              <option value="1.202">8:12</option>
+              <option value="1.25">9:12</option>
+              <option value="1.302">10:12</option>
+              <option value="1.414">12:12 (steep)</option>
+            </select>
+          </div>
+          <div>
+            <label class="result-label" for="rf-overhang">Overhang (<span class="rf-unit-o">ft</span>)</label>
+            <input id="rf-overhang" class="text-input" type="number" step="any" min="0" value="0.5" />
+          </div>
+          <div>
+            <label class="result-label" for="rf-waste">Waste (%)</label>
+            <input id="rf-waste" class="text-input" type="number" step="any" min="0" value="10" />
+          </div>
+          <div>
+            <label class="result-label" for="rf-material">Material</label>
+            <select id="rf-material" class="text-input" aria-label="Roofing material">
+              <option value="asphalt" selected>Asphalt Shingles</option>
+              <option value="metal">Metal</option>
+              <option value="tile">Tile</option>
+              <option value="slate">Slate</option>
+            </select>
+          </div>
+          <div>
+            <label class="result-label" for="rf-price">Price per Square ($, optional)</label>
+            <input id="rf-price" class="text-input" type="number" step="any" min="0" placeholder="e.g. 350" />
+          </div>
+        </div>
+
+        <div class="tool-actions" style="margin-top:16px;">
+          <button id="rf-calc" class="btn btn-primary" type="button">Calculate</button>
+          <button id="rf-clear" class="btn btn-secondary" type="button">Clear</button>
+        </div>
+
+        <div class="vr-output-grid" id="rf-results" hidden>
+          <div class="vr-card">
+            <div class="vr-card-label">Footprint Area</div>
+            <div class="vr-card-value" id="rf-footprint">—</div>
+            <div class="vr-card-sub" id="rf-footprint-sub">incl. overhang</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">Roof Area (pitched)</div>
+            <div class="vr-card-value" id="rf-roofarea">—</div>
+            <div class="vr-card-sub" id="rf-roofarea-sub">pitch-adjusted</div>
+          </div>
+          <div class="vr-card">
+            <div class="vr-card-label">Roof Squares</div>
+            <div class="vr-card-value" id="rf-squares">—</div>
+            <div class="vr-card-sub">100 ft² each</div>
+          </div>
+          <div class="vr-card vr-card--accent">
+            <div class="vr-card-label">Material Needed</div>
+            <div class="vr-card-value" id="rf-material-qty" style="font-size:1.05rem;">—</div>
+            <div class="vr-card-sub" id="rf-material-sub">with waste</div>
+          </div>
+          <div class="vr-card" id="rf-cost-card" hidden>
+            <div class="vr-card-label">Cost Estimate</div>
+            <div class="vr-card-value" id="rf-cost">—</div>
+            <div class="vr-card-sub">materials only</div>
+          </div>
+        </div>
+
+        <p class="tool-status" id="rf-status" role="status"></p>
+        <p class="st-rate-note">Estimates only — actual material needs vary by product, roof complexity, and local waste factors. Always add a margin and consult your supplier.</p>
+      </section>
+
+      <!-- ===== SEO content ===== -->
+      <section class="card market-card" aria-label="About roofing calculations">
+        <h2>Roofing math: pitch, squares, and waste</h2>
+        <p>Roofing is measured differently from flooring — a "square" of roofing covers 100 square feet, and your roof's pitch steepens the actual surface area beyond the footprint you see from the ground. A 6:12 pitch (rising 6 inches per 12 inches of run) multiplies surface area by about 1.118, so a 1,000 ft² footprint needs roughly 1,118 ft² of material.</p>
+        <p>This calculator handles the full chain: footprint with overhangs, pitch multiplier, waste allowance, then converts to the unit your material is sold in — bundles for asphalt shingles, sheets for metal, tiles or slates per square. Enter a price per square for a quick materials cost estimate, or use the area figures to compare quotes from contractors.</p>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is a roofing square?</h3>
+        <p>A square is 100 square feet of roof surface — the standard unit roofing materials are sold in. A 2,000 ft² roof is 20 squares, and most asphalt shingle bundles cover about one-third of a square, so that roof needs roughly 60 bundles.</p>
+        <h3>How does roof pitch affect material quantity?</h3>
+        <p>Steeper roofs have more surface area than their ground-level footprint. A 4:12 pitch adds about 5%, while a 12:12 pitch adds about 41%. The calculator applies the exact multiplier for your selected pitch before computing material.</p>
+        <h3>How much extra should I add for waste?</h3>
+        <p>10% is the standard allowance for cut edges, valleys, and starter courses. Complex roofs with many dormers, chimneys, or hips may need 15–20%. The waste percentage field lets you adjust for your roof's complexity.</p>
+      </section>
+      <!-- ===== AD BANNER BOTTOM ===== -->
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+          <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+              'key' : 'b76668dfa47f54dfa134580d5c51658d',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== Related tools ===== -->
+    <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../paint-calculator/index.html">Paint Calculator</a></li>
+      <li><a href="../unit-converter/index.html">Unit Converter</a></li>
+      <li><a href="../aspect-ratio-calculator/index.html">Aspect Ratio Calculator</a></li>
+    </ul>
+  </nav>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../blog/index.html">Blog</a>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+
+      <div class="footer-col">
+           <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+  <script src="./script.js"></script>
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

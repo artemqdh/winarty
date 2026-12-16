@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">Decimal to Binary Converter</h1>
       <p class="page-subtitle">Convert Decimal values to binary — see the decimal intermediate step.</p>
+      <p class="page-subtitle">This variant converts decimal numbers into binary — the base-2 representation that every computer ultimately stores and processes. Decimal 5 becomes 101, decimal 255 becomes 11111111, and each binary digit is one bit of information inside the machine's memory.</p>
 
       <section class="card tool-card" aria-label="Decimal to Binary Converter">
 
@@ -175,7 +176,20 @@
         <p>Binary is verbose — 255 needs eight digits (11111111) versus two hex digits (FF) — so humans rarely write it directly. But understanding decimal-to-binary explains everything else: why bytes are 8 bits, why colors use hex (4 bits per digit), and why 2^10 = 1024 is the "kilo" of computing.</p>
       </section>
 
-      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+      
+      <section class="card market-card" aria-label="Why this conversion matters">
+        <h2>A concrete example</h2>
+        <p>A concrete case: the decimal value 192 becomes 11000000 in binary. Network engineers see this constantly — the subnet mask 255.255.255.0 is really four octets of binary 1s and 0s defining which bits of an IP address are network versus host.</p>
+        <h2>Why this specific conversion matters</h2>
+        <p>Why this specific conversion matters: binary is the literal language of memory. Every byte your program stores is eight binary digits, every pointer and register is a binary number, and assembly-level debugging means reading hex and binary constantly. Understanding decimal-to-binary also demystifies concepts like bitmasks, file permissions (chmod 755 = specific binary patterns), and why 256 is the magic number where an 8-bit value overflows.</p>
+        <h2>Related conversions</h2>
+        <div class="uc-links-grid">
+          <a class="uc-link" href="../binary-to-decimal/index.html">Binary to Decimal Converter</a>
+          <a class="uc-link" href="../decimal-to-hex/index.html">Decimal to Hex Converter</a>
+        </div>
+      </section>
+
+<section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>How do I convert decimal to binary?</h3>
         <p>Divide by 2 repeatedly, record remainders, read them in reverse. 42 → 101010.</p>
