@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert px to pt?","acceptedAnswer":{"@type":"Answer","text":"Multiply by 0.75: 16px × 0.75 = 12pt. This comes from 96px = 72pt at standard resolution."}},{"@type":"Question","name":"When do I need pt in CSS?","acceptedAnswer":{"@type":"Answer","text":"For print stylesheets — pt is the native unit for print typography. Screen designs typically stay in px or rem."}},{"@type":"Question","name":"Is 12pt the same as 16px?","acceptedAnswer":{"@type":"Answer","text":"Yes — 12pt = 16px at standard 96 DPI. They're the same physical size expressed in different units."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert px to pt?","acceptedAnswer":{"@type":"Answer","text":"Multiply by 0.75: 16px × 0.75 = 12pt. This comes from 96px = 72pt at standard resolution."}},{"@type":"Question","name":"When do I need pt in CSS?","acceptedAnswer":{"@type":"Answer","text":"For print stylesheets — pt is the native unit for print typography. Screen designs typically stay in px or rem."}},{"@type":"Question","name":"Is 12pt the same as 16px?","acceptedAnswer":{"@type":"Answer","text":"Yes — 12pt = 16px at standard 96 DPI. They're the same physical size expressed in different units."}},{"@type":"Question","name":"Why is 1pt equal to 1.333px?","acceptedAnswer":{"@type":"Answer","text":"A point is 1/72 inch and a pixel at standard screen density is 1/96 inch, so 96 divided by 72 gives 1.333 px per point. This assumes 96dpi — the CSS reference pixel that browsers standardized on."}},{"@type":"Question","name":"Does px-to-pt conversion depend on screen resolution?","acceptedAnswer":{"@type":"Answer","text":"No — CSS px is a logical unit anchored to 96dpi regardless of your actual monitor. A 96px element is always 72pt in print terms, even on a 4K display with a different physical pixel density."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">PX to PT Converter</h1>
       <p class="page-subtitle">Convert CSS px values to pt — set your base font size and see the exact formula.</p>
+      <p>px belongs to screens; pt belongs to paper. Converting px to pt matters when a web design gets printed — business cards, invoices, posters — or when a developer needs to translate a pixel mockup into print-ready CSS. The math is fixed: 1pt equals 1.333px, so multiply pixels by 0.75 to get points.</p>
 
       <section class="card tool-card" aria-label="PX to PT Converter">
 
@@ -177,6 +178,8 @@
         <h2>Converting px to pt</h2>
         <p>Converting px to pt bridges screen and print: CSS pixels are based on 96 DPI (dots per inch), while points are print units at 72 per inch. The conversion is multiply by 0.75 — 16px = 12pt, 32px = 24pt, 12px = 9pt. This matters when writing print stylesheets or translating screen designs into print-ready dimensions.</p>
         <p>The 96/72 relationship comes from CSS defining 1in = 96px and typography defining 1pt = 1/72in. In practice, most web-to-print workflows specify pt values directly in @media print rules or use pt-native design tools. Keep in mind that pt on screen can render slightly differently across browsers, so px remains safer for screen-only styles.</p>
+        <p><strong>Worked example:</strong> A website header is 96px tall. Printed at the same physical size, that is 72pt — exactly one inch of paper. A 300px-wide banner becomes 225pt, which on A4 paper is about 7.9cm wide.</p>
+        <p><strong>Why this specific conversion matters:</strong> Print vendors and prepress software think in pt and mm, not px. Sending a designer a spec in px forces them to guess your intended physical size; converting to pt first guarantees the printed result matches what you see on screen at 96dpi.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -187,6 +190,10 @@
         <p>For print stylesheets — pt is the native unit for print typography. Screen designs typically stay in px or rem.</p>
         <h3>Is 12pt the same as 16px?</h3>
         <p>Yes — 12pt = 16px at standard 96 DPI. They're the same physical size expressed in different units.</p>
+        <h3>Why is 1pt equal to 1.333px?</h3>
+        <p>A point is 1/72 inch and a pixel at standard screen density is 1/96 inch, so 96 divided by 72 gives 1.333 px per point. This assumes 96dpi — the CSS reference pixel that browsers standardized on.</p>
+        <h3>Does px-to-pt conversion depend on screen resolution?</h3>
+        <p>No — CSS px is a logical unit anchored to 96dpi regardless of your actual monitor. A 96px element is always 72pt in print terms, even on a 4K display with a different physical pixel density.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -205,6 +212,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../pt-to-px/index.html">PT to PX Converter</a></li>
+      <li><a href="../px-to-rem/index.html">PX to REM Converter</a></li>
       <li><a href="../index.html">CSS Unit Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

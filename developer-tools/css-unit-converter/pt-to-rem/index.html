@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert pt to rem?","acceptedAnswer":{"@type":"Answer","text":"Divide pt by 0.75 to get px, then divide by base font size. At 16px base: 12pt → 16px → 1rem."}},{"@type":"Question","name":"What is 12pt in rem?","acceptedAnswer":{"@type":"Answer","text":"1rem at the default 16px base — since 12pt = 16px."}},{"@type":"Question","name":"Does pt to rem conversion stay fixed?","acceptedAnswer":{"@type":"Answer","text":"No — pt is absolute, rem is relative. The rem value assumes a base; actual rendering depends on the user's font settings."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert pt to rem?","acceptedAnswer":{"@type":"Answer","text":"Divide pt by 0.75 to get px, then divide by base font size. At 16px base: 12pt → 16px → 1rem."}},{"@type":"Question","name":"What is 12pt in rem?","acceptedAnswer":{"@type":"Answer","text":"1rem at the default 16px base — since 12pt = 16px."}},{"@type":"Question","name":"Does pt to rem conversion stay fixed?","acceptedAnswer":{"@type":"Answer","text":"No — pt is absolute, rem is relative. The rem value assumes a base; actual rendering depends on the user's font settings."}},{"@type":"Question","name":"Is 12pt always equal to 1rem?","acceptedAnswer":{"@type":"Answer","text":"Only at the default settings: 12pt is 16px, and 16px is 1rem when the root font-size is 16px. If a user enlarges their browser font, 1rem grows while 12pt stays fixed — so the equality breaks by design."}},{"@type":"Question","name":"When should I use pt in web CSS at all?","acceptedAnswer":{"@type":"Answer","text":"Inside @media print rules, mostly — paper cares about inches, not screen pixels. Outside print, rem or px are more predictable since pt adds a conversion step without a benefit."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">PT to REM Converter</h1>
       <p class="page-subtitle">Convert CSS pt values to rem — set your base font size and see the exact formula.</p>
+      <p>Designers often spec print or brand documents in points, but the web renders in rem and px. Converting pt to rem bridges that gap: at the default 16px root, 1pt equals 0.75px, so 12pt is exactly 1rem. This matters when you are porting a print stylesheet, a PDF mockup, or a brand guideline into CSS.</p>
 
       <section class="card tool-card" aria-label="PT to REM Converter">
 
@@ -176,6 +177,8 @@
         <h2>Converting pt to rem</h2>
         <p>Converting pt to rem goes pt → px → rem: divide pt by 0.75 to get px, then divide px by base font size to get rem. At 16px base, 12pt = 16px = 1rem, 18pt = 24px = 1.5rem. This is the conversion print designers need when their pt-based layouts must become responsive web CSS.</p>
         <p>The result is only as stable as your base font size assumption — pt values are absolute while rem floats with user preferences. A 12pt heading becomes 1rem, which renders at 16px for most users but 20px for someone who enlarged their browser font. That's usually desirable for accessibility, but verify print-critical dimensions separately.</p>
+        <p><strong>Worked example:</strong> A brand guideline specifies 10pt captions. That is 13.33px, which at a 16px root is about 0.83rem — awkward in px, but expressible in rem if you round sensibly. Inside @media print you can keep the original pt value and skip the conversion entirely.</p>
+        <p><strong>Why this specific conversion matters:</strong> Using rem for ported print values keeps your screen and print styles consistent: the same token can serve both media queries, and users who scale their browser fonts still get proportional results instead of frozen pt dimensions.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -186,6 +189,10 @@
         <p>1rem at the default 16px base — since 12pt = 16px.</p>
         <h3>Does pt to rem conversion stay fixed?</h3>
         <p>No — pt is absolute, rem is relative. The rem value assumes a base; actual rendering depends on the user's font settings.</p>
+        <h3>Is 12pt always equal to 1rem?</h3>
+        <p>Only at the default settings: 12pt is 16px, and 16px is 1rem when the root font-size is 16px. If a user enlarges their browser font, 1rem grows while 12pt stays fixed — so the equality breaks by design.</p>
+        <h3>When should I use pt in web CSS at all?</h3>
+        <p>Inside @media print rules, mostly — paper cares about inches, not screen pixels. Outside print, rem or px are more predictable since pt adds a conversion step without a benefit.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -204,6 +211,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../rem-to-pt/index.html">REM to PT Converter</a></li>
+      <li><a href="../px-to-pt/index.html">PX to PT Converter</a></li>
       <li><a href="../index.html">CSS Unit Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

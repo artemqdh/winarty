@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert px to em?","acceptedAnswer":{"@type":"Answer","text":"Divide by the relevant font size — usually the base (16px) for simple cases: 16px ÷ 16 = 1em."}},{"@type":"Question","name":"What's the difference between em and rem?","acceptedAnswer":{"@type":"Answer","text":"em is relative to the parent element's font size; rem is relative to the root. em can compound in nested layouts, rem cannot."}},{"@type":"Question","name":"When should I use em over rem?","acceptedAnswer":{"@type":"Answer","text":"Use em for component-scoped scaling — e.g., padding inside a button that should grow with the button's own font size."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert px to em?","acceptedAnswer":{"@type":"Answer","text":"Divide by the relevant font size — usually the base (16px) for simple cases: 16px ÷ 16 = 1em."}},{"@type":"Question","name":"What's the difference between em and rem?","acceptedAnswer":{"@type":"Answer","text":"em is relative to the parent element's font size; rem is relative to the root. em can compound in nested layouts, rem cannot."}},{"@type":"Question","name":"When should I use em over rem?","acceptedAnswer":{"@type":"Answer","text":"Use em for component-scoped scaling — e.g., padding inside a button that should grow with the button's own font size."}},{"@type":"Question","name":"What is the em value of 16px?","acceptedAnswer":{"@type":"Answer","text":"It depends on the parent — 16px is 1em only when the parent's font-size is also 16px. If the parent is 20px, 16px is 0.8em. Always convert relative to the element's own context."}},{"@type":"Question","name":"Should padding and margins use em or rem?","acceptedAnswer":{"@type":"Answer","text":"If the spacing should scale with the component's font-size, use em. If it should stay consistent across the whole page regardless of local type, use rem. Many systems use rem for layout spacing and em inside components."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">PX to EM Converter</h1>
       <p class="page-subtitle">Convert CSS px values to em — set your base font size and see the exact formula.</p>
+      <p>px is absolute; em is relative to the parent's font-size. Converting px to em is how you build fluid, component-scaled layouts — a 32px margin becomes 2em when the surrounding text is 16px, and it automatically becomes proportionally larger if the component's font grows. It is the core technique behind responsive component design.</p>
 
       <section class="card tool-card" aria-label="PX to EM Converter">
 
@@ -177,6 +178,8 @@
         <h2>Converting px to em</h2>
         <p>Converting px to em divides by the parent element's font size — but for top-level calculations, most developers treat em like rem and divide by the base font size (16px default). 16px = 1em, 24px = 1.5em, 8px = 0.5em. This approximation works because em and rem coincide when the parent font size equals the root size.</p>
         <p>The danger with em is compounding: nested elements with em font sizes multiply each other (a 1.2em inside a 1.2em becomes 1.44× the root). For predictable layouts, rem is safer. Use em only when you intentionally want sizing relative to a specific parent — like padding inside a component that scales with its own font size.</p>
+        <p><strong>Worked example:</strong> A card has font-size: 20px and padding: 40px. In em that is padding: 2em — clean and proportional. If the card's font-size later bumps to 24px for a marketing variant, the padding grows to 48px automatically, keeping the same visual rhythm.</p>
+        <p><strong>Why this specific conversion matters:</strong> em-based spacing creates self-similar components: scale the type and the whole component scales with it. That is why design systems like Material and Carbon express many internal dimensions in em — it makes components genuinely reusable across type scales.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -187,6 +190,10 @@
         <p>em is relative to the parent element's font size; rem is relative to the root. em can compound in nested layouts, rem cannot.</p>
         <h3>When should I use em over rem?</h3>
         <p>Use em for component-scoped scaling — e.g., padding inside a button that should grow with the button's own font size.</p>
+        <h3>What is the em value of 16px?</h3>
+        <p>It depends on the parent — 16px is 1em only when the parent's font-size is also 16px. If the parent is 20px, 16px is 0.8em. Always convert relative to the element's own context.</p>
+        <h3>Should padding and margins use em or rem?</h3>
+        <p>If the spacing should scale with the component's font-size, use em. If it should stay consistent across the whole page regardless of local type, use rem. Many systems use rem for layout spacing and em inside components.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -205,6 +212,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../em-to-px/index.html">EM to PX Converter</a></li>
+      <li><a href="../px-to-rem/index.html">PX to REM Converter</a></li>
       <li><a href="../index.html">CSS Unit Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

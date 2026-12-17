@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert HSL to HEX?","acceptedAnswer":{"@type":"Answer","text":"Convert HSL to RGB using the hue/saturation/lightness algorithm, then write each channel as hex. hsl(0,100%,50%) → rgb(255,0,0) → #FF0000."}},{"@type":"Question","name":"What HEX is hsl(120, 100%, 25%)?","acceptedAnswer":{"@type":"Answer","text":"#008000 — classic \"green\" at quarter lightness."}},{"@type":"Question","name":"Is HSL better than HEX for design?","acceptedAnswer":{"@type":"Answer","text":"For exploring variations, yes — HSL makes shade/tint relationships obvious. For final CSS output, HEX or RGB is more compact."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert HSL to HEX?","acceptedAnswer":{"@type":"Answer","text":"Convert HSL to RGB using the hue/saturation/lightness algorithm, then write each channel as hex. hsl(0,100%,50%) → rgb(255,0,0) → #FF0000."}},{"@type":"Question","name":"What HEX is hsl(120, 100%, 25%)?","acceptedAnswer":{"@type":"Answer","text":"#008000 — classic \"green\" at quarter lightness."}},{"@type":"Question","name":"Is HSL better than HEX for design?","acceptedAnswer":{"@type":"Answer","text":"For exploring variations, yes — HSL makes shade/tint relationships obvious. For final CSS output, HEX or RGB is more compact."}},{"@type":"Question","name":"What hue number is red in HSL?","acceptedAnswer":{"@type":"Answer","text":"0 — or 360, since the wheel wraps around. The wheel goes red 0, yellow 60, green 120, cyan 180, blue 240, magenta 300, back to red."}},{"@type":"Question","name":"Can HSL represent colors hex can't?","acceptedAnswer":{"@type":"Answer","text":"No — both ultimately store the same 24-bit RGB values, so their gamuts are identical. HSL is just a different coordinate system for describing the same colors."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">HSL to HEX Converter</h1>
       <p class="page-subtitle">Convert HSL values to HEX — edit any field and all four formats stay in sync.</p>
+      <p>HSL is the designer's format — hue, saturation, lightness — but HEX is what most tools, APIs, and legacy systems accept. Converting hsl() to hex translates intuitive color descriptions into the #RRGGBB value your codebase needs. The math goes HSL to RGB to HEX, preserving the exact same color.</p>
 
       <section class="card tool-card" aria-label="HSL to HEX Converter">
 
@@ -199,6 +200,8 @@
         <h2>Converting HSL to HEX</h2>
         <p>Converting HSL to HEX runs the reverse pipeline: HSL → RGB → HEX. The HSL-to-RGB algorithm locates the hue on the color wheel, applies saturation as the distance from gray, and lightness as overall brightness — producing 0-255 channel values that are then written as hex pairs. hsl(0, 100%, 50%) yields #FF0000.</p>
         <p>Designers love HSL for building palettes — hsl(210, 70%, 50%) and hsl(210, 70%, 40%) are obviously related shades, which hex codes do not reveal. Once you pick the perfect HSL value, converting to HEX gives you the web-ready format. The converter does both directions instantly.</p>
+        <p><strong>Worked example:</strong> hsl(120, 100%, 50%) is pure green: hue 120 lands on the green sector at full saturation and half lightness, giving rgb(0,255,0) = #00FF00. A softer hsl(200, 30%, 70%) — a pale slate blue — converts to approximately #9DB8CC.</p>
+        <p><strong>Why this specific conversion matters:</strong> Designers prototype palettes in HSL because it is easy to reason about, but developers and some platforms demand hex. This conversion is the handoff point — it guarantees the color the designer picked is bit-for-bit the color that ships.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -209,6 +212,10 @@
         <p>#008000 — classic &quot;green&quot; at quarter lightness.</p>
         <h3>Is HSL better than HEX for design?</h3>
         <p>For exploring variations, yes — HSL makes shade/tint relationships obvious. For final CSS output, HEX or RGB is more compact.</p>
+        <h3>What hue number is red in HSL?</h3>
+        <p>0 — or 360, since the wheel wraps around. The wheel goes red 0, yellow 60, green 120, cyan 180, blue 240, magenta 300, back to red.</p>
+        <h3>Can HSL represent colors hex can't?</h3>
+        <p>No — both ultimately store the same 24-bit RGB values, so their gamuts are identical. HSL is just a different coordinate system for describing the same colors.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -227,6 +234,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../hex-to-hsl/index.html">HEX to HSL Converter</a></li>
+      <li><a href="../hsl-to-rgb/index.html">HSL to RGB Converter</a></li>
       <li><a href="../index.html">Color Format Converter</a></li>
       <li><a href="../../color-picker-converter/index.html">Color Picker &amp; Converter</a></li>
       <li><a href="../../css-gradient-generator/index.html">CSS Gradient Generator</a></li>

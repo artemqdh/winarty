@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert HSL to RGB?","acceptedAnswer":{"@type":"Answer","text":"Use the standard algorithm: hue selects the color sector, saturation scales chroma, lightness sets brightness. hsl(240,100%,50%) → rgb(0,0,255)."}},{"@type":"Question","name":"What RGB is hsl(0, 0%, 50%)?","acceptedAnswer":{"@type":"Answer","text":"rgb(128, 128, 128) — zero saturation means pure gray at medium lightness."}},{"@type":"Question","name":"Does CSS support HSL directly?","acceptedAnswer":{"@type":"Answer","text":"Yes — hsl() and hsla() are valid CSS color functions, so you often do not need to convert at all for styling."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert HSL to RGB?","acceptedAnswer":{"@type":"Answer","text":"Use the standard algorithm: hue selects the color sector, saturation scales chroma, lightness sets brightness. hsl(240,100%,50%) → rgb(0,0,255)."}},{"@type":"Question","name":"What RGB is hsl(0, 0%, 50%)?","acceptedAnswer":{"@type":"Answer","text":"rgb(128, 128, 128) — zero saturation means pure gray at medium lightness."}},{"@type":"Question","name":"Does CSS support HSL directly?","acceptedAnswer":{"@type":"Answer","text":"Yes — hsl() and hsla() are valid CSS color functions, so you often do not need to convert at all for styling."}},{"@type":"Question","name":"Is hsl() supported in all browsers?","acceptedAnswer":{"@type":"Answer","text":"hsl() has been in CSS since CSS3 and is universally supported today. The space-separated syntax with slash alpha works in all modern browsers; the older comma syntax hsl(h, s%, l%) works everywhere."}},{"@type":"Question","name":"What is the difference between hsl() and hsla()?","acceptedAnswer":{"@type":"Answer","text":"hsla() adds a fourth alpha parameter for transparency: hsla(210, 60%, 45%, 0.5) is 50% transparent. Modern hsl() accepts alpha too via hsl(210 60% 45% / 0.5), making hsla() largely redundant."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">HSL to RGB Converter</h1>
       <p class="page-subtitle">Convert HSL values to RGB — edit any field and all four formats stay in sync.</p>
+      <p>HSL colors are intuitive to pick but rgb() is what CSS functions, canvas APIs, and many libraries consume directly. Converting hsl to rgb translates 'hsl(210, 60%, 45%)' into the rgb(46, 94, 168) your code needs — or the hex equivalent for shorthand. The conversion preserves the exact color through the HSL to RGB pipeline.</p>
 
       <section class="card tool-card" aria-label="HSL to RGB Converter">
 
@@ -199,6 +200,8 @@
         <h2>Converting HSL to RGB</h2>
         <p>Converting HSL to RGB uses the sector algorithm: hue (0-360) picks a position on the color wheel, saturation stretches the color away from gray, and lightness sets overall brightness. The algorithm computes two helper values (chroma endpoints) and blends the RGB channels accordingly. hsl(240, 100%, 50%) produces rgb(0, 0, 255) — pure blue.</p>
         <p>You will use HSL-to-RGB whenever CSS needs concrete channel values — modern CSS actually accepts hsl() directly, but JavaScript canvas APIs, SVG attributes and many design tools want rgb(). The converter handles the math and simultaneously gives you HEX, HSL and CMYK equivalents for free.</p>
+        <p><strong>Worked example:</strong> hsl(0, 100%, 50%) is pure red and converts to rgb(255, 0, 0). A brand teal hsl(174, 72%, 40%) converts to approximately rgb(28, 174, 158) — the kind of value you would paste into a CSS rgb() declaration or a charting library.</p>
+        <p><strong>Why this specific conversion matters:</strong> Modern CSS accepts hsl() natively, but not every tool does — emails, some SVG contexts, chart configs, and older browsers want rgb() or hex. This conversion guarantees your carefully chosen HSL color survives the trip into whatever format the destination demands.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -209,6 +212,10 @@
         <p>rgb(128, 128, 128) — zero saturation means pure gray at medium lightness.</p>
         <h3>Does CSS support HSL directly?</h3>
         <p>Yes — hsl() and hsla() are valid CSS color functions, so you often do not need to convert at all for styling.</p>
+        <h3>Is hsl() supported in all browsers?</h3>
+        <p>hsl() has been in CSS since CSS3 and is universally supported today. The space-separated syntax with slash alpha works in all modern browsers; the older comma syntax hsl(h, s%, l%) works everywhere.</p>
+        <h3>What is the difference between hsl() and hsla()?</h3>
+        <p>hsla() adds a fourth alpha parameter for transparency: hsla(210, 60%, 45%, 0.5) is 50% transparent. Modern hsl() accepts alpha too via hsl(210 60% 45% / 0.5), making hsla() largely redundant.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -227,6 +234,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../rgb-to-hsl/index.html">RGB to HSL Converter</a></li>
+      <li><a href="../hsl-to-hex/index.html">HSL to HEX Converter</a></li>
       <li><a href="../index.html">Color Format Converter</a></li>
       <li><a href="../../color-picker-converter/index.html">Color Picker &amp; Converter</a></li>
       <li><a href="../../css-gradient-generator/index.html">CSS Gradient Generator</a></li>

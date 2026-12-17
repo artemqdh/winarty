@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert binary to hex?","acceptedAnswer":{"@type":"Answer","text":"Group bits into nibbles of 4 from the right and convert each group. 10100101 → A5."}},{"@type":"Question","name":"What if the binary has not enough bits?","acceptedAnswer":{"@type":"Answer","text":"Pad with leading zeros to complete the last nibble — 101 becomes 0101 = 5."}},{"@type":"Question","name":"What is 11111111 in hex?","acceptedAnswer":{"@type":"Answer","text":"FF — the maximum value of one byte."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert binary to hex?","acceptedAnswer":{"@type":"Answer","text":"Group bits into nibbles of 4 from the right and convert each group. 10100101 → A5."}},{"@type":"Question","name":"What if the binary has not enough bits?","acceptedAnswer":{"@type":"Answer","text":"Pad with leading zeros to complete the last nibble — 101 becomes 0101 = 5."}},{"@type":"Question","name":"What is 11111111 in hex?","acceptedAnswer":{"@type":"Answer","text":"FF — the maximum value of one byte."}},{"@type":"Question","name":"What if the binary number has bits that don't divide by 4?","acceptedAnswer":{"@type":"Answer","text":"Pad with leading zeros to the next multiple of 4. Binary 101 becomes 00000101, which is 0x05. The padding does not change the value, it just aligns the nibbles."}},{"@type":"Question","name":"Is binary-to-hex lossy?","acceptedAnswer":{"@type":"Answer","text":"No — it is a pure representation change. Every binary string maps to exactly one hex string and back. 1010 is 0xA whether you write it as 4 bits or pad it to 8."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">Binary to Hexadecimal Converter</h1>
       <p class="page-subtitle">Convert Binary values to hexadecimal — see the decimal intermediate step.</p>
+      <p>Binary is verbose — eight digits per byte — while hex packs the same information into two characters. Converting binary to hex is how engineers read memory dumps, color values, and network data without counting zeros. Group the bits in nibbles of four, convert each group to its hex digit, and you are done.</p>
 
       <section class="card tool-card" aria-label="Binary to Hexadecimal Converter">
 
@@ -172,6 +173,8 @@
         <h2>Converting Binary to Hexadecimal</h2>
         <p>Converting binary to hex groups the bits into nibbles of 4, from the right, then converts each nibble to a hex digit. 11010101 → 1101 0101 → D5. If the bit count is not a multiple of 4, pad the left with zeros: 101 → 0101 → 5.</p>
         <p>This is the most common conversion programmers do mentally — reading a byte like 01000001 as 0x41 (ASCII "A") or a permission mask like 111101101 as hex. Memorize the nibble table (0001=1, 0010=2 ... 1111=F) and binary-to-hex becomes instant pattern recognition.</p>
+        <p><strong>Worked example:</strong> 10101010 in binary groups into 1010 1010 — that is 0xAA, the classic alternating-bit test pattern. A MAC address fragment 11011011 becomes 0xDB, and 11110000 becomes 0xF0.</p>
+        <p><strong>Why this specific conversion matters:</strong> Debugging tools, color pickers, and documentation all speak hex. Being able to convert binary to hex — mentally or instantly with this tool — turns 'is that bit 7 set?' questions into quick visual scans of compact hex strings.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -182,6 +185,10 @@
         <p>Pad with leading zeros to complete the last nibble — 101 becomes 0101 = 5.</p>
         <h3>What is 11111111 in hex?</h3>
         <p>FF — the maximum value of one byte.</p>
+        <h3>What if the binary number has bits that don't divide by 4?</h3>
+        <p>Pad with leading zeros to the next multiple of 4. Binary 101 becomes 00000101, which is 0x05. The padding does not change the value, it just aligns the nibbles.</p>
+        <h3>Is binary-to-hex lossy?</h3>
+        <p>No — it is a pure representation change. Every binary string maps to exactly one hex string and back. 1010 is 0xA whether you write it as 4 bits or pad it to 8.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -200,6 +207,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../hex-to-binary/index.html">Hex to Binary Converter</a></li>
+      <li><a href="../binary-to-decimal/index.html">Binary to Decimal Converter</a></li>
       <li><a href="../index.html">Number Base Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

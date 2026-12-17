@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How many px is 1em?","acceptedAnswer":{"@type":"Answer","text":"It depends on the parent font size — 16px only if the parent is 16px. This converter assumes a 16px base."}},{"@type":"Question","name":"How do I convert em to px?","acceptedAnswer":{"@type":"Answer","text":"Multiply the em value by the parent's font size in pixels. 2em in a 16px context = 32px."}},{"@type":"Question","name":"Why is my em sizing inconsistent?","acceptedAnswer":{"@type":"Answer","text":"em compounds through nested elements — each level multiplies the previous. Check the full parent chain for font-size declarations."}}]
+    "mainEntity": [{"@type":"Question","name":"How many px is 1em?","acceptedAnswer":{"@type":"Answer","text":"It depends on the parent font size — 16px only if the parent is 16px. This converter assumes a 16px base."}},{"@type":"Question","name":"How do I convert em to px?","acceptedAnswer":{"@type":"Answer","text":"Multiply the em value by the parent's font size in pixels. 2em in a 16px context = 32px."}},{"@type":"Question","name":"Why is my em sizing inconsistent?","acceptedAnswer":{"@type":"Answer","text":"em compounds through nested elements — each level multiplies the previous. Check the full parent chain for font-size declarations."}},{"@type":"Question","name":"How do I convert em to px without knowing the parent?","acceptedAnswer":{"@type":"Answer","text":"You cannot — em has no fixed px value. You need the computed font-size of the parent element. DevTools shows it instantly: inspect the element and read the font-size on the parent."}},{"@type":"Question","name":"Is 1em always 16px?","acceptedAnswer":{"@type":"Answer","text":"No — that is the most common beginner mistake. 1em equals the parent's font-size, which could be 14px, 20px, or anything else. Only at the root level does 1em equal the root font-size, typically 16px."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">EM to PX Converter</h1>
       <p class="page-subtitle">Convert CSS em values to px — set your base font size and see the exact formula.</p>
+      <p>em values are elegant in CSS but opaque in mockups, emails, and canvas code that only speak pixels. Converting em to px requires one extra piece of information: the parent's font-size. At the common 16px base, 1em is 16px — so 1.5em becomes 24px — but that changes the moment an ancestor sets a different font-size.</p>
 
       <section class="card tool-card" aria-label="EM to PX Converter">
 
@@ -177,6 +178,8 @@
         <h2>Converting em to px</h2>
         <p>Converting em to px means multiplying by the font size the em is relative to. For a simple case with a 16px base: 1em = 16px, 1.5em = 24px, 0.5em = 8px. But unlike rem, em depends on context — the same 1em inside a 20px parent equals 20px, not 16px.</p>
         <p>This context-dependence is why em-to-px conversions in real projects require knowing the parent chain. This converter assumes a 16px base for simplicity — set it to your parent font size for accurate results. If you're debugging em sizing issues, remember that every nested em multiplies: three levels of 1.2em produce 1.728× the root size.</p>
+        <p><strong>Worked example:</strong> A button uses padding: 0.75em 1.5em. If its parent sets font-size: 18px, the padding renders as 13.5px vertically and 27px horizontally. In a fixed email template where everything must be px, you would hardcode those computed values.</p>
+        <p><strong>Why this specific conversion matters:</strong> Emails, PDF generators, and design handoffs cannot interpret em — they need absolute pixels. Converting em to px, with the correct parent size, is the bridge between fluid web CSS and rigid contexts that assume every dimension is a fixed number.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -187,6 +190,10 @@
         <p>Multiply the em value by the parent's font size in pixels. 2em in a 16px context = 32px.</p>
         <h3>Why is my em sizing inconsistent?</h3>
         <p>em compounds through nested elements — each level multiplies the previous. Check the full parent chain for font-size declarations.</p>
+        <h3>How do I convert em to px without knowing the parent?</h3>
+        <p>You cannot — em has no fixed px value. You need the computed font-size of the parent element. DevTools shows it instantly: inspect the element and read the font-size on the parent.</p>
+        <h3>Is 1em always 16px?</h3>
+        <p>No — that is the most common beginner mistake. 1em equals the parent's font-size, which could be 14px, 20px, or anything else. Only at the root level does 1em equal the root font-size, typically 16px.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -205,6 +212,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../px-to-em/index.html">PX to EM Converter</a></li>
+      <li><a href="../em-to-rem/index.html">EM to REM Converter</a></li>
       <li><a href="../index.html">CSS Unit Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

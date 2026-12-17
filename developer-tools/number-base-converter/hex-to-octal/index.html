@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert hex to octal?","acceptedAnswer":{"@type":"Answer","text":"Convert via decimal (or binary): 0xFF = 255 decimal = 377 octal."}},{"@type":"Question","name":"What is 0x10 in octal?","acceptedAnswer":{"@type":"Answer","text":"20 — 16 decimal is 20 octal."}},{"@type":"Question","name":"Is hex or octal more common?","acceptedAnswer":{"@type":"Answer","text":"Hex is far more common in modern computing; octal survives mainly in Unix file permissions."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert hex to octal?","acceptedAnswer":{"@type":"Answer","text":"Convert via decimal (or binary): 0xFF = 255 decimal = 377 octal."}},{"@type":"Question","name":"What is 0x10 in octal?","acceptedAnswer":{"@type":"Answer","text":"20 — 16 decimal is 20 octal."}},{"@type":"Question","name":"Is hex or octal more common?","acceptedAnswer":{"@type":"Answer","text":"Hex is far more common in modern computing; octal survives mainly in Unix file permissions."}},{"@type":"Question","name":"Why doesn't hex-to-octal align cleanly like hex-to-binary?","acceptedAnswer":{"@type":"Answer","text":"Because hex groups bits in 4s and octal in 3s — 12 bits divides evenly into 3 hex digits or 4 octal digits, but smaller numbers do not align. The converter handles it via a decimal or binary intermediate."}},{"@type":"Question","name":"Where would I actually use hex-to-octal today?","acceptedAnswer":{"@type":"Answer","text":"Almost exclusively in legacy Unix contexts — old permission documentation, embedded systems, or when a hex-based tool needs to output octal file modes. Modern workflows rarely need it."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">Hexadecimal to Octal Converter</h1>
       <p class="page-subtitle">Convert Hexadecimal values to octal — see the decimal intermediate step.</p>
+      <p>Hex and octal are both compact binary notations — hex in 4-bit groups, octal in 3-bit groups. Converting between them is niche but real: legacy Unix tools, file permission masks expressed in hex, and some embedded systems still display octal. The conversion routes through binary or decimal since the group sizes do not align.</p>
 
       <section class="card tool-card" aria-label="Hexadecimal to Octal Converter">
 
@@ -172,6 +173,8 @@
         <h2>Converting Hexadecimal to Octal</h2>
         <p>Converting hex to octal is easiest through decimal: hex → decimal (powers of 16) → octal (divide by 8). 0xFF = 255 decimal = 377 octal. You can also go via binary — expand each hex digit to 4 bits, regroup into 3-bit chunks, convert each chunk to octal — which is how the conversion was done by hand for decades.</p>
         <p>You will rarely need hex-to-octal directly, but the underlying skill matters: understanding that both are just compact notations for binary. 0xFF and 377 octal both describe the same 8 bits set to 1. Programmers switch between bases constantly — hex for bytes, octal for permission triples, decimal for human quantities.</p>
+        <p><strong>Worked example:</strong> 0x10 hex equals 16 decimal, which is 24 octal. For permissions: chmod 755 octal is 493 decimal, which is 0x1ED in hex — rarely useful directly, but it shows the same access bits surfacing in different notations across tools.</p>
+        <p><strong>Why this specific conversion matters:</strong> You will mostly meet this conversion when reading decades-old Unix documentation or translating between systems that standardized on different bases. Knowing it exists — and that it routes through binary — demystifies the 'why is this number different' moments in sysadmin work.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -182,6 +185,10 @@
         <p>20 — 16 decimal is 20 octal.</p>
         <h3>Is hex or octal more common?</h3>
         <p>Hex is far more common in modern computing; octal survives mainly in Unix file permissions.</p>
+        <h3>Why doesn't hex-to-octal align cleanly like hex-to-binary?</h3>
+        <p>Because hex groups bits in 4s and octal in 3s — 12 bits divides evenly into 3 hex digits or 4 octal digits, but smaller numbers do not align. The converter handles it via a decimal or binary intermediate.</p>
+        <h3>Where would I actually use hex-to-octal today?</h3>
+        <p>Almost exclusively in legacy Unix contexts — old permission documentation, embedded systems, or when a hex-based tool needs to output octal file modes. Modern workflows rarely need it.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -200,6 +207,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../octal-to-hex/index.html">Octal to Hex Converter</a></li>
+      <li><a href="../hex-to-binary/index.html">Hex to Binary Converter</a></li>
       <li><a href="../index.html">Number Base Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

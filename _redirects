@@ -1,5 +1,8 @@
 # Winarty 301 redirects — hub & spoke restructure
 
+/crypto-casino/ /crypto-tools/ 301
+/crypto-casino/* /crypto-tools/:splat 301
+
 /brainrot-game/game.html /games/2048-game/ 301
 /brainrot-game/* /games/2048-game/ 301
 
@@ -133,6 +136,8 @@
 /math-blitz/* /games/math-blitz/:splat 301
 /celebrity-arena/ /games/celebrity-arena/ 301
 /celebrity-arena/* /games/celebrity-arena/:splat 301
+/cozy-farm-pet/graveyard /games/cozy-farm-pet/ 301
+/cozy-farm-pet/graveyard/* /games/cozy-farm-pet/ 301
 /cozy-farm-pet/ /games/cozy-farm-pet/ 301
 /cozy-farm-pet/* /games/cozy-farm-pet/:splat 301
 /pixelated-planet/ /games/pixelated-planet/ 301

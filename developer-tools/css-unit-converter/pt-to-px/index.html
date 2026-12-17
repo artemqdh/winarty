@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert pt to px?","acceptedAnswer":{"@type":"Answer","text":"Divide by 0.75: 12pt ÷ 0.75 = 16px."}},{"@type":"Question","name":"What is 1pt in pixels?","acceptedAnswer":{"@type":"Answer","text":"1pt = 1.333px (or 4/3 px) at standard 96 DPI."}},{"@type":"Question","name":"Why do designers use pt?","acceptedAnswer":{"@type":"Answer","text":"pt is the standard unit for print — it maps directly to physical inches (72pt = 1in), making print layouts predictable across devices."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert pt to px?","acceptedAnswer":{"@type":"Answer","text":"Divide by 0.75: 12pt ÷ 0.75 = 16px."}},{"@type":"Question","name":"What is 1pt in pixels?","acceptedAnswer":{"@type":"Answer","text":"1pt = 1.333px (or 4/3 px) at standard 96 DPI."}},{"@type":"Question","name":"Why do designers use pt?","acceptedAnswer":{"@type":"Answer","text":"pt is the standard unit for print — it maps directly to physical inches (72pt = 1in), making print layouts predictable across devices."}},{"@type":"Question","name":"How many px is 72pt?","acceptedAnswer":{"@type":"Answer","text":"96px — because 72pt is exactly one inch and CSS px is 1/96 inch. This is why one inch in CSS equals both 72pt and 96px."}},{"@type":"Question","name":"Is pt-to-px the same as pt-to-rem?","acceptedAnswer":{"@type":"Answer","text":"Not quite — pt converts to an absolute px value, while rem depends on the user's root font-size. For fixed print dimensions, pt to px is exact; for scalable web layouts, convert through px to rem instead."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">PT to PX Converter</h1>
       <p class="page-subtitle">Convert CSS pt values to px — set your base font size and see the exact formula.</p>
+      <p>Print designers speak pt; screens speak px. Converting pt to px is how you bring print specs — business cards, brochure layouts, magazine grids — into web or presentation tools that only accept pixels. The conversion is constant: 1pt equals 1.333px at the CSS standard of 96dpi.</p>
 
       <section class="card tool-card" aria-label="PT to PX Converter">
 
@@ -176,6 +177,8 @@
         <h2>Converting pt to px</h2>
         <p>Converting pt to px divides by 0.75 — the inverse of px-to-pt. 12pt = 16px, 24pt = 32px, 9pt = 12px. You'll need this when translating print specifications (business cards, brochures, book layouts) into screen CSS, or when a designer hands you pt measurements that need to become pixels.</p>
         <p>The conversion assumes standard 96 DPI screen resolution — the CSS reference pixel. On high-DPI displays (Retina, 4K monitors), the physical size differs but the CSS pixel math stays the same. For print work, remember that pt values are absolute physical units: 12pt is always 1/6 inch regardless of screen.</p>
+        <p><strong>Worked example:</strong> A business card is 3.5 by 2 inches, which is 252 by 144pt. In pixels that is 336 by 192px — the standard digital business card size used across LinkedIn and email signatures.</p>
+        <p><strong>Why this specific conversion matters:</strong> Without this conversion, print dimensions stay locked in a world browsers cannot render. Translating pt to px lets you preview print layouts on screen accurately and catch overflow problems before sending files to a printer.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -186,6 +189,10 @@
         <p>1pt = 1.333px (or 4/3 px) at standard 96 DPI.</p>
         <h3>Why do designers use pt?</h3>
         <p>pt is the standard unit for print — it maps directly to physical inches (72pt = 1in), making print layouts predictable across devices.</p>
+        <h3>How many px is 72pt?</h3>
+        <p>96px — because 72pt is exactly one inch and CSS px is 1/96 inch. This is why one inch in CSS equals both 72pt and 96px.</p>
+        <h3>Is pt-to-px the same as pt-to-rem?</h3>
+        <p>Not quite — pt converts to an absolute px value, while rem depends on the user's root font-size. For fixed print dimensions, pt to px is exact; for scalable web layouts, convert through px to rem instead.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -204,6 +211,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../px-to-pt/index.html">PX to PT Converter</a></li>
+      <li><a href="../pt-to-rem/index.html">PT to REM Converter</a></li>
       <li><a href="../index.html">CSS Unit Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

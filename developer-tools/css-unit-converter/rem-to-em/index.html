@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"Is 1rem the same as 1em?","acceptedAnswer":{"@type":"Answer","text":"At the top level with matching base sizes, yes — 1:1. In nested contexts, em resolves differently due to parent font sizes."}},{"@type":"Question","name":"When should I use em instead of rem?","acceptedAnswer":{"@type":"Answer","text":"For component-internal scaling — padding, margins or font sizes that should respond to the component's own font size rather than the page root."}},{"@type":"Question","name":"Does this converter handle em compounding?","acceptedAnswer":{"@type":"Answer","text":"No — it uses the standard 1:1 simplification. Real em values depend on the full parent chain, which CSS resolves at render time."}}]
+    "mainEntity": [{"@type":"Question","name":"Is 1rem the same as 1em?","acceptedAnswer":{"@type":"Answer","text":"At the top level with matching base sizes, yes — 1:1. In nested contexts, em resolves differently due to parent font sizes."}},{"@type":"Question","name":"When should I use em instead of rem?","acceptedAnswer":{"@type":"Answer","text":"For component-internal scaling — padding, margins or font sizes that should respond to the component's own font size rather than the page root."}},{"@type":"Question","name":"Does this converter handle em compounding?","acceptedAnswer":{"@type":"Answer","text":"No — it uses the standard 1:1 simplification. Real em values depend on the full parent chain, which CSS resolves at render time."}},{"@type":"Question","name":"What parent font-size does em use?","acceptedAnswer":{"@type":"Answer","text":"em always resolves against the computed font-size of the parent element — not the element itself, and not the root. That is why the same em value can render differently in two components."}},{"@type":"Question","name":"Is rem-to-em conversion lossy?","acceptedAnswer":{"@type":"Answer","text":"No, it is a straight division: em equals rem times root px divided by parent px. The result is only context-dependent in the sense that em now follows the parent — if the parent font-size changes, the rendered size changes with it."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">REM to EM Converter</h1>
       <p class="page-subtitle">Convert CSS rem values to em — set your base font size and see the exact formula.</p>
+      <p>rem is the predictable cousin of em: it always measures from the root font-size, so 2rem is 32px no matter where the element sits. Converting rem to em is the move when you want a dimension to follow its component's font-size instead — like an icon that should grow when the button label does. This converter shows the exact em value for a given parent size.</p>
 
       <section class="card tool-card" aria-label="REM to EM Converter">
 
@@ -177,6 +178,8 @@
         <h2>Converting rem to em</h2>
         <p>Converting rem to em is the inverse of em-to-rem — also 1:1 at a consistent base: 1rem = 1em, 1.5rem = 1.5em, 0.75rem = 0.75em. The conversion is trivial because both are font-size-relative units; they only differ in what they're relative *to* (root vs parent).</p>
         <p>You'd convert rem to em when building self-contained components that should scale with their own context rather than the page root — a button whose padding grows with its own font-size, for example. Most design systems prefer rem everywhere for predictability, but em still earns its place in component-scoped typography and spacing.</p>
+        <p><strong>Worked example:</strong> A 1.5rem icon is 24px at the default 16px root. Inside a compact toolbar whose font-size is 14px, the equivalent em value is about 1.71em (24 divided by 14) — so the icon keeps its 24px size while still scaling if the toolbar text changes.</p>
+        <p><strong>Why this specific conversion matters:</strong> Component libraries often need both behaviors: layout spacing in rem for stability, and inner dimensions in em so icons, badges, and padding track the component's own type scale. Knowing the rem-to-em math lets you make that switch deliberately instead of guessing.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -187,6 +190,10 @@
         <p>For component-internal scaling — padding, margins or font sizes that should respond to the component's own font size rather than the page root.</p>
         <h3>Does this converter handle em compounding?</h3>
         <p>No — it uses the standard 1:1 simplification. Real em values depend on the full parent chain, which CSS resolves at render time.</p>
+        <h3>What parent font-size does em use?</h3>
+        <p>em always resolves against the computed font-size of the parent element — not the element itself, and not the root. That is why the same em value can render differently in two components.</p>
+        <h3>Is rem-to-em conversion lossy?</h3>
+        <p>No, it is a straight division: em equals rem times root px divided by parent px. The result is only context-dependent in the sense that em now follows the parent — if the parent font-size changes, the rendered size changes with it.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -205,6 +212,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../em-to-rem/index.html">EM to REM Converter</a></li>
+      <li><a href="../rem-to-px/index.html">REM to PX Converter</a></li>
       <li><a href="../index.html">CSS Unit Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

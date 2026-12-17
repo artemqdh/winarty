@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert octal to hex?","acceptedAnswer":{"@type":"Answer","text":"Convert octal to decimal first (powers of 8), then decimal to hex. 377 → 255 → 0xFF."}},{"@type":"Question","name":"What is 777 octal in hex?","acceptedAnswer":{"@type":"Answer","text":"0x1FF — 511 decimal expressed in hexadecimal."}},{"@type":"Question","name":"Why convert between octal and hex?","acceptedAnswer":{"@type":"Answer","text":"Both encode binary compactly; converting is useful when mixing legacy permission octal with modern hex notation."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert octal to hex?","acceptedAnswer":{"@type":"Answer","text":"Convert octal to decimal first (powers of 8), then decimal to hex. 377 → 255 → 0xFF."}},{"@type":"Question","name":"What is 777 octal in hex?","acceptedAnswer":{"@type":"Answer","text":"0x1FF — 511 decimal expressed in hexadecimal."}},{"@type":"Question","name":"Why convert between octal and hex?","acceptedAnswer":{"@type":"Answer","text":"Both encode binary compactly; converting is useful when mixing legacy permission octal with modern hex notation."}},{"@type":"Question","name":"Why did Unix pick octal for permissions?","acceptedAnswer":{"@type":"Answer","text":"Because 3 permission bits map perfectly to one octal digit — rwx is 111 binary, which is 7 octal. Hex nibbles do not align with the three-bit permission model."}},{"@type":"Question","name":"Is octal-to-hex commonly used?","acceptedAnswer":{"@type":"Answer","text":"Rarely in day-to-day work, but it appears when porting legacy systems, reading old documentation, or converting between Unix permission values and hex-based configuration formats."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">Octal to Hexadecimal Converter</h1>
       <p class="page-subtitle">Convert Octal values to hexadecimal — see the decimal intermediate step.</p>
+      <p>Octal and hex are both shorthand for binary — octal uses 3-bit groups, hex uses 4-bit groups. Converting between them matters in systems programming: Unix permissions are octal, but memory addresses, colors, and hash values are hex. The conversion routes through decimal or binary as the intermediate step.</p>
 
       <section class="card tool-card" aria-label="Octal to Hexadecimal Converter">
 
@@ -172,6 +173,8 @@
         <h2>Converting Octal to Hexadecimal</h2>
         <p>Converting octal to hex follows the same via-decimal path: octal → decimal (powers of 8) → hex. 377 octal = 255 decimal = 0xFF. The binary route also works — each octal digit is 3 bits, regroup into 4-bit nibbles for hex digits.</p>
         <p>Octal-to-hex conversions come up when working with legacy Unix permissions expressed in octal that need to be represented in modern hex notation, or when reading old documentation that mixes both bases. The math is identical to any base conversion — the converter handles the intermediate decimal step automatically.</p>
+        <p><strong>Worked example:</strong> Octal 17 equals decimal 15, which is 0xF in hex. For permissions, octal 644 (rw-r--r--) equals decimal 420 = 0x1A4 — rarely useful directly, but it shows how the same access bits appear in different notations across tools.</p>
+        <p><strong>Why this specific conversion matters:</strong> Different parts of the stack chose different bases: filesystems use octal for permissions, networking uses hex for MAC addresses, colors use hex. Octal-to-hex conversion lets you translate permission masks or legacy values into the notation modern tools actually display.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -182,6 +185,10 @@
         <p>0x1FF — 511 decimal expressed in hexadecimal.</p>
         <h3>Why convert between octal and hex?</h3>
         <p>Both encode binary compactly; converting is useful when mixing legacy permission octal with modern hex notation.</p>
+        <h3>Why did Unix pick octal for permissions?</h3>
+        <p>Because 3 permission bits map perfectly to one octal digit — rwx is 111 binary, which is 7 octal. Hex nibbles do not align with the three-bit permission model.</p>
+        <h3>Is octal-to-hex commonly used?</h3>
+        <p>Rarely in day-to-day work, but it appears when porting legacy systems, reading old documentation, or converting between Unix permission values and hex-based configuration formats.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -200,6 +207,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../hex-to-octal/index.html">Hex to Octal Converter</a></li>
+      <li><a href="../decimal-to-octal/index.html">Decimal to Octal Converter</a></li>
       <li><a href="../index.html">Number Base Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert rem to pt?","acceptedAnswer":{"@type":"Answer","text":"First convert rem to px (× base font size), then px to pt (× 0.75). At 16px base: 1rem → 16px → 12pt."}},{"@type":"Question","name":"Is 1rem equal to 12pt?","acceptedAnswer":{"@type":"Answer","text":"Only at a 16px root font size — 1rem = 16px = 12pt. Change the base and the equivalence shifts."}},{"@type":"Question","name":"When would I need rem to pt?","acceptedAnswer":{"@type":"Answer","text":"When translating web-based designs into print specifications, or writing @media print rules in a rem-based codebase."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert rem to pt?","acceptedAnswer":{"@type":"Answer","text":"First convert rem to px (× base font size), then px to pt (× 0.75). At 16px base: 1rem → 16px → 12pt."}},{"@type":"Question","name":"Is 1rem equal to 12pt?","acceptedAnswer":{"@type":"Answer","text":"Only at a 16px root font size — 1rem = 16px = 12pt. Change the base and the equivalence shifts."}},{"@type":"Question","name":"When would I need rem to pt?","acceptedAnswer":{"@type":"Answer","text":"When translating web-based designs into print specifications, or writing @media print rules in a rem-based codebase."}},{"@type":"Question","name":"Why do printers use pt instead of px?","acceptedAnswer":{"@type":"Answer","text":"Because pt is an absolute physical unit — 72 per inch — while px is a relative screen unit that changes meaning with device pixel ratio. Print has no pixels, so the industry standardized on points and inches."}},{"@type":"Question","name":"Does the browser's root font-size affect rem-to-pt?","acceptedAnswer":{"@type":"Answer","text":"Yes — rem depends on the root font-size, so the pt equivalent shifts if the user changes it. For print stylesheets, pt or physical units like in and cm are safer because they ignore screen font scaling entirely."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">REM to PT Converter</h1>
       <p class="page-subtitle">Convert CSS rem values to pt — set your base font size and see the exact formula.</p>
+      <p>Points are the native unit of print — browsers map 1pt to exactly 1/72 of an inch, while rem is rooted in screen pixels. Converting rem to pt matters when you write print stylesheets with @media print or translate a screen spec into a document layout. At the standard 96dpi screen density, 1rem (16px) equals 12pt.</p>
 
       <section class="card tool-card" aria-label="REM to PT Converter">
 
@@ -177,6 +178,8 @@
         <h2>Converting rem to pt</h2>
         <p>Converting rem to pt is a two-step journey through pixels: rem → px (multiply by base font size) → pt (multiply by 0.75). At a 16px base, 1rem = 16px = 12pt, 1.5rem = 24px = 18pt. This conversion matters for teams bridging web designs and print deliverables — or for developers writing print media queries who think in rem but need pt.</p>
         <p>Because rem is relative and pt is absolute, this conversion only produces fixed values for a given base size. If your root font size changes, the pt equivalent changes too — which is usually what you want (consistent scaling) but worth remembering when print output must match screen exactly.</p>
+        <p><strong>Worked example:</strong> A 2.5rem heading is 40px on screen, which is 30pt in print terms (40 times 0.75). If a print stylesheet targets 24pt body text, that is 32px — or 2rem at the default root size.</p>
+        <p><strong>Why this specific conversion matters:</strong> Print and screen disagree about everything: a pixel-perfect web layout rarely survives paper. Working in pt for print CSS keeps dimensions tied to physical inches, so a 6.5-inch-wide document column stays 6.5 inches regardless of the user's screen resolution.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -187,6 +190,10 @@
         <p>Only at a 16px root font size — 1rem = 16px = 12pt. Change the base and the equivalence shifts.</p>
         <h3>When would I need rem to pt?</h3>
         <p>When translating web-based designs into print specifications, or writing @media print rules in a rem-based codebase.</p>
+        <h3>Why do printers use pt instead of px?</h3>
+        <p>Because pt is an absolute physical unit — 72 per inch — while px is a relative screen unit that changes meaning with device pixel ratio. Print has no pixels, so the industry standardized on points and inches.</p>
+        <h3>Does the browser's root font-size affect rem-to-pt?</h3>
+        <p>Yes — rem depends on the root font-size, so the pt equivalent shifts if the user changes it. For print stylesheets, pt or physical units like in and cm are safer because they ignore screen font scaling entirely.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -205,6 +212,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../pt-to-rem/index.html">PT to REM Converter</a></li>
+      <li><a href="../rem-to-px/index.html">REM to PX Converter</a></li>
       <li><a href="../index.html">CSS Unit Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

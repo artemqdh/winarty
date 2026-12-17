@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"Is 1em the same as 1rem?","acceptedAnswer":{"@type":"Answer","text":"Only when the parent font size equals the root size. In nested layouts they diverge — em compounds, rem doesn't."}},{"@type":"Question","name":"Should I convert em to rem?","acceptedAnswer":{"@type":"Answer","text":"Generally yes for font sizes and spacing — rem is more predictable. Keep em only for intentional component-relative scaling."}},{"@type":"Question","name":"What does this converter assume for em to rem?","acceptedAnswer":{"@type":"Answer","text":"A 1:1 ratio with a consistent base — the standard simplification. Real-world em values depend on their parent context."}}]
+    "mainEntity": [{"@type":"Question","name":"Is 1em the same as 1rem?","acceptedAnswer":{"@type":"Answer","text":"Only when the parent font size equals the root size. In nested layouts they diverge — em compounds, rem doesn't."}},{"@type":"Question","name":"Should I convert em to rem?","acceptedAnswer":{"@type":"Answer","text":"Generally yes for font sizes and spacing — rem is more predictable. Keep em only for intentional component-relative scaling."}},{"@type":"Question","name":"What does this converter assume for em to rem?","acceptedAnswer":{"@type":"Answer","text":"A 1:1 ratio with a consistent base — the standard simplification. Real-world em values depend on their parent context."}},{"@type":"Question","name":"When should I keep em instead of converting to rem?","acceptedAnswer":{"@type":"Answer","text":"Keep em for properties that should scale with the element's own font-size — things like icon sizing, letter-spacing, or button padding that should grow when the button text gets bigger. Those are cases where parent-relative behavior is a feature, not a bug."}},{"@type":"Question","name":"Does converting em to rem change how the page looks?","acceptedAnswer":{"@type":"Answer","text":"At the top level of the DOM, no — 1em equals 1rem when the parent font-size matches the root. The difference only appears inside nested elements whose ancestors set a different font-size, which is where rem removes the ambiguity."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">EM to REM Converter</h1>
       <p class="page-subtitle">Convert CSS em values to rem — set your base font size and see the exact formula.</p>
+      <p>em units resolve against the nearest parent's font-size, which makes them powerful for component-relative scaling but unpredictable across deep layouts. rem always measures from the root, so converting em to rem gives you spacing that stays stable no matter how nested the element is. Reach for this when you are standardizing a stylesheet or debugging a layout that drifts inside components.</p>
 
       <section class="card tool-card" aria-label="EM to REM Converter">
 
@@ -177,6 +178,8 @@
         <h2>Converting em to rem</h2>
         <p>Converting em to rem is technically 1:1 at the same base — 1em = 1rem when the parent font size equals the root font size. This converter treats them as equivalent, which is the standard simplification: 0.5em = 0.5rem, 1.25em = 1.25rem, 2em = 2rem.</p>
         <p>The real difference is contextual: em resolves against the parent element's font-size while rem always uses the root. In deeply nested components, em values can drift far from their rem equivalents due to compounding. If you're standardizing a codebase, converting em to rem is usually the right move — it eliminates the compounding surprises while keeping the same visual size at the top level.</p>
+        <p><strong>Worked example:</strong> A card sets font-size: 20px and padding: 0.75em — that renders as 15px of padding. Converted to rem at a 16px root, 0.75rem is only 12px. The two values look interchangeable until the parent font-size stops being 16px, which is exactly when em surprises you.</p>
+        <p><strong>Why this specific conversion matters:</strong> Design systems and accessibility both favor rem: users who increase their browser's default font size expect the whole page to scale proportionally. em-based padding inside a scaled component can compound and break alignment, while rem values keep every spacing token predictable.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -187,6 +190,10 @@
         <p>Generally yes for font sizes and spacing — rem is more predictable. Keep em only for intentional component-relative scaling.</p>
         <h3>What does this converter assume for em to rem?</h3>
         <p>A 1:1 ratio with a consistent base — the standard simplification. Real-world em values depend on their parent context.</p>
+        <h3>When should I keep em instead of converting to rem?</h3>
+        <p>Keep em for properties that should scale with the element's own font-size — things like icon sizing, letter-spacing, or button padding that should grow when the button text gets bigger. Those are cases where parent-relative behavior is a feature, not a bug.</p>
+        <h3>Does converting em to rem change how the page looks?</h3>
+        <p>At the top level of the DOM, no — 1em equals 1rem when the parent font-size matches the root. The difference only appears inside nested elements whose ancestors set a different font-size, which is where rem removes the ambiguity.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -205,6 +212,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../rem-to-em/index.html">REM to EM Converter</a></li>
+      <li><a href="../px-to-rem/index.html">PX to REM Converter</a></li>
       <li><a href="../index.html">CSS Unit Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

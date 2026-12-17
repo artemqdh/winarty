@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How many px is 1rem?","acceptedAnswer":{"@type":"Answer","text":"16px at the default browser setting. If your CSS sets a different root font size, 1rem equals that value instead."}},{"@type":"Question","name":"How do I convert rem to px?","acceptedAnswer":{"@type":"Answer","text":"Multiply the rem value by your base font size. 2rem × 16 = 32px."}},{"@type":"Question","name":"Why does my rem value look different than expected?","acceptedAnswer":{"@type":"Answer","text":"Your root font size probably isn't 16px — check html { font-size } in your CSS or the user's browser settings."}}]
+    "mainEntity": [{"@type":"Question","name":"How many px is 1rem?","acceptedAnswer":{"@type":"Answer","text":"16px at the default browser setting. If your CSS sets a different root font size, 1rem equals that value instead."}},{"@type":"Question","name":"How do I convert rem to px?","acceptedAnswer":{"@type":"Answer","text":"Multiply the rem value by your base font size. 2rem × 16 = 32px."}},{"@type":"Question","name":"Why does my rem value look different than expected?","acceptedAnswer":{"@type":"Answer","text":"Your root font size probably isn't 16px — check html { font-size } in your CSS or the user's browser settings."}},{"@type":"Question","name":"Why is 1rem equal to 16px?","acceptedAnswer":{"@type":"Answer","text":"16px is the browser default for the root font-size — the value html inherits before any CSS changes it. That is a convention, not a law: set html font-size to 62.5% and 1rem becomes 10px."}},{"@type":"Question","name":"Do rem values work in media queries?","acceptedAnswer":{"@type":"Answer","text":"Yes — and that is their superpower. A breakpoint written as min-width: 48rem scales with the user's font settings, so people who enlarge text get breakpoints that match their reality instead of a fixed pixel count."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">REM to PX Converter</h1>
       <p class="page-subtitle">Convert CSS rem values to px — set your base font size and see the exact formula.</p>
+      <p>rem is the web's scalable unit, but px is what designers mock up and what many developers still think in. Converting rem to px is mostly a translation exercise: at the default 16px root, multiply rem by 16 — 1.5rem becomes 24px. It is essential for media queries, canvas drawing, and handing specs to teammates.</p>
 
       <section class="card tool-card" aria-label="REM to PX Converter">
 
@@ -177,6 +178,8 @@
         <h2>Converting rem to px</h2>
         <p>Converting rem back to px is multiplication: multiply the rem value by your root font size. At the default 16px base, 1rem = 16px, 1.5rem = 24px, 0.5rem = 8px. This is the calculation you'll need when translating design mockups (usually in px) into rem-based CSS, or when debugging why a rem value renders at a specific pixel size.</p>
         <p>Remember that rem is relative — if your project sets html { font-size: 20px }, then 1rem = 20px, not 16px. Always check your root font size before converting. The converter above lets you set any base so you can match your project exactly rather than assuming the browser default.</p>
+        <p><strong>Worked example:</strong> A common tablet breakpoint is 48rem. At the default root that is 768px — the exact width where iPad portrait layouts kick in. If a designer gave you a 1024px artboard, the matching rem breakpoint is 64rem.</p>
+        <p><strong>Why this specific conversion matters:</strong> Browsers let users change the root font-size, which means rem values are fluid while px values are frozen. Knowing both representations helps you decide which to ship: rem for accessibility-friendly layout, px when you truly need a fixed pixel count like a canvas or image dimension.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -187,6 +190,10 @@
         <p>Multiply the rem value by your base font size. 2rem × 16 = 32px.</p>
         <h3>Why does my rem value look different than expected?</h3>
         <p>Your root font size probably isn't 16px — check html { font-size } in your CSS or the user's browser settings.</p>
+        <h3>Why is 1rem equal to 16px?</h3>
+        <p>16px is the browser default for the root font-size — the value html inherits before any CSS changes it. That is a convention, not a law: set html font-size to 62.5% and 1rem becomes 10px.</p>
+        <h3>Do rem values work in media queries?</h3>
+        <p>Yes — and that is their superpower. A breakpoint written as min-width: 48rem scales with the user's font settings, so people who enlarge text get breakpoints that match their reality instead of a fixed pixel count.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -205,6 +212,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../px-to-rem/index.html">PX to REM Converter</a></li>
+      <li><a href="../rem-to-em/index.html">REM to EM Converter</a></li>
       <li><a href="../index.html">CSS Unit Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

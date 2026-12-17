@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert hex to decimal?","acceptedAnswer":{"@type":"Answer","text":"Multiply each digit by powers of 16 and sum. 0x1A = 1×16 + 10×1 = 26."}},{"@type":"Question","name":"What is 0xFF in decimal?","acceptedAnswer":{"@type":"Answer","text":"255 — the largest value a single byte can hold."}},{"@type":"Question","name":"Does this converter accept 0x prefixes?","acceptedAnswer":{"@type":"Answer","text":"Yes — a leading 0x is stripped automatically before conversion."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert hex to decimal?","acceptedAnswer":{"@type":"Answer","text":"Multiply each digit by powers of 16 and sum. 0x1A = 1×16 + 10×1 = 26."}},{"@type":"Question","name":"What is 0xFF in decimal?","acceptedAnswer":{"@type":"Answer","text":"255 — the largest value a single byte can hold."}},{"@type":"Question","name":"Does this converter accept 0x prefixes?","acceptedAnswer":{"@type":"Answer","text":"Yes — a leading 0x is stripped automatically before conversion."}},{"@type":"Question","name":"How do I convert hex to decimal by hand?","acceptedAnswer":{"@type":"Answer","text":"Multiply each digit by its place value — 16^0 is 1, 16^1 is 16, 16^2 is 256, 16^3 is 4096 — and sum. So 0x1A is 1 times 16 plus 10 times 1, which is 26."}},{"@type":"Question","name":"Why do colors use hex instead of decimal?","acceptedAnswer":{"@type":"Answer","text":"Because each channel is exactly 0 to 255, which fits two hex digits perfectly (00 to FF). Decimal would need three digits per channel — the same color as decimal RGB is 255, 87, 51, clunkier to read and write."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">Hexadecimal to Decimal Converter</h1>
       <p class="page-subtitle">Convert Hexadecimal values to decimal — see the decimal intermediate step.</p>
+      <p>Hex is how programmers write numbers compactly; decimal is how the rest of the world reads them. Converting hex to decimal matters for colors — each channel is 0 to 255 — memory addresses, ASCII values, and any spec sheet that mixes notations. Each hex digit is a power-of-16 place value: 16^0, 16^1, 16^2, and so on.</p>
 
       <section class="card tool-card" aria-label="Hexadecimal to Decimal Converter">
 
@@ -173,6 +174,8 @@
         <h2>Converting Hexadecimal to Decimal</h2>
         <p>Converting hexadecimal to decimal means expanding place values: each digit is multiplied by a power of 16, starting from the right. 0xFF = 15×16 + 15×1 = 255. 0x1A = 1×16 + 10 = 26. This is the inverse of decimal-to-hex and the first step when you need to do math on hex values.</p>
         <p>You will meet hex constantly: #FF5733 is an orange-red color, file permissions like 0x755 describe Unix access rights, and error codes are often hex. If a hex value ever looks mysterious, converting to decimal reveals its actual magnitude — FF is just 255, a single byte at maximum.</p>
+        <p><strong>Worked example:</strong> The color #FF5733 as a decimal integer is 0xFF5733 = 16,729,395. Simpler examples: 0xFF is 255, 0x10 is 16, 0x100 is 256. ASCII letter A is 0x41 = 65 decimal — the value you will see in every character-encoding table.</p>
+        <p><strong>Why this specific conversion matters:</strong> Mixed-notation bugs are classic: a config says color 0x1E90FF but the API wants rgb(30,144,255). Hex-to-decimal is the first step in that chain, and understanding place values makes the conversion doable by hand when you need to verify a tool's output.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -183,6 +186,10 @@
         <p>255 — the largest value a single byte can hold.</p>
         <h3>Does this converter accept 0x prefixes?</h3>
         <p>Yes — a leading 0x is stripped automatically before conversion.</p>
+        <h3>How do I convert hex to decimal by hand?</h3>
+        <p>Multiply each digit by its place value — 16^0 is 1, 16^1 is 16, 16^2 is 256, 16^3 is 4096 — and sum. So 0x1A is 1 times 16 plus 10 times 1, which is 26.</p>
+        <h3>Why do colors use hex instead of decimal?</h3>
+        <p>Because each channel is exactly 0 to 255, which fits two hex digits perfectly (00 to FF). Decimal would need three digits per channel — the same color as decimal RGB is 255, 87, 51, clunkier to read and write.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -201,6 +208,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../decimal-to-hex/index.html">Decimal to Hex Converter</a></li>
+      <li><a href="../hex-to-octal/index.html">Hex to Octal Converter</a></li>
       <li><a href="../index.html">Number Base Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

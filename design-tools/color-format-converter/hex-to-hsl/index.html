@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert HEX to HSL?","acceptedAnswer":{"@type":"Answer","text":"Convert HEX to RGB first, then apply the RGB-to-HSL formula. #FF5733 → rgb(255,87,51) → hsl(11, 100%, 60%)."}},{"@type":"Question","name":"What is HSL(0, 100%, 50%)?","acceptedAnswer":{"@type":"Answer","text":"Pure red — hue 0 is red on the color wheel, 100% saturation is fully vivid, 50% lightness is the pure color."}},{"@type":"Question","name":"Why use HSL instead of HEX?","acceptedAnswer":{"@type":"Answer","text":"HSL makes color relationships intuitive — adjusting lightness or saturation produces predictable variations, unlike hex where you must recompute all three channels."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert HEX to HSL?","acceptedAnswer":{"@type":"Answer","text":"Convert HEX to RGB first, then apply the RGB-to-HSL formula. #FF5733 → rgb(255,87,51) → hsl(11, 100%, 60%)."}},{"@type":"Question","name":"What is HSL(0, 100%, 50%)?","acceptedAnswer":{"@type":"Answer","text":"Pure red — hue 0 is red on the color wheel, 100% saturation is fully vivid, 50% lightness is the pure color."}},{"@type":"Question","name":"Why use HSL instead of HEX?","acceptedAnswer":{"@type":"Answer","text":"HSL makes color relationships intuitive — adjusting lightness or saturation produces predictable variations, unlike hex where you must recompute all three channels."}},{"@type":"Question","name":"Why convert hex to HSL instead of just editing hex?","acceptedAnswer":{"@type":"Answer","text":"Because relationships are visible in HSL: hsl(210, 50%, 40%) and hsl(210, 50%, 60%) are obviously 'same blue, lighter and darker'. In hex those are #336699 and #6699CC — the pattern is not obvious."}},{"@type":"Question","name":"Does HSL lose precision vs hex?","acceptedAnswer":{"@type":"Answer","text":"Round-tripping through HSL can introduce tiny rounding differences since both formats store 8-bit-per-channel values. For practical web work the difference is invisible, but for print-critical brand colors, keep the original hex or CMYK value."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">HEX to HSL Converter</h1>
       <p class="page-subtitle">Convert HEX values to HSL — edit any field and all four formats stay in sync.</p>
+      <p>HEX describes color as a hex triplet; HSL describes it the way humans think — hue, saturation, lightness. Converting hex to hsl unlocks perceptual editing: 'make it 10% less saturated' is trivial in HSL but arithmetic in hex. It is the format behind CSS hsl() colors, color pickers, and design tokens.</p>
 
       <section class="card tool-card" aria-label="HEX to HSL Converter">
 
@@ -199,6 +200,8 @@
         <h2>Converting HEX to HSL</h2>
         <p>Converting HEX to HSL is a two-step journey: HEX → RGB → HSL. First expand the hex pairs into 0-255 RGB values, then apply the standard RGB-to-HSL algorithm — find max/min channels, compute lightness as their midpoint, saturation from the spread, and hue from which channel dominates. #FF0000 becomes hsl(0, 100%, 50%): pure red at full saturation and medium lightness.</p>
         <p>HSL is the designer's format — instead of thinking in light mixtures, you think in hue (the color family on a 360° wheel), saturation (vividness) and lightness (brightness). "Make it darker" means lowering L; "make it pastel" means lowering S. Converting HEX to HSL reveals this intuitive structure hidden inside every hex code.</p>
+        <p><strong>Worked example:</strong> #FF0000 is hsl(0, 100%, 50%) — pure red at full saturation and medium lightness. Brand blue #1E90FF becomes roughly hsl(210, 100%, 54%), which is why designers reach for HSL when they need 'the same blue but darker'.</p>
+        <p><strong>Why this specific conversion matters:</strong> HSL maps to how we describe colors in conversation — 'a muted sage green' is a lightness and saturation tweak, not a new hex code. Converting hex to hsl lets you iterate on colors intuitively before committing the final value to your stylesheet.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -209,6 +212,10 @@
         <p>Pure red — hue 0 is red on the color wheel, 100% saturation is fully vivid, 50% lightness is the pure color.</p>
         <h3>Why use HSL instead of HEX?</h3>
         <p>HSL makes color relationships intuitive — adjusting lightness or saturation produces predictable variations, unlike hex where you must recompute all three channels.</p>
+        <h3>Why convert hex to HSL instead of just editing hex?</h3>
+        <p>Because relationships are visible in HSL: hsl(210, 50%, 40%) and hsl(210, 50%, 60%) are obviously 'same blue, lighter and darker'. In hex those are #336699 and #6699CC — the pattern is not obvious.</p>
+        <h3>Does HSL lose precision vs hex?</h3>
+        <p>Round-tripping through HSL can introduce tiny rounding differences since both formats store 8-bit-per-channel values. For practical web work the difference is invisible, but for print-critical brand colors, keep the original hex or CMYK value.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -227,6 +234,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../hsl-to-hex/index.html">HSL to HEX Converter</a></li>
+      <li><a href="../hex-to-rgb/index.html">HEX to RGB Converter</a></li>
       <li><a href="../index.html">Color Format Converter</a></li>
       <li><a href="../../color-picker-converter/index.html">Color Picker &amp; Converter</a></li>
       <li><a href="../../css-gradient-generator/index.html">CSS Gradient Generator</a></li>

@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert RGB to HSL?","acceptedAnswer":{"@type":"Answer","text":"Find max/min of R,G,B; lightness = their average; saturation from the spread; hue from the dominant channel. rgb(255,0,0) → hsl(0,100%,50%)."}},{"@type":"Question","name":"What is the HSL of white?","acceptedAnswer":{"@type":"Answer","text":"hsl(0, 0%, 100%) — hue is irrelevant at zero saturation, and lightness is maximum."}},{"@type":"Question","name":"Why convert RGB to HSL?","acceptedAnswer":{"@type":"Answer","text":"HSL maps to how humans describe color — hue family, vividness, brightness — making it easier to adjust palettes intentionally."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert RGB to HSL?","acceptedAnswer":{"@type":"Answer","text":"Find max/min of R,G,B; lightness = their average; saturation from the spread; hue from the dominant channel. rgb(255,0,0) → hsl(0,100%,50%)."}},{"@type":"Question","name":"What is the HSL of white?","acceptedAnswer":{"@type":"Answer","text":"hsl(0, 0%, 100%) — hue is irrelevant at zero saturation, and lightness is maximum."}},{"@type":"Question","name":"Why convert RGB to HSL?","acceptedAnswer":{"@type":"Answer","text":"HSL maps to how humans describe color — hue family, vividness, brightness — making it easier to adjust palettes intentionally."}},{"@type":"Question","name":"What does the L in HSL actually mean?","acceptedAnswer":{"@type":"Answer","text":"Lightness — 0% is black, 100% is white, 50% is the purest version of the hue. It is not the same as brightness: hsl(0,100%,50%) is vivid red while hsl(0,100%,25%) is dark maroon."}},{"@type":"Question","name":"Why do my rgb-to-hsl results look slightly off?","acceptedAnswer":{"@type":"Answer","text":"Check your rounding — HSL values are often rounded to whole degrees and percents, which can shift the hex equivalent by a unit or two per channel. Keep full precision when converting back to rgb for exact matches."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">RGB to HSL Converter</h1>
       <p class="page-subtitle">Convert RGB values to HSL — edit any field and all four formats stay in sync.</p>
+      <p>rgb() is how computers store color; HSL is how humans describe it. Converting rgb to hsl turns 'rgb(70,130,180)' into something readable like 'a muted steel blue at hsl(207, 50%, 49%)' — making palettes easier to tweak, document, and reason about. It is the format behind CSS color pickers and design-system tokens.</p>
 
       <section class="card tool-card" aria-label="RGB to HSL Converter">
 
@@ -199,6 +200,8 @@
         <h2>Converting RGB to HSL</h2>
         <p>Converting RGB to HSL analyzes the channel relationships: lightness is the average of max and min channels, saturation measures how far the color sits from gray, and hue identifies which pure color it resembles. rgb(255, 0, 0) becomes hsl(0, 100%, 50%) — hue 0 is red, full saturation, mid lightness.</p>
         <p>This conversion matters when you receive colors as RGB (from APIs, canvas code, or design exports) and need to reason about them perceptually. "Is this color warm or cool?" is a hue question. "Is it muted or vivid?" is saturation. RGB-to-HSL exposes that structure — our tool shows it live as you type.</p>
+        <p><strong>Worked example:</strong> rgb(255, 0, 0) is hsl(0, 100%, 50%): red hue, full saturation, medium lightness. The dusty blue rgb(70, 130, 180) becomes roughly hsl(207, 50%, 49%) — and bumping that to hsl(207, 50%, 60%) gives you the lighter shade without touching hex.</p>
+        <p><strong>Why this specific conversion matters:</strong> When you are building a palette, HSL exposes the knobs that matter — hue for family, saturation for intensity, lightness for depth. Converting rgb to hsl lets you generate consistent shades and tints systematically instead of eyeballing hex values.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -209,6 +212,10 @@
         <p>hsl(0, 0%, 100%) — hue is irrelevant at zero saturation, and lightness is maximum.</p>
         <h3>Why convert RGB to HSL?</h3>
         <p>HSL maps to how humans describe color — hue family, vividness, brightness — making it easier to adjust palettes intentionally.</p>
+        <h3>What does the L in HSL actually mean?</h3>
+        <p>Lightness — 0% is black, 100% is white, 50% is the purest version of the hue. It is not the same as brightness: hsl(0,100%,50%) is vivid red while hsl(0,100%,25%) is dark maroon.</p>
+        <h3>Why do my rgb-to-hsl results look slightly off?</h3>
+        <p>Check your rounding — HSL values are often rounded to whole degrees and percents, which can shift the hex equivalent by a unit or two per channel. Keep full precision when converting back to rgb for exact matches.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -227,6 +234,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../hsl-to-rgb/index.html">HSL to RGB Converter</a></li>
+      <li><a href="../rgb-to-hex/index.html">RGB to HEX Converter</a></li>
       <li><a href="../index.html">Color Format Converter</a></li>
       <li><a href="../../color-picker-converter/index.html">Color Picker &amp; Converter</a></li>
       <li><a href="../../css-gradient-generator/index.html">CSS Gradient Generator</a></li>

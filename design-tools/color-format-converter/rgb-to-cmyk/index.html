@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert RGB to CMYK?","acceptedAnswer":{"@type":"Answer","text":"K = 1 − max(R,G,B); then C = (1−R−K)/(1−K), same for M and Y — all as percentages. rgb(255,0,0) → cmyk(0%,100%,100%,0%)."}},{"@type":"Question","name":"What CMYK is pure white?","acceptedAnswer":{"@type":"Answer","text":"cmyk(0%, 0%, 0%, 0%) — no ink at all, paper shows through."}},{"@type":"Question","name":"Is RGB-to-CMYK conversion lossy?","acceptedAnswer":{"@type":"Answer","text":"Mathematically it is a bijection within gamut, but real printing adds dot gain and ink limits, so expect slight shifts on press."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert RGB to CMYK?","acceptedAnswer":{"@type":"Answer","text":"K = 1 − max(R,G,B); then C = (1−R−K)/(1−K), same for M and Y — all as percentages. rgb(255,0,0) → cmyk(0%,100%,100%,0%)."}},{"@type":"Question","name":"What CMYK is pure white?","acceptedAnswer":{"@type":"Answer","text":"cmyk(0%, 0%, 0%, 0%) — no ink at all, paper shows through."}},{"@type":"Question","name":"Is RGB-to-CMYK conversion lossy?","acceptedAnswer":{"@type":"Answer","text":"Mathematically it is a bijection within gamut, but real printing adds dot gain and ink limits, so expect slight shifts on press."}},{"@type":"Question","name":"Why does rgb(0,0,0) not convert to pure black ink?","acceptedAnswer":{"@type":"Answer","text":"It does in theory — rgb(0,0,0) gives cmyk(0,0,0,100), all black. But printers rarely use K-only black for large areas because it can look washed out; that is why rich black recipes exist."}},{"@type":"Question","name":"Can CMYK percentages exceed 100%?","acceptedAnswer":{"@type":"Answer","text":"Each channel maxes at 100%, but total ink coverage can reach 400% if you sum all four. Real presses cap it around 300 to 320% to avoid drying problems — the converter shows the naive mathematical values, not press limits."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">RGB to CMYK Converter</h1>
       <p class="page-subtitle">Convert RGB values to CMYK — edit any field and all four formats stay in sync.</p>
+      <p>RGB powers every screen; CMYK powers every press. Converting rgb() values to CMYK percentages is the first step in preparing a web design for print — packaging, brochures, or merch. The formula extracts black (K) first, then splits the remaining color into cyan, magenta, and yellow.</p>
 
       <section class="card tool-card" aria-label="RGB to CMYK Converter">
 
@@ -199,6 +200,8 @@
         <h2>Converting RGB to CMYK</h2>
         <p>Converting RGB to CMYK applies the subtractive formula: K = 1 − max(R,G,B), then each of C, M, Y equals (1 − channel − K) ÷ (1 − K). rgb(255, 0, 0) becomes cmyk(0%, 100%, 100%, 0%) — full magenta and yellow ink, no cyan, no black. White becomes all zeros; black becomes K=100%.</p>
         <p>This conversion is what happens inside your printer driver when you send an RGB image — the driver approximates CMYK values for the press. Designers use RGB-to-CMYK to preview how screen colors will print before committing ink. Expect shifts: neon RGB greens often map to muddy CMYK equivalents.</p>
+        <p><strong>Worked example:</strong> rgb(255, 0, 0) — the CSS pure red — becomes cmyk(0%, 100%, 100%, 0%): no cyan, full magenta, full yellow, no black. A softer web color like rgb(70, 130, 180) steel blue lands near cmyk(61%, 28%, 0%, 29%).</p>
+        <p><strong>Why this specific conversion matters:</strong> Print shops quote and proof in CMYK, so handing them rgb values means they guess your intent. Converting first lets you spot problems early — a neon rgb green that needs extreme ink coverage will get flagged long before press time.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -209,6 +212,10 @@
         <p>cmyk(0%, 0%, 0%, 0%) — no ink at all, paper shows through.</p>
         <h3>Is RGB-to-CMYK conversion lossy?</h3>
         <p>Mathematically it is a bijection within gamut, but real printing adds dot gain and ink limits, so expect slight shifts on press.</p>
+        <h3>Why does rgb(0,0,0) not convert to pure black ink?</h3>
+        <p>It does in theory — rgb(0,0,0) gives cmyk(0,0,0,100), all black. But printers rarely use K-only black for large areas because it can look washed out; that is why rich black recipes exist.</p>
+        <h3>Can CMYK percentages exceed 100%?</h3>
+        <p>Each channel maxes at 100%, but total ink coverage can reach 400% if you sum all four. Real presses cap it around 300 to 320% to avoid drying problems — the converter shows the naive mathematical values, not press limits.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -227,6 +234,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../cmyk-to-rgb/index.html">CMYK to RGB Converter</a></li>
+      <li><a href="../rgb-to-hex/index.html">RGB to HEX Converter</a></li>
       <li><a href="../index.html">Color Format Converter</a></li>
       <li><a href="../../color-picker-converter/index.html">Color Picker &amp; Converter</a></li>
       <li><a href="../../css-gradient-generator/index.html">CSS Gradient Generator</a></li>

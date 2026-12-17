@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert CMYK to RGB?","acceptedAnswer":{"@type":"Answer","text":"R = 255(1−C)(1−K), G = 255(1−M)(1−K), B = 255(1−Y)(1−K). cmyk(0,100,100,0) → rgb(255,0,0)."}},{"@type":"Question","name":"What RGB is cmyk(0%, 0%, 0%, 100%)?","acceptedAnswer":{"@type":"Answer","text":"rgb(0, 0, 0) — the K channel multiplies all channels to zero."}},{"@type":"Question","name":"Is CMYK-to-RGB always accurate?","acceptedAnswer":{"@type":"Answer","text":"The math is exact, but converting CMYK back can produce colors that were out of the original RGB gamut — the round-trip is lossy for saturated colors."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert CMYK to RGB?","acceptedAnswer":{"@type":"Answer","text":"R = 255(1−C)(1−K), G = 255(1−M)(1−K), B = 255(1−Y)(1−K). cmyk(0,100,100,0) → rgb(255,0,0)."}},{"@type":"Question","name":"What RGB is cmyk(0%, 0%, 0%, 100%)?","acceptedAnswer":{"@type":"Answer","text":"rgb(0, 0, 0) — the K channel multiplies all channels to zero."}},{"@type":"Question","name":"Is CMYK-to-RGB always accurate?","acceptedAnswer":{"@type":"Answer","text":"The math is exact, but converting CMYK back can produce colors that were out of the original RGB gamut — the round-trip is lossy for saturated colors."}},{"@type":"Question","name":"Why does CMYK black look different from screen black?","acceptedAnswer":{"@type":"Answer","text":"Printer 'black' often means K-only ink, which can look grayish on uncoated paper — that is why rich black mixes all four inks. On screen, rgb(0,0,0) is absolute black because pixels simply turn off."}},{"@type":"Question","name":"Does CMYK-to-RGB need an ICC profile?","acceptedAnswer":{"@type":"Answer","text":"For production accuracy, yes — real conversions depend on the paper, ink, and press. This converter uses the standard mathematical formula, which is fine for web previews but not a substitute for a color-managed proof."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">CMYK to RGB Converter</h1>
       <p class="page-subtitle">Convert CMYK values to RGB — edit any field and all four formats stay in sync.</p>
+      <p>CMYK is print language; RGB is screen language. Converting CMYK percentages to rgb() values lets you preview how a printed color will look digitally — essential when a brand guideline gives you CMYK specs but your website needs CSS colors. The conversion assumes standard ink behavior without color-management profiles.</p>
 
       <section class="card tool-card" aria-label="CMYK to RGB Converter">
 
@@ -199,6 +200,8 @@
         <h2>Converting CMYK to RGB</h2>
         <p>Converting CMYK to RGB applies the additive inverse: each channel equals 255 × (1 − ink) × (1 − K). cmyk(0%, 100%, 100%, 0%) gives R = 255 × 1 × 1 = 255, G = 255 × 0 × 1 = 0, B = 255 × 0 × 1 = 0 → rgb(255, 0, 0). Full ink on a channel zeroes it out; K multiplies everything down.</p>
         <p>You need this when taking print artwork to screen — a CMYK swatch book color becomes an RGB value for your website or app. The conversion is straightforward math, but remember it produces the *theoretical* RGB equivalent, not necessarily what a specific printer achieved. For brand-critical colors, always request a physical proof.</p>
+        <p><strong>Worked example:</strong> cmyk(0%, 100%, 100%, 0%) — the printer's pure red — becomes rgb(255, 0, 0) = #FF0000. A common process black cmyk(0,0,0,100) maps to rgb(0,0,0), while rich black cmyk(60,40,40,100) lands near rgb(20,15,14) — visibly warmer than true black.</p>
+        <p><strong>Why this specific conversion matters:</strong> Print and screen disagree about 'the same' color because ink subtracts light while screens add it. Converting CMYK to RGB before building a site prevents the classic 'the logo looks wrong online' problem — you catch the shift in the design phase, not after launch.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -209,6 +212,10 @@
         <p>rgb(0, 0, 0) — the K channel multiplies all channels to zero.</p>
         <h3>Is CMYK-to-RGB always accurate?</h3>
         <p>The math is exact, but converting CMYK back can produce colors that were out of the original RGB gamut — the round-trip is lossy for saturated colors.</p>
+        <h3>Why does CMYK black look different from screen black?</h3>
+        <p>Printer 'black' often means K-only ink, which can look grayish on uncoated paper — that is why rich black mixes all four inks. On screen, rgb(0,0,0) is absolute black because pixels simply turn off.</p>
+        <h3>Does CMYK-to-RGB need an ICC profile?</h3>
+        <p>For production accuracy, yes — real conversions depend on the paper, ink, and press. This converter uses the standard mathematical formula, which is fine for web previews but not a substitute for a color-managed proof.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -227,6 +234,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../rgb-to-cmyk/index.html">RGB to CMYK Converter</a></li>
+      <li><a href="../cmyk-to-hex/index.html">CMYK to HEX Converter</a></li>
       <li><a href="../index.html">Color Format Converter</a></li>
       <li><a href="../../color-picker-converter/index.html">Color Picker &amp; Converter</a></li>
       <li><a href="../../css-gradient-generator/index.html">CSS Gradient Generator</a></li>

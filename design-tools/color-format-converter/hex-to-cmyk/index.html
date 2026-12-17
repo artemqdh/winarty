@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert HEX to CMYK?","acceptedAnswer":{"@type":"Answer","text":"Convert HEX to RGB, then apply the CMYK formula: K = 1 - max(R,G,B), then C/M/Y from remaining ink. #FF0000 → cmyk(0%, 100%, 100%, 0%)."}},{"@type":"Question","name":"What is CMYK in printing?","acceptedAnswer":{"@type":"Answer","text":"Cyan, Magenta, Yellow and Black inks — the subtractive model printers use. K (black) improves shadow density and reduces ink usage."}},{"@type":"Question","name":"Why do screen colors look different in print?","acceptedAnswer":{"@type":"Answer","text":"RGB is additive light; CMYK is subtractive ink. The CMYK gamut is smaller, so saturated screen colors cannot be reproduced exactly."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert HEX to CMYK?","acceptedAnswer":{"@type":"Answer","text":"Convert HEX to RGB, then apply the CMYK formula: K = 1 - max(R,G,B), then C/M/Y from remaining ink. #FF0000 → cmyk(0%, 100%, 100%, 0%)."}},{"@type":"Question","name":"What is CMYK in printing?","acceptedAnswer":{"@type":"Answer","text":"Cyan, Magenta, Yellow and Black inks — the subtractive model printers use. K (black) improves shadow density and reduces ink usage."}},{"@type":"Question","name":"Why do screen colors look different in print?","acceptedAnswer":{"@type":"Answer","text":"RGB is additive light; CMYK is subtractive ink. The CMYK gamut is smaller, so saturated screen colors cannot be reproduced exactly."}},{"@type":"Question","name":"Why does my hex color look different when printed?","acceptedAnswer":{"@type":"Answer","text":"Because screens emit light and printers absorb it. CMYK physically cannot reproduce the most saturated RGB colors — especially bright blues and greens — so the printer substitutes the closest mixable ink combination."}},{"@type":"Question","name":"Can every HEX color be converted to CMYK?","acceptedAnswer":{"@type":"Answer","text":"Mathematically yes, but not faithfully — out-of-gamut colors get clipped to the nearest printable value. The conversion is lossy in exactly the same way a photo loses detail when printed smaller than its pixel count."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">HEX to CMYK Converter</h1>
       <p class="page-subtitle">Convert HEX values to CMYK — edit any field and all four formats stay in sync.</p>
+      <p>HEX is how screens store color; CMYK is how printers lay down ink. Converting between them is not just a lookup — RGB is additive light while CMYK is subtractive ink, and the CMYK gamut is smaller, so some hex values cannot be printed exactly. This converter runs the full HEX to RGB to CMYK pipeline so you can see what your screen color becomes on paper.</p>
 
       <section class="card tool-card" aria-label="HEX to CMYK Converter">
 
@@ -199,6 +200,8 @@
         <h2>Converting HEX to CMYK</h2>
         <p>Converting HEX to CMYK crosses the screen-to-print divide: HEX → RGB → CMYK. The RGB-to-CMYK formula treats each channel as ink absorption — K (black) is 1 minus the brightest channel, then C, M and Y are the remaining ink needed. #00FF00 becomes approximately cmyk(100%, 0%, 100%, 0%) — pure process green.</p>
         <p>CMYK conversion matters for print design: a HEX green that looks electric on screen may print muddy because the CMYK gamut is narrower than RGB. Converting first lets you see the ink values a printer will actually attempt. Note that real-world CMYK involves ICC profiles and total-ink limits — this is the mathematical conversion, not a press simulation.</p>
+        <p><strong>Worked example:</strong> #FF0000 is pure red on screen: rgb(255,0,0). In CMYK that is cyan 0%, magenta 100%, yellow 100%, black 0% — full magenta plus full yellow ink. A brand blue like #1E90FF lands around cmyk(79%, 44%, 0%, 0%), noticeably duller in print.</p>
+        <p><strong>Why this specific conversion matters:</strong> Designers discover gamut problems too late — after the printer rejects a vivid screen color. Converting hex to CMYK during the design phase lets you adjust saturation early, so what you approve on screen is actually achievable with ink.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -209,6 +212,10 @@
         <p>Cyan, Magenta, Yellow and Black inks — the subtractive model printers use. K (black) improves shadow density and reduces ink usage.</p>
         <h3>Why do screen colors look different in print?</h3>
         <p>RGB is additive light; CMYK is subtractive ink. The CMYK gamut is smaller, so saturated screen colors cannot be reproduced exactly.</p>
+        <h3>Why does my hex color look different when printed?</h3>
+        <p>Because screens emit light and printers absorb it. CMYK physically cannot reproduce the most saturated RGB colors — especially bright blues and greens — so the printer substitutes the closest mixable ink combination.</p>
+        <h3>Can every HEX color be converted to CMYK?</h3>
+        <p>Mathematically yes, but not faithfully — out-of-gamut colors get clipped to the nearest printable value. The conversion is lossy in exactly the same way a photo loses detail when printed smaller than its pixel count.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -227,6 +234,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../cmyk-to-hex/index.html">CMYK to HEX Converter</a></li>
+      <li><a href="../rgb-to-hex/index.html">RGB to HEX Converter</a></li>
       <li><a href="../index.html">Color Format Converter</a></li>
       <li><a href="../../color-picker-converter/index.html">Color Picker &amp; Converter</a></li>
       <li><a href="../../css-gradient-generator/index.html">CSS Gradient Generator</a></li>
