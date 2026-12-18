@@ -56,7 +56,17 @@
         "name": "Does it work with scanned PDFs?",
         "acceptedAnswer": { "@type": "Answer", "text": "Yes — scanned PDFs are supported through built-in OCR (Optical Character Recognition) powered by Tesseract.js. When a scanned document is detected, an OCR option appears automatically. Note that OCR runs locally in your browser, can take a while on large documents, and accuracy depends on scan quality." }
       }
-    ]
+    ,
+      {
+        "@type": "Question",
+        "name": "Can I convert a password-protected PDF to Word?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Only if you can open it first — remove the password in a PDF viewer or with a dedicated unlock tool, then convert the unlocked file. The converter cannot bypass encryption because it has no way to decrypt files it cannot read." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a file size or page limit?",
+        "acceptedAnswer": { "@type": "Answer", "text": "There is no hard page limit — conversion speed depends on your device since everything runs locally. Very large scanned documents take longer because OCR processes each page as an image; a 100-page text PDF typically converts in seconds." }
+      }]
   }
   </script>
 <script type="application/ld+json">
@@ -136,6 +146,7 @@
       </nav>
 <h1 class="page-title">Free PDF to Word Converter</h1>
       <p class="page-subtitle">Convert PDF files to editable Word (.docx) documents instantly — free, private, and no uploads required.</p>
+      <p>PDF is the format institutions trust — contracts, invoices, and official forms all arrive as fixed-layout PDFs. But PDF was designed for printing, not editing: once a document is flattened into pages, changing a date or fixing a typo means starting over. Converting to Word (.docx) restores editability — you get real paragraphs, selectable text, and a file Word, Google Docs, and LibreOffice can all modify.</p>
 
       <!-- ===== Converter tool ===== -->
       <section class="card tool-card" aria-label="PDF to Word converter tool">
@@ -169,6 +180,10 @@
       </section>
 
       <!-- ===== FAQ ===== -->
+      <section class="card market-card" aria-label="About this tool">
+        <h2>From Fixed PDF to Editable Word</h2><p><strong>Worked example:</strong> A law firm receives a 5-page lease agreement as a PDF and needs to update the rent amount before sending it to a client. Retyping five pages risks introducing errors; converting to .docx takes seconds — the text becomes editable paragraphs, the rent figure gets corrected, and the revised document exports back to PDF for signature.</p><p><strong>Why this conversion matters:</strong> Most PDFs people need to edit are contracts, forms, and reports — documents where accuracy is non-negotiable. Word gives you find-and-replace, spell check, tracked changes, and the ability to merge data — none of which exist inside a PDF viewer. The conversion is the bridge between 'document you can read' and 'document you can change'.</p><p>For the reverse direction — turning an editable draft into a shareable fixed file — use the <a href="../word-to-pdf/index.html">Word to PDF converter</a>. If you only need the text without formatting, the <a href="../pdf-to-markdown/index.html">PDF to Markdown converter</a> extracts clean plain text for notes and documentation.</p>
+      </section>
+
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>Is it safe to convert my PDF here?</h3>
@@ -177,6 +192,10 @@
         <p>The converter extracts the text content of your PDF into an editable .docx file. It preserves paragraph structure and line breaks, but complex layouts, custom fonts, columns, and embedded images may not transfer perfectly — PDF is a fixed-layout format, so some manual cleanup may be needed.</p>
         <h3>Does it work with scanned PDFs?</h3>
         <p>Yes — scanned PDFs are supported through built-in OCR (Optical Character Recognition) powered by Tesseract.js. When a scanned document is detected, an OCR option appears automatically. Note that OCR runs locally in your browser, can take a while on large documents, and accuracy depends on scan quality.</p>
+        <h3>Can I convert a password-protected PDF to Word?</h3>
+        <p>Only if you can open it first — remove the password in a PDF viewer or with a dedicated unlock tool, then convert the unlocked file. The converter cannot bypass encryption because it has no way to decrypt files it cannot read.</p>
+        <h3>Is there a file size or page limit?</h3>
+        <p>There is no hard page limit — conversion speed depends on your device since everything runs locally. Very large scanned documents take longer because OCR processes each page as an image; a 100-page text PDF typically converts in seconds.</p>
       </section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Calculate Combinations (nCr) and Permutations (nPr) | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Learn the difference between combinations and permutations, the nCr and nPr formulas, and how to calculate them step by step. Free guide." />
+  <link rel="canonical" href="https://winarty.com/blog/how-to-calculate-combinations/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Calculate Combinations and Permutations",
+    "description": "Learn the difference between combinations and permutations, the nCr and nPr formulas, and how to calculate them step by step. Free guide.",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "author": { "@type": "Organization", "name": "Winarty", "url": "https://winarty.com/" },
+    "publisher": { "@type": "Organization", "name": "Winarty", "url": "https://winarty.com/" },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://winarty.com/blog/how-to-calculate-combinations/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between nCr and nPr?",
+        "acceptedAnswer": { "@type": "Answer", "text": "nCr (combinations) counts groups where order does not matter — C(5,2) = 10. nPr (permutations) counts arrangements where order matters — P(5,2) = 20. Every combination of r items can be arranged in r! orders, so P(n,r) = C(n,r) × r!." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I calculate n choose k by hand?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Use C(n,r) = n! / (r! × (n−r)!). Cancel shared factors first to keep numbers small: for 7 choose 3, compute (7×6×5)/(3×2×1) = 35. For larger values, a calculator or our combination tool saves time and avoids arithmetic slips." }
+      },
+      {
+        "@type": "Question",
+        "name": "When should I use permutations instead of combinations?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Use permutations whenever reordering the same items creates a different outcome — rankings, passwords, seating charts, license plates, or electing distinct roles like president and treasurer from the same group." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://winarty.com/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "How to Calculate Combinations and Permutations", "item": "https://winarty.com/blog/how-to-calculate-combinations/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Blog</small>
+        </span>
+      </a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../../developer-tools/index.html">Developer Tools</a>
+            <a href="../../file-tools/index.html">File & PDF Tools</a>
+            <a href="../../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../../text-tools/index.html">Text & Writing Tools</a>
+            <a href="../../calculators/index.html">Calculators</a>
+            <a href="../../design-tools/index.html">Design Tools</a>
+            <a href="../../productivity/index.html">Productivity</a>
+            <a href="../../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-5" aria-label="Categories">
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File & PDF Tools</a>
+        <a href="../../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../../text-tools/index.html">Text & Writing Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../design-tools/index.html">Design Tools</a>
+        <a href="../../productivity/index.html">Productivity</a>
+        <a href="../../games/index.html">Games</a>
+      </nav>
+    </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-5');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Blog</a>
+        <span class="sep">/</span>
+        <span class="current">How to Calculate Combinations and Permutations</span>
+      </nav>
+
+      <article class="card market-card article-body">
+        <h1 class="page-title article-title">How to Calculate Combinations and Permutations</h1>
+        <p class="article-meta">By the Winarty team &middot; December 18, 2026</p>
+
+      <h2>Combinations vs Permutations: The One Question That Matters</h2>
+      <p>Every counting problem boils down to a single question: <strong>does order matter?</strong> If you are choosing 3 people for a committee, Alice-Bob-Carol is the same committee as Carol-Bob-Alice — order does not matter, so you want a <strong>combination</strong>. If you are arranging those same 3 people on a podium for 1st, 2nd, and 3rd place, order absolutely matters — that is a <strong>permutation</strong>.</p>
+      <p>That single distinction is the entire difference between the two formulas. Combinations count groups; permutations count arrangements. Get this right and the formulas below do the rest.</p>
+
+      <h2>The Formulas</h2>
+      <p>A <strong>combination</strong>, written nCr or "n choose r", counts the number of ways to pick r items from a set of n without regard to order:</p>
+      <p><strong>C(n, r) = n! / (r! × (n − r)!)</strong></p>
+      <p>A <strong>permutation</strong>, written nPr, counts the number of ways to arrange r items chosen from n — where every ordering counts as different:</p>
+      <p><strong>P(n, r) = n! / (n − r)!</strong></p>
+      <p>The factorial (n!) means "multiply all whole numbers from 1 to n" — so 5! = 5 × 4 × 3 × 2 × 1 = 120. The formulas look intimidating, but they are just organized division.</p>
+
+      <h2>Worked Examples</h2>
+      <p><strong>5 choose 2:</strong> How many ways can you pick 2 toppings from 5 options? C(5,2) = 5! / (2! × 3!) = 120 / (2 × 6) = <strong>10</strong>. Order does not matter — pepperoni then mushroom is the same pizza as mushroom then pepperoni.</p>
+      <p><strong>6P3:</strong> How many ways can gold, silver, and bronze medals go to 6 swimmers? P(6,3) = 6! / 3! = 720 / 6 = <strong>120</strong>. Order matters here — first place is not the same as third.</p>
+      <p><strong>7 choose 3:</strong> How many 3-card hands from a 7-card deck? C(7,3) = 7! / (3! × 4!) = 5040 / (6 × 24) = <strong>35</strong>. This is the number you use in poker probability — any specific 3-card combination is 1 in 35.</p>
+
+      <h2>When Order Matters (and When It Doesn't)</h2>
+      <p>Use <strong>combinations</strong> for: committees, teams, lottery numbers, card hands, pizza toppings, study groups — anything where the group is defined by who is in it, not how they are arranged. Use <strong>permutations</strong> for: rankings, podium finishes, passwords, license plates, seating arrangements, and any sequence where position changes the outcome.</p>
+      <p>A useful shortcut: if swapping two items produces something you would consider "the same," it is a combination. If swapping produces a genuinely different result, it is a permutation. Permutations are always larger than the matching combination — P(n,r) = C(n,r) × r! — because every group of r items can be arranged in r! different orders.</p>
+
+      <h2>Common Mistakes to Avoid</h2>
+      <p>Students and professionals alike trip on the same errors. First, confusing n and r — n is the total pool, r is how many you pick. Second, forgetting that permutations count arrangements, so "how many ways to choose a president and vice president from 10 people" is P(10,2) = 90, not C(10,2) = 45, because president ≠ vice president. Third, thinking you need a calculator for small numbers — 5 choose 2 is trivially 10 once you see the cancellation.</p>
+      <p>If you want to skip the manual factorial work, our <a href="../../calculators/percentage-calculator/index.html">percentage calculator</a> handles the probability side of these problems — dividing favorable outcomes by total outcomes — and the <a href="../how-to-calculate-percentage/index.html">percentage guide</a> walks through that conversion step by step.</p>
+      <h2>Where You'll Use This Math</h2>
+      <p>Combinations and permutations show up everywhere once you start looking: lottery odds, poker hand probabilities, password entropy estimates, A/B test sample sizes, and the number of possible seating arrangements for a wedding. Data scientists use them for confidence intervals, and quality engineers use them for failure-mode analysis.</p>
+      <p>The same factorial machinery powers probability calculations — once you can count outcomes, converting them to percentages is straightforward. Our <a href="../how-to-calculate-statistics/index.html">statistics guide</a> covers mean, variance, and standard deviation, which are how you describe the results of those counts once you've collected them.</p>
+        <div class="cta-box">
+      <div class="cta-row">
+        <a class="btn btn-primary cta-btn" href="../../calculators/combination-permutation-calculator/index.html">Calculate Combinations & Permutations Free — Try the Winarty Calculator</a>
+      </div></div>
+      </article>
+
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is the difference between nCr and nPr?</h3>
+        <p>nCr (combinations) counts groups where order does not matter — C(5,2) = 10. nPr (permutations) counts arrangements where order matters — P(5,2) = 20. Every combination of r items can be arranged in r! orders, so P(n,r) = C(n,r) × r!.</p>
+        <h3>How do I calculate n choose k by hand?</h3>
+        <p>Use C(n,r) = n! / (r! × (n−r)!). Cancel shared factors first to keep numbers small: for 7 choose 3, compute (7×6×5)/(3×2×1) = 35. For larger values, a calculator or our combination tool saves time and avoids arithmetic slips.</p>
+        <h3>When should I use permutations instead of combinations?</h3>
+        <p>Use permutations whenever reordering the same items creates a different outcome — rankings, passwords, seating charts, license plates, or electing distinct roles like president and treasurer from the same group.</p>
+      </section>
+
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+        <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+            'key' : 'b76668dfa47f54dfa134580d5c51658d',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <div class="author-box">
+    <h3>About the Author</h3>
+    <p>The Winarty Team builds fast, private, and free web tools. We believe you shouldn't have to upload your personal files to a server just to get work done. All our tools run 100% in your browser.</p>
+  </div>
+
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">Winarty Blog</a></li>
+      <li><a href="../../file-tools/index.html">File &amp; PDF Tools</a></li>
+      <li><a href="../../crypto-tools/index.html">Crypto Tools</a></li>
+      <li><a href="../../text-tools/index.html">Text Tools</a></li>
+      <li><a href="../../resources/index.html">Free Tools Directory</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+        <a href="../index.html">Blog</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+      <div class="footer-col">
+         <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

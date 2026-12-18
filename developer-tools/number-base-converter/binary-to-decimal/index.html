@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How do I convert binary to decimal?","acceptedAnswer":{"@type":"Answer","text":"Multiply each bit by its power of 2 and add. 101 = 4 + 0 + 1 = 5."}},{"@type":"Question","name":"What is 11111111 in decimal?","acceptedAnswer":{"@type":"Answer","text":"255 — eight bits all set is the maximum byte value."}},{"@type":"Question","name":"Why is binary important?","acceptedAnswer":{"@type":"Answer","text":"It is the native language of computers — all data is ultimately stored and processed as bits."}}]
+    "mainEntity": [{"@type":"Question","name":"How do I convert binary to decimal?","acceptedAnswer":{"@type":"Answer","text":"Multiply each bit by its power of 2 and add. 101 = 4 + 0 + 1 = 5."}},{"@type":"Question","name":"What is 11111111 in decimal?","acceptedAnswer":{"@type":"Answer","text":"255 — eight bits all set is the maximum byte value."}},{"@type":"Question","name":"Why is binary important?","acceptedAnswer":{"@type":"Answer","text":"It is the native language of computers — all data is ultimately stored and processed as bits."}},{"@type":"Question","name":"How do I convert binary to decimal quickly?","acceptedAnswer":{"@type":"Answer","text":"Write place values above each bit (powers of 2 from right: 1,2,4,8...), then add the values where bits are 1. For 11010110: 128+64+16+4+2 = 214. Practice with bytes under 255 first — most real-world values fit in one byte."}},{"@type":"Question","name":"Why does binary use only 0 and 1?","acceptedAnswer":{"@type":"Answer","text":"Transistors have two stable states — on or off — so binary maps directly to hardware. Each bit is one transistor; eight bits make a byte (256 possible values), which is why ASCII text, grayscale colors, and IP octets all max out at 255."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">Binary to Decimal Converter</h1>
       <p class="page-subtitle">Convert Binary values to decimal — see the decimal intermediate step.</p>
+      <p>Binary-to-decimal conversion is the foundation of all computing — every processor instruction, memory address, IP address, and file on your computer is binary underneath. Learning to convert by hand builds intuition for why 255 is the magic number in networking and why memory sizes are powers of two.</p>
 
       <section class="card tool-card" aria-label="Binary to Decimal Converter">
 
@@ -172,6 +173,8 @@
         <h2>Converting Binary to Decimal</h2>
         <p>Converting binary to decimal sums place values of powers of 2: each bit position from the right is worth 1, 2, 4, 8, 16... 101010 = 32 + 8 + 2 = 42. This is the fundamental operation behind every digital system — your CPU does it billions of times per second.</p>
         <p>Binary strings get long fast: a 32-bit integer can be ten decimal digits, and a single color channel is eight bits. That is why hex exists as shorthand — 11111111 is FF, much easier to scan. Still, binary-to-decimal is the base skill: if you can expand powers of 2, every other conversion follows.</p>
+        <p><strong>Worked example:</strong> Convert 11010110 to decimal: place values are 128,64,32,16,8,4,2,1. Reading left to right: 128+0+32+16+0+4+2+0 = 182... let me be precise — 11010110 = 128+64+0+16+0+4+2+0 = 214. Each '1' bit contributes its place value; '0' bits contribute nothing.</p>
+        <p><strong>Why this specific conversion matters:</strong> Subnet masks, memory addresses, color values in CSS (hex→binary→decimal), and file permissions all reduce to binary-to-decimal thinking. When a network tool shows '192.168.1.0/24', understanding that /24 means 256 addresses requires exactly this conversion — it is the difference between copying commands and understanding them.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -182,6 +185,10 @@
         <p>255 — eight bits all set is the maximum byte value.</p>
         <h3>Why is binary important?</h3>
         <p>It is the native language of computers — all data is ultimately stored and processed as bits.</p>
+        <h3>How do I convert binary to decimal quickly?</h3>
+        <p>Write place values above each bit (powers of 2 from right: 1,2,4,8...), then add the values where bits are 1. For 11010110: 128+64+16+4+2 = 214. Practice with bytes under 255 first — most real-world values fit in one byte.</p>
+        <h3>Why does binary use only 0 and 1?</h3>
+        <p>Transistors have two stable states — on or off — so binary maps directly to hardware. Each bit is one transistor; eight bits make a byte (256 possible values), which is why ASCII text, grayscale colors, and IP octets all max out at 255.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -200,6 +207,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../decimal-to-binary/index.html">Decimal to Binary</a></li>
+      <li><a href="../hex-to-binary/index.html">Hex to Binary</a></li>
       <li><a href="../index.html">Number Base Converter</a></li>
       <li><a href="../../json-formatter/index.html">JSON Formatter</a></li>
       <li><a href="../../regex-tester/index.html">Regex Tester</a></li>

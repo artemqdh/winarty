@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"What color bands make a 220Ω resistor?","acceptedAnswer":{"@type":"Answer","text":"A standard 4-band 220Ω uses Red, Red, Brown, Gold. The 5-band precision version uses Red, Red, Black, Black, Brown."}},{"@type":"Question","name":"What is a 220Ω resistor used for?","acceptedAnswer":{"@type":"Answer","text":"The 220Ω value appears constantly in electronics — pull-ups, LED current limiting, voltage dividers and biasing. Its tolerance band tells you the actual value can vary by that percentage."}},{"@type":"Question","name":"How do I identify a 220Ω resistor in a circuit?","acceptedAnswer":{"@type":"Answer","text":"Read the bands left to right (the tolerance band is usually slightly separated). Match each color to its digit, apply the multiplier, then read the tolerance band — this calculator renders the exact band layout for you."}}]
+    "mainEntity": [{"@type":"Question","name":"What color bands make a 220Ω resistor?","acceptedAnswer":{"@type":"Answer","text":"A standard 4-band 220Ω uses Red, Red, Brown, Gold. The 5-band precision version uses Red, Red, Black, Black, Brown."}},{"@type":"Question","name":"What is a 220Ω resistor used for?","acceptedAnswer":{"@type":"Answer","text":"The 220Ω value appears constantly in electronics — pull-ups, LED current limiting, voltage dividers and biasing. Its tolerance band tells you the actual value can vary by that percentage."}},{"@type":"Question","name":"How do I identify a 220Ω resistor in a circuit?","acceptedAnswer":{"@type":"Answer","text":"Read the bands left to right (the tolerance band is usually slightly separated). Match each color to its digit, apply the multiplier, then read the tolerance band — this calculator renders the exact band layout for you."}},{"@type":"Question","name":"Why is 220Ω so common in circuits?","acceptedAnswer":{"@type":"Answer","text":"It sits in the E12 preferred-value series and hits a sweet spot: high enough to limit current safely, low enough to work as a pull-up without slowing signals. LED drops around 2V, so 220Ω at 5V gives about 14mA — ideal brightness without waste."}},{"@type":"Question","name":"What is the 5-band code for 220Ω?","acceptedAnswer":{"@type":"Answer","text":"Red, Red, Black, Black, Brown = 220 times 10^0 = 220Ω with Brown ±1% tolerance. The extra band adds a third significant digit, giving precision versions down to 0.1% tolerance."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">220Ω Resistor Color Code Calculator</h1>
       <p class="page-subtitle">220Ω bands: Red, Red, Brown, Gold. Switch to 5-band for the precision version.</p>
+      <p>220Ω is the unsung hero of the E12 resistor series — common enough to be cheap, useful enough to appear in everything from LED current limiting to pull-up resistors. Its 4-band code (Red, Red, Brown, Gold) is one of the first patterns hobbyists memorize, and the 5-band precision version shows up in audio and sensor circuits.</p>
 
       <section class="card tool-card" aria-label="220Ω resistor color code calculator">
 
@@ -179,6 +180,8 @@
         <h2>What is a 220Ω resistor used for?</h2>
         <p>A 220Ω resistor is one of the most common values in electronics, appearing in LED series resistors on 5V and current limiting in general. In a typical 4-band part the bands are Red, Red, Brown, Gold — the last band (gold) marks ±5% tolerance, meaning the actual resistance can vary by 50Ω either way at 1kΩ. The calculator above renders the physical resistor so you can verify band order at a glance.</p>
         <p>When precision matters — say in a voltage divider or analog sensor circuit — the 5-band version (Red, Red, Black, Black, Brown) gives you three significant digits at ±1% tolerance. The temp coefficient band on 6-band parts adds stability data for precision references. Always check the band spacing: the tolerance band is usually slightly wider-separated from the others.</p>
+        <p><strong>Worked example:</strong> A 4-band 220Ω reads Red(2), Red(2), Brown(x10), Gold(±5%) = 22 times 10 = 220Ω ±5%. In an LED circuit with a 9V supply and a 2V LED drop, that resistor limits current to about 32mA — right in the typical operating range.</p>
+        <p><strong>Why this specific conversion matters:</strong> When a circuit misbehaves, the 220Ω is often the first suspect — it is the standard pull-up value on I2C buses and a common LED resistor. Reading its bands correctly tells you whether you are looking at 220Ω, 22Ω, or 2.2kΩ — a 10x error that explains dead circuits instantly.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -189,6 +192,10 @@
         <p>The 220Ω value appears constantly in electronics — pull-ups, LED current limiting, voltage dividers and biasing. Its tolerance band tells you the actual value can vary by that percentage.</p>
         <h3>How do I identify a 220Ω resistor in a circuit?</h3>
         <p>Read the bands left to right (the tolerance band is usually slightly separated). Match each color to its digit, apply the multiplier, then read the tolerance band — this calculator renders the exact band layout for you.</p>
+        <h3>Why is 220Ω so common in circuits?</h3>
+        <p>It sits in the E12 preferred-value series and hits a sweet spot: high enough to limit current safely, low enough to work as a pull-up without slowing signals. LED drops around 2V, so 220Ω at 5V gives about 14mA — ideal brightness without waste.</p>
+        <h3>What is the 5-band code for 220Ω?</h3>
+        <p>Red, Red, Black, Black, Brown = 220 times 10^0 = 220Ω with Brown ±1% tolerance. The extra band adds a third significant digit, giving precision versions down to 0.1% tolerance.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -207,6 +214,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../470-ohm-resistor-color-code/index.html">470Ω Resistor Color Code</a></li>
+      <li><a href="../330-ohm-resistor-color-code/index.html">330Ω Resistor Color Code</a></li>
       <li><a href="../index.html">Resistor Color Code</a></li>
       <li><a href="../../ohms-law-calculator/index.html">Ohm's Law Calculator</a></li>
       <li><a href="../../unit-converter/index.html">Unit Converter</a></li>

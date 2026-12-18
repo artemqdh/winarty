@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Calculate Sales Tax (US States and VAT) | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="A plain-English guide to US sales tax by state and VAT by country — how to add tax to a price, remove tax, and avoid common mistakes." />
+  <link rel="canonical" href="https://winarty.com/blog/how-to-calculate-sales-tax/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Calculate Sales Tax and VAT",
+    "description": "A plain-English guide to US sales tax by state and VAT by country — how to add tax to a price, remove tax, and avoid common mistakes.",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "author": { "@type": "Organization", "name": "Winarty", "url": "https://winarty.com/" },
+    "publisher": { "@type": "Organization", "name": "Winarty", "url": "https://winarty.com/" },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://winarty.com/blog/how-to-calculate-sales-tax/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I calculate sales tax on a price?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Multiply the pre-tax price by the tax rate as a decimal. For $100 at 7.25%, compute 100 × 0.0725 = $7.25 tax, so the total is $107.25. Always use the combined state-plus-local rate, not just the state base rate." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I remove sales tax from a total?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Use total × rate / (1 + rate). For a $107.25 total at 7.25%: 107.25 × 0.0725 / 1.0725 = $7.25 tax, leaving $100 pre-tax. Dividing by the rate alone is the classic mistake — the tax was calculated on the pre-tax amount." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is VAT the same as sales tax?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. US sales tax is collected once at retail; VAT is collected at every production stage with input credits, and VAT-inclusive prices are the norm in Europe. VAT rates (typically 17–27%) are usually higher than US state rates because the tax replaces other consumption taxes." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://winarty.com/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "How to Calculate Sales Tax and VAT", "item": "https://winarty.com/blog/how-to-calculate-sales-tax/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Blog</small>
+        </span>
+      </a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../../developer-tools/index.html">Developer Tools</a>
+            <a href="../../file-tools/index.html">File & PDF Tools</a>
+            <a href="../../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../../text-tools/index.html">Text & Writing Tools</a>
+            <a href="../../calculators/index.html">Calculators</a>
+            <a href="../../design-tools/index.html">Design Tools</a>
+            <a href="../../productivity/index.html">Productivity</a>
+            <a href="../../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-5" aria-label="Categories">
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File & PDF Tools</a>
+        <a href="../../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../../text-tools/index.html">Text & Writing Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../design-tools/index.html">Design Tools</a>
+        <a href="../../productivity/index.html">Productivity</a>
+        <a href="../../games/index.html">Games</a>
+      </nav>
+    </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-5');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Blog</a>
+        <span class="sep">/</span>
+        <span class="current">How to Calculate Sales Tax and VAT</span>
+      </nav>
+
+      <article class="card market-card article-body">
+        <h1 class="page-title article-title">How to Calculate Sales Tax and VAT</h1>
+        <p class="article-meta">By the Winarty team &middot; December 18, 2026</p>
+
+      <h2>How Sales Tax Actually Works in the US</h2>
+      <p>US sales tax is a consumption tax added at the point of purchase — the merchant collects it and remits it to the state and local governments. There is no single national rate: each of the 50 states sets its own base rate, and then counties, cities, and special districts stack local taxes on top. Oregon, Delaware, Montana, New Hampshire, and Alaska have no statewide sales tax at all, while Tennessee's combined rates can exceed 9.5% in some jurisdictions.</p>
+      <p>The number that matters is the <strong>combined rate</strong> — state base plus local add-ons — because that is what you actually pay at the register. A price tag of $100 in a city with 6% state tax and 1.25% local tax means you pay $107.25, not $106.</p>
+
+      <h2>Adding Tax vs Removing Tax</h2>
+      <p>Most shoppers need the easy direction: <strong>price × (1 + rate)</strong>. A $50 item at 8.25% costs $50 × 1.0825 = $54.13. But businesses and accountants often need the reverse — extracting the tax from a tax-inclusive total. The formula is <strong>total × rate / (1 + rate)</strong>. If a receipt shows $108.25 including 8.25% tax, the pre-tax amount is $108.25 × 0.0825 / 1.0825 = $8.25, leaving $100 of merchandise.</p>
+      <p>The reverse calculation trips people up because dividing by the rate alone gives the wrong answer — you must divide by (1 + rate) since the tax is charged on the pre-tax price, not on itself.</p>
+
+      <h2>Sales Tax vs VAT: Two Different Animals</h2>
+      <p>US sales tax is collected only at the final retail sale — manufacturers and wholesalers generally do not pay it. <strong>VAT (Value Added Tax)</strong>, used across the EU and 170+ countries, works differently: it is charged at every stage of production and distribution, with each business reclaiming the VAT it paid on inputs. The consumer only sees the final VAT-inclusive price.</p>
+      <p>Practical consequence: VAT rates are typically included in advertised prices (a €100 meal really costs €100), while US prices are usually tax-exclusive (that $100 item becomes $107.25 at checkout). VAT rates also vary less wildly — most EU countries sit between 17% and 27%, with reduced rates for food and essentials.</p>
+
+      <h2>A Worked Example</h2>
+      <p>Say you buy a $100 jacket in Austin, Texas, where the combined rate is 8.25%. The tax is $100 × 0.0825 = <strong>$8.25</strong>, and your total is <strong>$107.25</strong>. In Berlin, the same €100 jacket at 19% VAT includes €19.00 of tax inside the sticker price — you pay €100 and the merchant remits the VAT portion.</p>
+      <p>If you are shopping online across state lines, remember that sales tax generally follows the <em>destination</em> — your shipping address — not the seller's location, for most purchases. Our <a href="../../calculators/percentage-calculator/index.html">percentage calculator</a> handles the underlying percentage math, and the <a href="../how-to-calculate-percentage/index.html">percentage guide</a> explains why dividing by (1 + rate) is the correct way to back tax out of a total.</p>
+      <h2>Tax-Exempt Items and Edge Cases</h2>
+      <p>Not everything gets taxed at the same rate. Most states exempt groceries, prescription drugs, and sometimes clothing under a threshold; some exempt services entirely while taxing goods. Digital products — ebooks, streaming subscriptions, software — are taxed in many states even though there's no physical shipment. If a price seems wrong at checkout, check whether the item qualifies for an exemption or whether a special district rate applies.</p>
+      <p>For businesses, the counting side of tax work — how many transactions, how many jurisdictions, how many line items — is combinatorics in disguise. Our <a href="../how-to-calculate-combinations/index.html">combinations guide</a> covers the nCr math behind inventory and routing problems, and the <a href="../../calculators/percentage-calculator/index.html">percentage calculator</a> handles the rate math.</p>
+        <div class="cta-box">
+      <div class="cta-row">
+        <a class="btn btn-primary cta-btn" href="../../calculators/sales-tax-calculator/index.html">Calculate US Sales Tax by State — Free</a>
+        <a class="btn btn-primary cta-btn" href="../../calculators/vat-calculator/index.html">Calculate VAT by Country — Free</a>
+      </div></div>
+      </article>
+
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>How do I calculate sales tax on a price?</h3>
+        <p>Multiply the pre-tax price by the tax rate as a decimal. For $100 at 7.25%, compute 100 × 0.0725 = $7.25 tax, so the total is $107.25. Always use the combined state-plus-local rate, not just the state base rate.</p>
+        <h3>How do I remove sales tax from a total?</h3>
+        <p>Use total × rate / (1 + rate). For a $107.25 total at 7.25%: 107.25 × 0.0725 / 1.0725 = $7.25 tax, leaving $100 pre-tax. Dividing by the rate alone is the classic mistake — the tax was calculated on the pre-tax amount.</p>
+        <h3>Is VAT the same as sales tax?</h3>
+        <p>No. US sales tax is collected once at retail; VAT is collected at every production stage with input credits, and VAT-inclusive prices are the norm in Europe. VAT rates (typically 17–27%) are usually higher than US state rates because the tax replaces other consumption taxes.</p>
+      </section>
+
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+        <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+            'key' : 'b76668dfa47f54dfa134580d5c51658d',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <div class="author-box">
+    <h3>About the Author</h3>
+    <p>The Winarty Team builds fast, private, and free web tools. We believe you shouldn't have to upload your personal files to a server just to get work done. All our tools run 100% in your browser.</p>
+  </div>
+
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">Winarty Blog</a></li>
+      <li><a href="../../file-tools/index.html">File &amp; PDF Tools</a></li>
+      <li><a href="../../crypto-tools/index.html">Crypto Tools</a></li>
+      <li><a href="../../text-tools/index.html">Text Tools</a></li>
+      <li><a href="../../resources/index.html">Free Tools Directory</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+        <a href="../index.html">Blog</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+      <div class="footer-col">
+         <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

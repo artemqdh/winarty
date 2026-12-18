@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
+  <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
+  <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYTTBC0GEW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYTTBC0GEW');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Calculate Mean, Median, Mode, Variance and Standard Deviation | Winarty</title>
+  <link rel="icon" type="image/png" href="../../favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="shortcut icon" href="../../favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Winarty" />
+  <link rel="manifest" href="../../site.webmanifest" />
+  <meta name="description" content="Step-by-step guide to the most common statistics: mean, median, mode, variance, standard deviation and T-tests. Free statistics calculator." />
+  <link rel="canonical" href="https://winarty.com/blog/how-to-calculate-statistics/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Calculate Statistics: Mean, Median, Mode and Standard Deviation",
+    "description": "Step-by-step guide to the most common statistics: mean, median, mode, variance, standard deviation and T-tests. Free statistics calculator.",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "author": { "@type": "Organization", "name": "Winarty", "url": "https://winarty.com/" },
+    "publisher": { "@type": "Organization", "name": "Winarty", "url": "https://winarty.com/" },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://winarty.com/blog/how-to-calculate-statistics/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between variance and standard deviation?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Variance is the average squared distance from the mean; standard deviation is its square root. Variance is in squared units (dollars²), which is hard to interpret — standard deviation returns to the original units, making it the number people actually quote." }
+      },
+      {
+        "@type": "Question",
+        "name": "When should I use median instead of mean?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Use the median when data is skewed or contains outliers — incomes, house prices, response times, app store ratings. One billionaire in a room of average earners drags the mean up while the median stays representative of the typical person." }
+      },
+      {
+        "@type": "Question",
+        "name": "What does a T-test actually tell you?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A T-test compares two group means and produces a p-value: the probability of seeing a difference this large if the groups were actually identical. p < 0.05 is the conventional threshold for 'statistically significant' — meaning the difference is unlikely to be random chance." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://winarty.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://winarty.com/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "How to Calculate Statistics: Mean, Median, Mode and Standard Deviation", "item": "https://winarty.com/blog/how-to-calculate-statistics/" }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page">
+
+    <header class="site-header">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">W</span>
+        <span class="brand-text">
+          <strong>Winarty</strong>
+          <small>Blog</small>
+        </span>
+      </a>
+      <div class="gh-nav">
+        <div class="gh-drop">
+          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
+          <div class="gh-menu">
+            <a href="../../developer-tools/index.html">Developer Tools</a>
+            <a href="../../file-tools/index.html">File & PDF Tools</a>
+            <a href="../../crypto-tools/index.html">Crypto Tools</a>
+            <a href="../../text-tools/index.html">Text & Writing Tools</a>
+            <a href="../../calculators/index.html">Calculators</a>
+            <a href="../../design-tools/index.html">Design Tools</a>
+            <a href="../../productivity/index.html">Productivity</a>
+            <a href="../../games/index.html">Games</a>
+          </div>
+        </div>
+        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+      <nav class="gh-mobile" id="ghm-5" aria-label="Categories">
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File & PDF Tools</a>
+        <a href="../../crypto-tools/index.html">Crypto Tools</a>
+        <a href="../../text-tools/index.html">Text & Writing Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+        <a href="../../design-tools/index.html">Design Tools</a>
+        <a href="../../productivity/index.html">Productivity</a>
+        <a href="../../games/index.html">Games</a>
+      </nav>
+    </header>
+    <script>
+(function(){
+  var m=document.getElementById('ghm-5');if(!m)return;
+  var h=m.closest('.site-header');
+  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
+  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
+  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
+  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
+})();
+    </script>
+
+    <main>
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="../index.html">Blog</a>
+        <span class="sep">/</span>
+        <span class="current">How to Calculate Statistics: Mean, Median, Mode and Standard Deviation</span>
+      </nav>
+
+      <article class="card market-card article-body">
+        <h1 class="page-title article-title">How to Calculate Statistics: Mean, Median, Mode and Standard Deviation</h1>
+        <p class="article-meta">By the Winarty team &middot; December 18, 2026</p>
+
+      <h2>Why These Five Numbers Run the World</h2>
+      <p>Mean, median, mode, variance, and standard deviation are the vocabulary of data. Every report, grade, survey, and A/B test result you have ever seen reduces to some combination of them. Learning to compute them by hand — even once — makes you fluent in every spreadsheet and dashboard that follows.</p>
+      <p>Here is a small dataset we will use throughout: <strong>1, 2, 3, 4, 5</strong>. Five numbers, small enough to verify every step on paper.</p>
+
+      <h2>Mean, Median, and Mode: The Centers</h2>
+      <p>The <strong>mean</strong> (average) is the sum divided by the count: (1+2+3+4+5) / 5 = 15 / 5 = <strong>3</strong>. It uses every value, which makes it sensitive to outliers — one huge number can drag it far from typical.</p>
+      <p>The <strong>median</strong> is the middle value when data is sorted: for 1,2,3,4,5 the median is <strong>3</strong>. With an even count like 1,2,3,4 you would average the two middle values: (2+3)/2 = 2.5. The median resists outliers — house prices are always reported as medians for this reason.</p>
+      <p>The <strong>mode</strong> is the most frequent value. Our dataset has no repeats, so it has <strong>no mode</strong>. In 2,2,3,5,5,5 the mode is 5. A dataset can be bimodal (two modes) or uniform (every value appears equally).</p>
+
+      <h2>Variance and Standard Deviation: The Spread</h2>
+      <p><strong>Variance</strong> measures how far values scatter from the mean. For each number, subtract the mean, square the result (squaring kills negatives and weights big deviations), average those squares. For our data with mean 3: deviations are -2,-1,0,1,2; squared they are 4,1,0,1,4; the average is 10/5 = <strong>2</strong> (population variance). Sample variance divides by n−1 instead, giving 10/4 = 2.5.</p>
+      <p><strong>Standard deviation</strong> is just the square root of variance — it puts the spread back in the original units. √2 ≈ <strong>1.414</strong> for population, and for the sample version √2.5 ≈ <strong>1.5811</strong>. Rule of thumb: about 68% of values fall within one standard deviation of the mean in a normal distribution.</p>
+
+      <h2>T-Tests: Comparing Two Groups</h2>
+      <p>A <strong>T-test</strong> asks whether the difference between two group means is real or just noise. It divides the difference in means by the standard error — essentially a signal-to-noise ratio. If your calculator reports t = 2.5 with a small p-value, the groups probably differ for a real reason; t near 0 means the "difference" is probably random variation.</p>
+      <p>Choosing the right measure matters: use the <strong>mean</strong> for symmetric data, the <strong>median</strong> when outliers skew the picture (income, home prices, app ratings), and <strong>standard deviation</strong> to compare spread between datasets of different sizes. Our <a href="../how-to-calculate-combinations/index.html">combinations guide</a> covers the counting math behind probability, and the <a href="../how-to-calculate-percentage/index.html">percentage guide</a> explains the percentage-of-total calculations you'll see in survey results. For actual computation, the <a href="../../calculators/statistics-calculator/index.html">Winarty statistics calculator</a> computes mean, median, mode, variance, standard deviation, and T-tests instantly — paste your numbers and it handles the rest.</p>
+      <h2>Sample vs Population: A Quick Distinction</h2>
+      <p>Most real-world data is a <strong>sample</strong> — you survey 200 customers out of 50,000 — so you divide by n−1 for variance to correct for the fact that your sample mean isn't the true population mean. If you're describing an entire dataset you already have (every employee's salary, all test scores in a class), use population formulas and divide by n. Confusing the two is the most common statistics mistake; our calculator lets you pick the mode explicitly.</p>
+        <div class="cta-box">
+      <div class="cta-row">
+        <a class="btn btn-primary cta-btn" href="../../calculators/statistics-calculator/index.html">Calculate Statistics Free — Try the Winarty Statistics Calculator</a>
+      </div></div>
+      </article>
+
+      <section class="card market-card faq-card" aria-label="Frequently asked questions">
+        <h2>Frequently Asked Questions</h2>
+        <h3>What is the difference between variance and standard deviation?</h3>
+        <p>Variance is the average squared distance from the mean; standard deviation is its square root. Variance is in squared units (dollars²), which is hard to interpret — standard deviation returns to the original units, making it the number people actually quote.</p>
+        <h3>When should I use median instead of mean?</h3>
+        <p>Use the median when data is skewed or contains outliers — incomes, house prices, response times, app store ratings. One billionaire in a room of average earners drags the mean up while the median stays representative of the typical person.</p>
+        <h3>What does a T-test actually tell you?</h3>
+        <p>A T-test compares two group means and produces a p-value: the probability of seeing a difference this large if the groups were actually identical. p < 0.05 is the conventional threshold for 'statistically significant' — meaning the difference is unlikely to be random chance.</p>
+      </section>
+
+      <div style="display: flex; justify-content: center; margin: 30px 0;">
+        <script type="text/plain" class="winarty-ad" data-ad-src="https://bauval.org/22/b76668dfa47f54dfa134580d5c51658d" data-ad-options="{
+            'key' : 'b76668dfa47f54dfa134580d5c51658d',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          }"></script>
+      </div>
+
+    </main>
+  </div>
+
+  <div class="author-box">
+    <h3>About the Author</h3>
+    <p>The Winarty Team builds fast, private, and free web tools. We believe you shouldn't have to upload your personal files to a server just to get work done. All our tools run 100% in your browser.</p>
+  </div>
+
+  <nav class="related-tools" aria-label="Related tools and back to home">
+    <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
+    <h2>More free tools &amp; games</h2>
+    <ul>
+      <li><a href="../index.html">Winarty Blog</a></li>
+      <li><a href="../../file-tools/index.html">File &amp; PDF Tools</a></li>
+      <li><a href="../../crypto-tools/index.html">Crypto Tools</a></li>
+      <li><a href="../../text-tools/index.html">Text Tools</a></li>
+      <li><a href="../../resources/index.html">Free Tools Directory</a></li>
+    </ul>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <strong>Winarty</strong>
+        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="../../games/index.html">Games</a>
+        <a href="../../developer-tools/index.html">Developer Tools</a>
+        <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+        <a href="../../text-tools/index.html">Text Tools</a>
+        <a href="../../calculators/index.html">Calculators</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="../../resources/index.html">Free Tools Directory</a>
+        <a href="../index.html">Blog</a>
+      </div>      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../../about/index.html">About Us</a>
+        <a href="../../faq/index.html">Help Center &amp; FAQ</a>
+        <a href="../../changelog/index.html">Changelog</a>
+      </div>
+
+      <div class="footer-col">
+         <h4>Legal</h4>
+        <a href="../../privacy-policy/index.html">Privacy Policy</a>
+        <a href="../../terms-of-service/index.html">Terms of Service</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
+  </footer>
+
+<script>
+/* Winarty ad consent gate - third-party ad scripts load only after marketing consent */
+(function () {
+  var slots = document.querySelectorAll('script.winarty-ad[data-ad-src]');
+  if (!slots.length) return;
+  var loaded = false;
+  function consented(s) {
+    return !!(s && (s.UNIC_EP_4 || s.UNIC_P_1 || s.UNIC_P_2 || s.UNIC_P_3 || s.UNIC_P_4));
+  }
+  function loadAds() {
+    if (loaded) return;
+    loaded = true;
+    slots.forEach(function (el) {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      if (el.dataset.adOptions) {
+        try { window.atOptions = eval('(' + el.dataset.adOptions + ')'); } catch (e) {}
+      }
+      var s = document.createElement('script');
+      s.src = el.dataset.adSrc;
+      if (el.parentNode) { el.parentNode.insertBefore(s, el); el.parentNode.removeChild(el); }
+      else { document.body.appendChild(s); }
+    });
+  }
+  function gate(s) { if (consented(s)) loadAds(); }
+  if (window.unicReady && window.unicUpdate) {
+    unicReady(gate);
+    unicUpdate(gate);
+  }
+})();
+</script>
+</body>
+</html>

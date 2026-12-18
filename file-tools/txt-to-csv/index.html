@@ -56,7 +56,17 @@
         "name": "Is my data uploaded to a server?",
         "acceptedAnswer": { "@type": "Answer", "text": "No — never. The conversion runs entirely in your browser with plain JavaScript. Your text never leaves your device, so it's safe for logs, exports, and any sensitive data." }
       }
-    ]
+    ,
+      {
+        "@type": "Question",
+        "name": "What delimiter should I choose?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Match whatever separates your fields in the source text — commas for CSV-style data, tabs for text copied from editors or spreadsheets, semicolons for European locale exports, pipes for log files. When in doubt, comma is the most common." }
+      },
+      {
+        "@type": "Question",
+        "name": "Will commas inside my text fields break the CSV?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes — a field like 'Smith, John' needs quotes to stay one column. This converter handles standard CSV quoting; if your source has unquoted commas inside fields, choose a different delimiter like tab or semicolon instead." }
+      }]
   }
   </script>
   <script type="application/ld+json">
@@ -139,6 +149,7 @@
 
       <h1 class="page-title">TXT to CSV Converter</h1>
       <p class="page-subtitle">Turn plain text into clean CSV spreadsheets — pick your delimiter, convert, and download. Free and 100% private.</p>
+      <p>Plain text is human-readable but spreadsheet-hostile — every line is just a string until you give it structure. TXT to CSV conversion turns lists, logs, and tab-separated exports into rows and columns that Excel, Google Sheets, and databases can actually use. The key step is picking the right delimiter: commas, tabs, semicolons, or pipes.</p>
 
       <!-- ===== Tool ===== -->
       <section class="card tool-card" id="tool-card" aria-label="TXT to CSV converter">
@@ -186,6 +197,9 @@
         <h2>Why convert TXT to CSV?</h2>
         <p>Plain text files are everywhere — log exports, data dumps, clipboard contents, legacy system output — but spreadsheets can't work with them directly. CSV (Comma-Separated Values) is the universal format that Excel, Google Sheets, Numbers, and every data tool understands. This converter bridges the gap: it reads your text line by line, splits each line on the delimiter you choose, and emits standards-compliant CSV with proper quoting for fields that contain commas or quotes.</p>
         <p>Unlike online converters that upload your data to a server, everything here happens in your browser with vanilla JavaScript — no libraries, no network calls, no waiting. Whether you're cleaning up a server log, importing data into Excel, or prepping a dataset for analysis, your text stays exactly where it belongs: on your device.</p>
+        <p><strong>Worked example:</strong> A log line like '2024-01-15,ERROR,disk full,/var/log' pasted into the converter with comma delimiter becomes a proper 4-column CSV row. A tab-separated export from a text editor becomes clean columns instantly — no manual cleanup required.</p>
+        <p><strong>Why this specific conversion matters:</strong> Data trapped in .txt files is invisible to spreadsheets, pivot tables, and database imports. Converting to CSV is the universal bridge — virtually every data tool on earth accepts CSV, which makes this one of the highest-leverage file conversions for anyone working with logs, lists, or exports.</p>
+        <p>For details on how we handle your files and data, see our <a href="../../privacy-policy/index.html">privacy policy</a>.</p>
       </section>
 
       <!-- ===== FAQ ===== -->
@@ -197,6 +211,10 @@
         <p>Match whatever separates your columns in the original text: commas for CSV-like data, tabs for data copied from spreadsheets, semicolons for European locale exports, or spaces for fixed-width logs. If columns contain the delimiter character itself, the converter quotes those fields automatically.</p>
         <h3>Is my data uploaded to a server?</h3>
         <p>No — never. The conversion runs entirely in your browser with plain JavaScript. Your text never leaves your device, so it's safe for logs, exports, and any sensitive data.</p>
+        <h3>What delimiter should I choose?</h3>
+        <p>Match whatever separates your fields in the source text — commas for CSV-style data, tabs for text copied from editors or spreadsheets, semicolons for European locale exports, pipes for log files. When in doubt, comma is the most common.</p>
+        <h3>Will commas inside my text fields break the CSV?</h3>
+        <p>Yes — a field like 'Smith, John' needs quotes to stay one column. This converter handles standard CSV quoting; if your source has unquoted commas inside fields, choose a different delimiter like tab or semicolon instead.</p>
       </section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->
@@ -218,6 +236,8 @@
     <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../pdf-table-to-csv/index.html">PDF Table to CSV</a></li>
+      <li><a href="../word-to-pdf/index.html">Word to PDF Converter</a></li>
       <li><a href="../index.html">All File Tools</a></li>
       <li><a href="../pdf-table-to-csv/index.html">PDF Table to CSV</a></li>
       <li><a href="../../developer-tools/base64-encoder/index.html">Base64 Encoder</a></li>

@@ -40,7 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [{"@type":"Question","name":"How many amps is 500W at 48V?","acceptedAnswer":{"@type":"Answer","text":"10.42 amps. I = P/V = 500/48 = 10.417A. Plan wiring and fusing for at least 12–15A."}},{"@type":"Question","name":"What resistance does a 500W 48V load have?","acceptedAnswer":{"@type":"Answer","text":"4.6 ohms. R = V²/P = 2304/500 = 4.608Ω."}},{"@type":"Question","name":"What size wire for 48V 10A?","acceptedAnswer":{"@type":"Answer","text":"For runs under ~2m, 10–12 AWG works. Longer runs need 8AWG or thicker to keep voltage drop under 3–5%. PoE/ telecom standards have specific category requirements."}}]
+    "mainEntity": [{"@type":"Question","name":"How many amps is 500W at 48V?","acceptedAnswer":{"@type":"Answer","text":"10.42 amps. I = P/V = 500/48 = 10.417A. Plan wiring and fusing for at least 12–15A."}},{"@type":"Question","name":"What resistance does a 500W 48V load have?","acceptedAnswer":{"@type":"Answer","text":"4.6 ohms. R = V²/P = 2304/500 = 4.608Ω."}},{"@type":"Question","name":"What size wire for 48V 10A?","acceptedAnswer":{"@type":"Answer","text":"For runs under ~2m, 10–12 AWG works. Longer runs need 8AWG or thicker to keep voltage drop under 3–5%. PoE/ telecom standards have specific category requirements."}},{"@type":"Question","name":"Why do e-bikes and LED systems use 48V?","acceptedAnswer":{"@type":"Answer","text":"48V balances efficiency and safety — higher voltage means lower current for the same power (less heat, thinner wires), while staying below the ~60V threshold where shock risk increases significantly. It is the de facto standard for light electric vehicles and telecom power."}},{"@type":"Question","name":"What wire gauge do I need for 48V 500W?","acceptedAnswer":{"@type":"Answer","text":"At ~10.4A continuous, use at least 16 AWG for short runs under 3 feet, or 14–12 AWG for longer runs to keep voltage drop under 3%. Connectors matter too — XT60 handles 15A, while barrel jacks and thin wires overheat at this current."}}]
   }
   </script>
   <script type="application/ld+json">
@@ -121,6 +121,7 @@
       </nav>
       <h1 class="page-title">48V 500W to Amps - Ohm's Law</h1>
       <p class="page-subtitle">48V 500W circuit — enter the two known values, get the rest.</p>
+      <p>48 volts at 500 watts works out to about 10.4 amps — a specification you see constantly in modern power systems. The 48V standard dominates e-bikes, golf carts, telecom backup power, and high-power LED installations because it sits in the sweet spot: high enough for efficiency, low enough to stay below dangerous shock thresholds.</p>
 
       <section class="card tool-card" aria-label="48V 500W to Amps Calculator - Ohm's Law">
 
@@ -189,6 +190,8 @@
         <h2>Understanding 48V 500W</h2>
         <p>48 volts is the standard for telecom, PoE+ infrastructure, golf carts and e-bike systems. A 500-watt load at 48V draws 10.42 amps — substantial but manageable. The equivalent resistance is just 4.6 ohms, which is why voltage drop over long cable runs becomes the real engineering concern.</p>
         <p>The 10.4A current figure drives every downstream decision: wire gauge (10AWG minimum for short runs), connector rating, fuse size (typically 15A), and whether your 48V supply is adequately rated. Power supplies in this class are usually specified in watts — 500W at 48V means you need roughly a 550–600W supply for comfortable headroom after conversion losses.</p>
+        <p><strong>Worked example:</strong> Power = Voltage × Current, so Current = Power ÷ Voltage = 500W ÷ 48V ≈ 10.42A. A 48V e-bike battery rated at 500W continuous draw therefore needs wiring and connectors rated for at least 11–12A — typically 12 AWG wire and XT60 connectors, which handle 15A+ comfortably.</p>
+        <p><strong>Why this specific conversion matters:</strong> Undersizing wiring for a 10.4A load causes voltage drop, heat, and melted connectors — the most common failure in DIY e-bike and LED projects. Knowing that 48V/500W demands ~10.4A tells you immediately that 18 AWG wire (rated ~10A) is borderline and 16 AWG or thicker is the safe choice.</p>
       </section>
 
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
@@ -199,6 +202,10 @@
         <p>4.6 ohms. R = V²/P = 2304/500 = 4.608Ω.</p>
         <h3>What size wire for 48V 10A?</h3>
         <p>For runs under ~2m, 10–12 AWG works. Longer runs need 8AWG or thicker to keep voltage drop under 3–5%. PoE/ telecom standards have specific category requirements.</p>
+        <h3>Why do e-bikes and LED systems use 48V?</h3>
+        <p>48V balances efficiency and safety — higher voltage means lower current for the same power (less heat, thinner wires), while staying below the ~60V threshold where shock risk increases significantly. It is the de facto standard for light electric vehicles and telecom power.</p>
+        <h3>What wire gauge do I need for 48V 500W?</h3>
+        <p>At ~10.4A continuous, use at least 16 AWG for short runs under 3 feet, or 14–12 AWG for longer runs to keep voltage drop under 3%. Connectors matter too — XT60 handles 15A, while barrel jacks and thin wires overheat at this current.</p>
       </section>
 
       <div style="display: flex; justify-content: center; margin: 30px 0;">
@@ -217,6 +224,8 @@
     <p><a href="../../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../120v-60w-amps/index.html">120V 60W Amps</a></li>
+      <li><a href="../24v-2a-watts/index.html">24V 2A Watts</a></li>
       <li><a href="../index.html">Ohm's Law Calculator</a></li>
       <li><a href="../../tire-size-calculator/index.html">Tire Size Calculator</a></li>
       <li><a href="../../unit-converter/index.html">Unit Converter</a></li>

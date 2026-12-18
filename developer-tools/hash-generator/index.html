@@ -56,7 +56,17 @@
         "name": "Is my data safe?",
         "acceptedAnswer": { "@type": "Answer", "text": "Yes. Hashes are computed entirely in your browser using client-side JavaScript. Your text is never uploaded, stored, or shared with any server." }
       }
-    ]
+    ,
+      {
+        "@type": "Question",
+        "name": "Is MD5 still safe to use?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Not for security. MD5 has known collision attacks — researchers can produce two different inputs with the same hash — so it must never protect passwords, signatures, or integrity checks against attackers. It remains acceptable for non-adversarial uses like cache keys where an attacker is not trying to forge collisions." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why shouldn't I use MD5 for passwords?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Password databases are prime targets — if an attacker gets the hashes, MD5's speed and collision weaknesses let them crack them quickly. Modern systems use slow, salted algorithms (bcrypt, Argon2, or PBKDF2) specifically designed to make brute-force attacks expensive." }
+      }]
   }
   </script>
 <script type="application/ld+json">
@@ -136,6 +146,7 @@
       </nav>
 <h1 class="page-title">Free Hash Generator (MD5 &amp; SHA-256)</h1>
       <p class="page-subtitle">Generate MD5 and SHA-256 hashes instantly — 100% in your browser with zero uploads.</p>
+      <p>A hash is a fingerprint for data — run any text through an algorithm and you get a fixed-length string that uniquely identifies it. Hashes power file integrity checks, password storage, blockchain, and cache validation. The critical question is which algorithm: MD5 is fast but broken for security, while SHA-256 is the modern standard for anything that matters.</p>
 
       <div class="tool-grid">
 
@@ -165,6 +176,10 @@
       </div>
 
       <!-- ===== FAQ ===== -->
+      <section class="card market-card" aria-label="About this tool">
+        <h2>MD5 vs SHA-256: Picking the Right Hash</h2><p><strong>Worked example:</strong> Hash the word "hello" with SHA-256 and you get <code>2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824</code> — 64 hexadecimal characters that change completely if a single letter changes. Change it to "hellp" and the hash is unrecognizable, which is exactly what makes hashes useful for detecting tampering.</p><p><strong>Why this matters:</strong> Software downloads publish SHA-256 checksums so you can verify the file you received matches what the developer released — if even one byte was corrupted or swapped by malware, the hash will not match. For passwords, sites store salted SHA-256 (or better, bcrypt/Argon2) hashes instead of plaintext — a database leak then exposes fingerprints, not passwords.</p><p>MD5 still has legitimate uses: quick checksums for non-security purposes like cache keys and duplicate detection, where speed matters and collisions are unlikely to be exploited. For anything security-sensitive — passwords, certificates, blockchain — SHA-256 or stronger is mandatory. Pair this tool with the <a href="../uuid-generator/index.html">UUID generator</a> for unique identifiers, or the <a href="../base64-encoder/index.html">Base64 encoder</a> when you need reversible encoding rather than one-way hashing.</p>
+      </section>
+
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>What is a hash?</h3>
@@ -173,6 +188,10 @@
         <p>Yes. MD5 produces a 128-bit hash and is considered broken for security purposes due to collision vulnerabilities. SHA-256 produces a 256-bit hash and is currently considered secure, which is why it is widely used for digital signatures, certificates, and blockchain.</p>
         <h3>Is my data safe?</h3>
         <p>Yes. Hashes are computed entirely in your browser using client-side JavaScript. Your text is never uploaded, stored, or shared with any server.</p>
+        <h3>Is MD5 still safe to use?</h3>
+        <p>Not for security. MD5 has known collision attacks — researchers can produce two different inputs with the same hash — so it must never protect passwords, signatures, or integrity checks against attackers. It remains acceptable for non-adversarial uses like cache keys where an attacker is not trying to forge collisions.</p>
+        <h3>Why shouldn't I use MD5 for passwords?</h3>
+        <p>Password databases are prime targets — if an attacker gets the hashes, MD5's speed and collision weaknesses let them crack them quickly. Modern systems use slow, salted algorithms (bcrypt, Argon2, or PBKDF2) specifically designed to make brute-force attacks expensive.</p>
       </section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->

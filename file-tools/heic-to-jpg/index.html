@@ -56,7 +56,17 @@
         "name": "Are my photos uploaded to a server?",
         "acceptedAnswer": { "@type": "Answer", "text": "No — never. HEIC decoding and JPG encoding happen entirely on your device using the heic2any library. Your photos are not transmitted, stored, or logged anywhere." }
       }
-    ]
+    ,
+      {
+        "@type": "Question",
+        "name": "Why does my iPhone save photos as HEIC?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Apple switched to HEIC in iOS 11 to roughly halve photo file sizes while keeping quality. It is efficient, but the format is poorly supported outside Apple's ecosystem — JPG remains the safe export for sharing." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does HEIC-to-JPG conversion reduce quality?",
+        "acceptedAnswer": { "@type": "Answer", "text": "HEIC is already compressed, so converting to JPG re-compresses the image — there is a small generational loss. At high quality settings it is typically invisible, but for archival work keep the original HEIC files as your master copies." }
+      }]
   }
   </script>
   <script type="application/ld+json">
@@ -139,6 +149,7 @@
 
       <h1 class="page-title">HEIC to JPG Converter</h1>
       <p class="page-subtitle">Convert iPhone HEIC photos to universal JPG — batch convert, preview, and download. Free and 100% private.</p>
+      <p>iPhones shoot in HEIC by default — great compression, terrible compatibility. Windows PCs, older Android phones, many websites, and most upload forms still cannot open it. Converting HEIC to JPG produces the universal format every device and platform accepts, which is why this is the single most-requested iPhone photo conversion.</p>
 
       <!-- ===== Tool ===== -->
       <section class="card tool-card" aria-label="HEIC to JPG converter">
@@ -174,6 +185,9 @@
         <h2>Why convert HEIC to JPG?</h2>
         <p>Since iOS 11, Apple has saved photos in HEIC (HEIF) format by default — a modern codec that delivers roughly twice the compression of JPG at the same visual quality, which is why your iPhone gallery holds so many more photos. The catch: HEIC support outside Apple's ecosystem is still patchy. Most websites, Windows Explorer thumbnails, email clients, and older apps either refuse HEIC files or show broken images. Converting to JPG makes every photo universally compatible.</p>
         <p>This converter decodes HEIC entirely in your browser using the heic2any library (which wraps a WebAssembly build of libheif) and re-encodes each photo as a high-quality JPG at 90% quality — visually indistinguishable from the original for almost all purposes. Drop in a whole batch of photos, convert them all, and download each JPG individually. Your photos never leave your device — no uploads, no accounts, no watermarks.</p>
+        <p><strong>Worked example:</strong> A 3MB HEIC photo from an iPhone 15 becomes a roughly 1.5 to 2.5MB JPG depending on quality — slightly larger but readable everywhere. Batch-convert a whole camera roll and you can finally share photos with Windows users without unsupported-format errors.</p>
+        <p><strong>Why this specific conversion matters:</strong> Compatibility failures are the number-one reason HEIC photos cause frustration: the recipient cannot open the file, the upload form rejects it, or the image will not display in the email client. JPG has been the universal image format for 30 years — converting once removes the problem permanently.</p>
+        <p>For details on how we handle your files and data, see our <a href="../../privacy-policy/index.html">privacy policy</a>.</p>
       </section>
 
       <!-- ===== FAQ ===== -->
@@ -185,6 +199,10 @@
         <p>Yes. Drop as many HEIC or HEIF files as you like — the converter processes them one by one in your browser and gives you a download button for each converted JPG.</p>
         <h3>Are my photos uploaded to a server?</h3>
         <p>No — never. HEIC decoding and JPG encoding happen entirely on your device using the heic2any library. Your photos are not transmitted, stored, or logged anywhere.</p>
+        <h3>Why does my iPhone save photos as HEIC?</h3>
+        <p>Apple switched to HEIC in iOS 11 to roughly halve photo file sizes while keeping quality. It is efficient, but the format is poorly supported outside Apple's ecosystem — JPG remains the safe export for sharing.</p>
+        <h3>Does HEIC-to-JPG conversion reduce quality?</h3>
+        <p>HEIC is already compressed, so converting to JPG re-compresses the image — there is a small generational loss. At high quality settings it is typically invisible, but for archival work keep the original HEIC files as your master copies.</p>
       </section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->
@@ -206,6 +224,8 @@
     <p><a href="../../index.html">&larr; Back to Winarty home</a></p>
     <h2>More free tools &amp; games</h2>
     <ul>
+      <li><a href="../jpg-to-png/index.html">JPG to PNG Converter</a></li>
+      <li><a href="../webp-converter/index.html">WebP Converter</a></li>
       <li><a href="../index.html">All File Tools</a></li>
       <li><a href="../png-to-jpg/index.html">PNG to JPG</a></li>
       <li><a href="../jpg-to-png/index.html">JPG to PNG</a></li>
