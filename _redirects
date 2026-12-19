@@ -1,5 +1,8 @@
 # Winarty 301 redirects — hub & spoke restructure
 
+# Dev helper scripts are not public content
+/scripts/* /404.html 404
+
 /crypto-casino/ /crypto-tools/ 301
 /crypto-casino/* /crypto-tools/:splat 301
 
