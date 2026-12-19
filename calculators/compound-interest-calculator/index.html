@@ -140,68 +140,83 @@
       <p class="page-subtitle">See how your money grows over time with the power of compounding — instantly, privately, in your browser.</p>
 
       <!-- ===== Tool ===== -->
-      <div class="ci-grid">
-      <section class="card tool-card" aria-label="Compound interest calculator">
-
-        <label class="result-label" for="principal">Initial Deposit ($)</label>
-        <input id="principal" class="text-input" type="number" step="any" min="0" placeholder="e.g. 10,000" />
-
-        <label class="result-label" for="monthly">Monthly Contribution ($)</label>
-        <input id="monthly" class="text-input" type="number" step="any" min="0" placeholder="e.g. 500 (0 for none)" value="0" />
-
-        <label class="result-label" for="rate">Annual Interest Rate (%)</label>
-        <input id="rate" class="text-input" type="number" step="any" min="0" placeholder="e.g. 7" />
-
-        <label class="result-label" for="years">Time (Years)</label>
-        <input id="years" class="text-input" type="number" step="any" min="0" placeholder="e.g. 20" />
-
-        <label class="result-label" for="frequency">Compounding Frequency</label>
-        <select id="frequency" class="text-input">
-          <option value="1">Annually</option>
-          <option value="2">Semi-Annually</option>
-          <option value="4">Quarterly</option>
-          <option value="12" selected>Monthly</option>
-          <option value="365">Daily</option>
-        </select>
-
-        <div class="tool-actions" style="margin-top:10px;">
-          <button id="btn-calculate" class="btn btn-primary" type="button">Calculate</button>
-          <button id="btn-clear" class="btn btn-secondary" type="button">Clear</button>
-        </div>
-
-        <p class="tool-status" id="status" role="status"></p>
-
-      </section>
-
-      <section class="card ci-results-card" aria-label="Results">
-        <div id="results" class="stats-grid" style="display:none; margin-top:16px;">
-          <div class="stat-item ci-hero">
-            <span class="res-future-label">Future Value</span>
-            <span class="res-future" id="res-future">—</span>
+      <div class="ci-layout">
+        <section class="ci-card" aria-labelledby="ci-in">
+          <h2 id="ci-in" class="ci-h">Your numbers</h2>
+          <div class="ci-fields">
+            <div class="ci-field">
+              <label for="principal">Initial Deposit ($)</label>
+              <input id="principal" class="text-input" type="number" step="any" min="0" placeholder="e.g. 10,000" value="10000" />
+            </div>
+            <div class="ci-field">
+              <label for="monthly">Monthly Contribution ($)</label>
+              <input id="monthly" class="text-input" type="number" step="any" min="0" placeholder="e.g. 500 (0 for none)" value="200" />
+            </div>
+            <div class="ci-field">
+              <label for="rate">Annual Interest Rate (%)</label>
+              <input id="rate" class="text-input" type="number" step="any" min="0" placeholder="e.g. 7" value="7" />
+            </div>
+            <div class="ci-field">
+              <label for="years">Time (Years)</label>
+              <input id="years" class="text-input" type="number" step="any" min="0" placeholder="e.g. 20" value="10" />
+            </div>
+            <div class="ci-field">
+              <label for="frequency">Compounding Frequency</label>
+              <select id="frequency" class="text-input">
+                <option value="1">Annually</option>
+                <option value="2">Semi-Annually</option>
+                <option value="4">Quarterly</option>
+                <option value="12" selected>Monthly</option>
+                <option value="365">Daily</option>
+              </select>
+            </div>
           </div>
-          <div class="stat-item">
-            <span class="ci-swatch ci-swatch--interest" aria-hidden="true"></span>
-            <span class="ci-stat-text"><span class="stat-label">Total Interest Earned</span><span class="stat-value" id="res-interest">—</span></span>
+          <div class="ci-actions">
+            <button id="btn-calculate" class="btn btn-primary" type="button">Calculate</button>
+            <button id="btn-clear" class="btn btn-secondary" type="button">Clear</button>
           </div>
-          <div class="stat-item">
-            <span class="ci-swatch ci-swatch--contrib" aria-hidden="true"></span>
-            <span class="ci-stat-text"><span class="stat-label">Total Amount Invested</span><span class="stat-value" id="res-invested">—</span></span>
+          <p class="tool-status" id="status" role="status"></p>
+        </section>
+
+        <section class="ci-card" aria-labelledby="ci-label">
+          <p id="ci-label" class="ci-sub">Your balance</p>
+          <p id="ci-final" class="ci-balance" aria-live="polite">&mdash;</p>
+          <div class="ci-stats">
+            <div><span class="ci-key ci-key-c" aria-hidden="true"></span><span class="ci-stat-l">You contributed</span><p id="ci-contrib" class="ci-stat-v">&mdash;</p></div>
+            <div><span class="ci-key ci-key-i" aria-hidden="true"></span><span class="ci-stat-l">Interest earned</span><p id="ci-interest" class="ci-stat-v ci-int">&mdash;</p></div>
           </div>
-        </div>
-      </section>
-      <p class="ci-disclaimer" style="font-size:0.75rem;margin:0;">This calculator is for educational purposes only and does not constitute financial advice.</p>
+          <svg id="ci-chart" class="ci-chart" viewBox="0 0 600 200" preserveAspectRatio="none" role="img" aria-label="The chart appears after you calculate."></svg>
+          <div class="ci-axis"><span id="ci-x0"></span><span id="ci-x1"></span></div>
+        </section>
       </div>
 
-      <!-- ===== FAQ ===== -->
-      <section class="card market-card faq-card" aria-label="Frequently asked questions">
-        <h2>Frequently Asked Questions</h2>
-        <h3>What is compound interest?</h3>
-        <p>Compound interest is interest calculated on both your original principal and the interest accumulated from previous periods. Over time this 'interest on interest' effect makes money grow exponentially rather than linearly.</p>
-        <h3>How does compounding frequency affect returns?</h3>
-        <p>More frequent compounding means interest is added to the balance more often, so it starts earning interest sooner. Daily compounding produces a slightly higher final amount than monthly, which beats quarterly, and so on.</p>
-        <h3>What is the Rule of 72?</h3>
-        <p>The Rule of 72 is a quick mental shortcut: divide 72 by your annual interest rate to estimate how many years it takes for money to double. At 8% interest, 72 ÷ 8 = 9 years to double.</p>
-      </section>
+      <p class="ci-note">This calculator is for educational purposes only and does not constitute financial advice.</p>
+
+      <div class="ci-below">
+        <section>
+          <h2 class="ci-h2">How it is calculated</h2>
+          <p>The calculator compounds your initial deposit at the annual rate divided into the number of compounding periods you select per year. Monthly contributions are added throughout the term and accumulate at the same effective rate. The balance shown is the grown deposit plus the grown contributions; &ldquo;You contributed&rdquo; is the deposit plus all monthly payments, and interest earned is the difference. When the annual rate is 0 the growth is simply linear.</p>
+          <p class="ci-formula">Balance = P(1 + r/n)<sup>nt</sup> + M &middot; ((1 + r/n)<sup>nt</sup> &minus; 1) / (r/n)</p>
+          <p>P = initial deposit, M = monthly contribution, r = annual interest rate as a decimal, n = compounding periods per year, t = time in years.</p>
+        </section>
+        <section class="ci-faq">
+          <h2>Frequently Asked Questions</h2>
+          <h3>What is compound interest?</h3>
+          <p>Compound interest is interest calculated on both your original principal and the interest accumulated from previous periods. Over time this 'interest on interest' effect makes money grow exponentially rather than linearly.</p>
+          <h3>How does compounding frequency affect returns?</h3>
+          <p>More frequent compounding means interest is added to the balance more often, so it starts earning interest sooner. Daily compounding produces a slightly higher final amount than monthly, which beats quarterly, and so on.</p>
+          <h3>What is the Rule of 72?</h3>
+          <p>The Rule of 72 is a quick mental shortcut: divide 72 by your annual interest rate to estimate how many years it takes for money to double. At 8% interest, 72 ÷ 8 = 9 years to double.</p>
+        </section>
+      </div>
+
+      <nav class="ci-related" aria-label="Related calculators">
+        <span class="ci-rel-t">Related calculators</span>
+        <a href="../loan-calculator/index.html">Loan calculator</a>
+        <a href="../inflation-calculator/index.html">Inflation calculator</a>
+        <a href="../percentage-calculator/index.html">Percentage calculator</a>
+        <a href="../debt-payoff-calculator/index.html">Debt payoff calculator</a>
+      </nav>
 
       <!-- ===== AD BANNER BOTTOM ===== -->
       <div style="display: flex; justify-content: center;min-height:250px; margin: 30px 0;">
