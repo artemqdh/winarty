@@ -20,29 +20,45 @@ for (const f of pages) {
   let h = fs.readFileSync(f, 'utf8');
   if (!/<footer[\s>]/.test(h)) { skipped.push(path.relative(ROOT, f)); continue; }
 
-  const footer = `  <footer class="site-footer">
-    <div class="footer-grid">
-      <div class="footer-col footer-brand">
-        <strong>Winarty</strong>
-        <p>Free browser tools &amp; games — private, fast, and no sign-up required.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Categories</h4>
-        <a href="${u}games/index.html">Games</a>
-        <a href="${u}developer-tools/index.html">Developer Tools</a>
-        <a href="${u}file-tools/index.html">File &amp; PDF Tools</a>
-        <a href="${u}text-tools/index.html">Text Tools</a>
-        <a href="${u}calculators/index.html">Calculators</a>
-      </div>
-      <div class="footer-col">
-        <h4>Legal</h4>
-        <a href="${u}privacy-policy/index.html">Privacy Policy</a>
-        <a href="${u}terms-of-service/index.html">Terms of Service</a>
-        <a href="${u}about/index.html">About</a>
-        <a href="${u}contact/index.html">Contact</a>
+  const year = new Date().getFullYear();
+  const footer = `<footer class="site-footer">
+    <div class="footer-inner">
+      <nav class="footer-grid" aria-label="Footer">
+        <div class="footer-col footer-brand">
+          <strong class="footer-brand-name">Winarty</strong>
+          <p>Free online calculators, converters and developer tools.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Tools</h4>
+          <a href="${u}developer-tools/index.html">Developer Tools</a>
+          <a href="${u}file-tools/index.html">File &amp; PDF Tools</a>
+          <a href="${u}crypto-tools/index.html">Crypto Tools</a>
+          <a href="${u}text-tools/index.html">Text &amp; Writing Tools</a>
+          <a href="${u}calculators/index.html">Calculators</a>
+          <a href="${u}design-tools/index.html">Design Tools</a>
+          <a href="${u}productivity/index.html">Productivity</a>
+          <a href="${u}games/index.html">Games</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="${u}blog/index.html">Blog</a>
+          <a href="${u}resources/index.html">Free Tools Directory</a>
+          <a href="${u}changelog/index.html">Changelog</a>
+          <a href="${u}faq/index.html">Help Center &amp; FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="${u}about/index.html">About</a>
+          <a href="${u}contact/index.html">Contact</a>
+        </div>
+      </nav>
+      <div class="footer-bar">
+        <p class="footer-copy">&copy; ${year} Winarty</p>
+        <p class="footer-legal">
+          <a href="${u}privacy-policy/index.html">Privacy Policy</a><span class="footer-sep" aria-hidden="true">&middot;</span><a href="${u}terms-of-service/index.html">Terms of Service</a><span class="footer-sep" aria-hidden="true">&middot;</span><a href="#" class="cookie-settings" onclick="if(window.__unicapi){window.__unicapi('openunic');}return false;">Cookie Settings</a>
+        </p>
       </div>
     </div>
-    <p class="footer-copy">&copy; 2026 Winarty — free browser tools &middot; your data never leaves your device</p>
   </footer>`;
 
   h = h.replace(/<footer[\s\S]*?<\/footer>/, footer);
