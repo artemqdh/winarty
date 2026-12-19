@@ -1,0 +1,1 @@
+(function(){try{var d=document.documentElement;if(d.classList.contains('v2')){if(d.hasAttribute('data-theme-lock')){d.setAttribute('data-theme','dark');return}var t=localStorage.getItem('winarty-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}}catch(e){}})();
