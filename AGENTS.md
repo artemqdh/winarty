@@ -79,3 +79,8 @@ There is no build step. Verify like this:
 - If a task is ambiguous (which URL is canonical, whether a page should be changed or left alone), ask the user instead of guessing.
 - Do only what the task asks. Do not refactor unrelated code or restyle unrelated pages.
 - In the final message, list any pages you skipped and why.
+
+## 7. v2 Theme Rollout (branch `v2-rollout`)
+
+- Pages are being converted to the v2 theme (theme-v2.css + theme.js + v2 header) by codemod, not by hand.
+- The `scripts/_gen_*.js` generators still emit the OLD header, footer and head markup. Re-running any of them would overwrite v2 changes on the pages they generate. Do NOT run generator scripts without asking first.
