@@ -646,11 +646,44 @@ html.v2 .faq-item summary {
   color: var(--text-2) !important;
 }
 html.v2 .faq-item summary:hover { color: var(--accent-text) !important; }
-html.v2 .article-body a,
+html.v2 .article-body a:not(.btn),
 html.v2 .faq-answer a,
-html.v2 .article-body p a {
+html.v2 .article-body p a:not(.btn) {
   color: var(--accent-text) !important;
 }
+
+/* Legacy --win-* tokens (blog stylesheet + author box) remapped onto v2 */
+html.v2 {
+  --win-bg: var(--bg);
+  --win-card: var(--surface);
+  --win-card-hover: var(--surface);
+  --win-accent: var(--accent);
+  --win-accent-soft: var(--accent-text);
+  --win-ink: var(--text);
+  --win-text: var(--text);
+  --win-muted: var(--muted);
+  --win-border: var(--border);
+}
+
+/* Blog cards + article body — shared blog stylesheet hardcodes dark hex */
+html.v2 .blog-card {
+  background: var(--surface);
+  border-color: var(--border);
+}
+html.v2 .blog-card h3 { color: var(--text) !important; }
+html.v2 .blog-card p { color: var(--text-2) !important; }
+html.v2 .blog-date,
+html.v2 .blog-card-meta { color: var(--muted) !important; }
+html.v2 .blog-tag,
+html.v2 .blog-read { color: var(--accent-text) !important; }
+html.v2 .blog-card:hover .blog-read { color: var(--accent-text) !important; }
+html.v2 .blog-card:hover { border-color: var(--accent) !important; }
+html.v2 .article-body h2 { color: var(--text) !important; }
+html.v2 .article-body strong { color: var(--text) !important; }
+html.v2 .dropzone-text strong { color: var(--text) !important; }
+html.v2 .dropzone-hint,
+html.v2 .progress-label,
+html.v2 .result-label { color: var(--muted) !important; }
 html.v2 .breadcrumb a {
   color: var(--text-2) !important;
 }
