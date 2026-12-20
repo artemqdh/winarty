@@ -146,7 +146,7 @@ html.v2 .v2-brand .brand-text strong {
 html.v2 .v2-brand .brand-text small {
   font-size: 0.7rem;
   font-weight: 500;
-  color: var(--header-text);
+  color: var(--header-text) !important;
 }
 html.v2 .v2-nav {
   display: flex;
@@ -561,16 +561,24 @@ html.v2 .related-tools > p a {
   border: 0;
   border-radius: 0;
   background: none;
-  color: var(--text-2);
+  color: var(--text-2) !important;
   font-weight: 500;
   font-size: 0.92rem;
   text-decoration: none;
 }
 html.v2 .related-tools > p a:hover {
   background: none;
-  color: var(--accent-text);
+  color: var(--accent-text) !important;
   text-decoration: underline;
 }
+html.v2 .back-link {
+  color: var(--text-2) !important;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-weight: 500;
+}
+html.v2 .back-link:hover { color: var(--accent-text) !important; }
 
 /* Tables / wide blocks scroll internally */
 html.v2 table,
@@ -617,6 +625,47 @@ html.v2 .ci-rel-t{font-weight:600}
   html.v2 .ci-card{padding:20px}
   html.v2 .ci-chart{height:160px}
   html.v2 .ci-below{gap:32px;margin-top:40px}
+}
+
+/* ==========================================================================
+   Legacy content text — shared tool stylesheets hardcode dark-theme text
+   colors (#94a3b8, #cbd5e1, #e2e8f0 ...). Map the recurring content-text
+   selectors onto theme tokens so they stay readable in both themes.
+   Only static content selectors are listed — tool output colors set by
+   page scripts are untouched.
+   ========================================================================== */
+html.v2 .faq-answer p,
+html.v2 .faq-contact p,
+html.v2 .faq-search-status,
+html.v2 .article-body p,
+html.v2 .article-meta,
+html.v2 .blog-card > p,
+html.v2 .market-card p,
+html.v2 .updated,
+html.v2 .faq-item summary {
+  color: var(--text-2) !important;
+}
+html.v2 .faq-item summary:hover { color: var(--accent-text) !important; }
+html.v2 .article-body a,
+html.v2 .faq-answer a,
+html.v2 .article-body p a {
+  color: var(--accent-text) !important;
+}
+html.v2 .breadcrumb a {
+  color: var(--text-2) !important;
+}
+html.v2 .breadcrumb a:hover { color: var(--accent-text) !important; }
+html.v2 .related-tools h2 {
+  color: var(--muted) !important;
+}
+html.v2 .timeline-date time {
+  color: var(--accent-text) !important;
+}
+html.v2 .timeline-card li {
+  color: var(--text-2) !important;
+}
+html.v2 .changelog-cta p {
+  color: var(--muted) !important;
 }
 
 /* ==========================================================================

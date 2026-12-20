@@ -95,6 +95,9 @@ for (const rel of files) {
   const bodyEnd = out.indexOf(bodyM[0]) + bodyM[0].length;
   out = out.slice(0, bodyEnd) + '\n\n' + v2Header(p, small) + '\n' + out.slice(bodyEnd);
 
+  // drop the old nav-toggle script (dead chrome JS, like the ghm script)
+  out = out.replace(/<script>\s*const navToggle = document\.querySelector\('\.nav-toggle'\)[\s\S]*?<\/script>/, '');
+
   out = out.replace('<html lang="en">', '<html lang="en" class="v2" data-theme-lock="dark">');
   out = out.replace('<head>', `<head>\n  <script src="${p}theme-init.js"></script>`);
 

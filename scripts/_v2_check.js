@@ -28,6 +28,7 @@ function normalize(h) {
     // ghm/topnav inline scripts (old header behaviour) — removed with the header
     .replace(/<script>\s*\(function\(\)\{[\s\S]*?ghm-[\s\S]*?<\/script>/g, '')
     .replace(/<script>\s*document\.querySelectorAll\('#primary-menu[\s\S]*?<\/script>/g, '')
+    .replace(/<script>\s*const navToggle = document\.querySelector\('\.nav-toggle'\)[\s\S]*?<\/script>/g, '')
     // header comment marker (moved with header)
     .replace(/<!--[ \t]*=====[ \t]*Header[ \t]*=====[ \t]*-->\n?/g, '')
     // collapse all blank/whitespace-only line runs and pre-tag indentation
