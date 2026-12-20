@@ -14,7 +14,7 @@ body {
 }
 
 .page {
-  width: min(720px, calc(100% - 32px));
+  width: min(960px, calc(100% - 32px));
   margin: 0 auto;
   padding: 28px 0 48px;
 }
@@ -395,8 +395,8 @@ body {
 .footer-links a:hover { color: #c4b5fd; text-decoration: underline; }
 
 /* ===== Unit Converter - Winarty Navy+Slate+Cyan ===== */
-.page { max-width: 800px; margin: 0 auto; }
-.card.tool-card { max-width: 560px; margin-left: auto; margin-right: auto; }
+.page { max-width: 960px; margin: 0 auto; }
+.card.tool-card { max-width: 920px; margin-left: auto; margin-right: auto; }
 
 /* Category dropdown */
 .uc-category {
