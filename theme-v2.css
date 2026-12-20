@@ -791,3 +791,6 @@ html.v2.game-cozy .related-tools > p a { color: #4a3b2a !important; }
 html.v2.game-cozy .breadcrumb .sep,
 html.v2.game-cozy .breadcrumb .current,
 html.v2.game-cozy .related-tools h2 { color: #8a7458 !important; }
+
+/* Design-tool pages whose SEO market-card sections stack with no gap */
+html.v2.seo-stack .market-card + .market-card { margin-top: 24px; }
