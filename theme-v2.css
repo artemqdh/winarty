@@ -779,3 +779,15 @@ html.v2 .trust-item span { color: #94a3b8; }
 /* css-unit & number-base converter families: keep the result panel dark in both themes
    so the cyan/mono output colors retain contrast */
 html.v2 .cu-result { background: #0f172a; }
+
+/* Cozy Farm Pet: light-themed bespoke game � restore its palette under v2 */
+html.v2.game-cozy body { background: #f4ead7 !important; color: #4a3b2a !important; }
+html.v2.game-cozy a { color: #4a3b2a; }
+html.v2.game-cozy a:hover { color: #7c5a3a; }
+html.v2.game-cozy h1, html.v2.game-cozy h2, html.v2.game-cozy h3, html.v2.game-cozy h4 { font-family: inherit; color: #4a3b2a; }
+html.v2.game-cozy .breadcrumb a,
+html.v2.game-cozy .related-tools a,
+html.v2.game-cozy .related-tools > p a { color: #4a3b2a !important; }
+html.v2.game-cozy .breadcrumb .sep,
+html.v2.game-cozy .breadcrumb .current,
+html.v2.game-cozy .related-tools h2 { color: #8a7458 !important; }
