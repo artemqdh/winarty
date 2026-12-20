@@ -617,6 +617,6 @@ main > section.card { margin-bottom: 40px; }
 main > section.card:last-of-type { margin-bottom: 0; }
 
 /* Author trust box */
-.author-box{margin-top:40px;padding:20px 24px;border:1px solid var(--win-border);border-radius:14px;background:var(--win-card)}
+.author-box{width:min(720px,calc(100% - 32px));margin:40px auto 0;padding:20px 24px;border:1px solid var(--win-border);border-radius:14px;background:var(--win-card)}
 .author-box h3{margin:0 0 8px;font-size:1rem;color:var(--win-ink)}
 .author-box p{margin:0;font-size:.9rem;line-height:1.65;color:var(--win-muted)}
