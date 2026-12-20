@@ -767,3 +767,7 @@ html.v2 .back-link { color: var(--accent-text); }
 @media (prefers-reduced-motion: reduce) {
   html.v2 * { transition: none !important; animation: none !important; }
 }
+
+/* 404 page: keep the homepage CTA's dark label on its cyan fill */
+html.v2 a.nf-home { color: #0f172a; }
+html.v2 .nf-code { color: transparent; }
