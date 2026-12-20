@@ -834,3 +834,167 @@ html.v2-info[data-theme="light"] .trust-strip { background: var(--surface); }
 html.v2-info[data-theme="light"] .trust-item span { color: var(--muted); }
 html.v2-info[data-theme="light"] .ad-banner-top,
 html.v2-info[data-theme="light"] .ad-banner-bottom { background: rgba(15, 23, 42, 0.04); color: #64748b; }
+
+/* calc-v2 scoped tokens (used by generated remap rules below) */
+html.v2.calc-v2, html.v2.vr-v2 { --cv-danger: #dc2626; --cv-danger-text: #b91c1c; --cv-warn: #b45309; }
+html.v2.calc-v2[data-theme="dark"], html.v2.vr-v2[data-theme="dark"] { --cv-danger: #f87171; --cv-danger-text: #fca5a5; --cv-warn: #fbbf24; }
+@media (prefers-color-scheme: dark) {
+  html.v2.calc-v2:not([data-theme="light"]), html.v2.vr-v2:not([data-theme="light"]) { --cv-danger: #f87171; --cv-danger-text: #fca5a5; --cv-warn: #fbbf24; }
+}
+html.v2.calc-v2 body { color:var(--text); background:var(--surface) }
+html.v2.calc-v2 .brand-text small { color:var(--muted) }
+html.v2.calc-v2 .back-link { color:var(--muted) }
+html.v2.calc-v2 .back-link:hover { color:var(--text) }
+html.v2.calc-v2 .card { background:var(--surface) }
+html.v2.calc-v2 .page-title { color:var(--text) }
+html.v2.calc-v2 .page-subtitle { color:var(--muted) }
+html.v2.calc-v2 .text-area { background:var(--input-bg); color:var(--text) }
+html.v2.calc-v2 .text-area::placeholder { color:var(--muted) }
+html.v2.calc-v2 .btn-secondary { color:var(--text) }
+html.v2.calc-v2 .stat-box { background:var(--surface) }
+html.v2.calc-v2 .stat-value { color:var(--text) }
+html.v2.calc-v2 .stat-box--accent .stat-value { color:var(--accent-text) }
+html.v2.calc-v2 .stat-label { color:var(--muted) }
+html.v2.calc-v2 .faq-card p { color:var(--muted) }
+html.v2.calc-v2 .related-tools > p a { color:var(--accent-text) }
+html.v2.calc-v2 .related-tools h2 { color:var(--muted) }
+html.v2.calc-v2 .related-tools a:not(p a) { color:var(--text) }
+html.v2.calc-v2 .related-tools a:not(p a):hover { color:var(--accent-text) }
+html.v2.calc-v2 .site-footer { color:var(--muted) }
+html.v2.calc-v2 .tool-heading { color:var(--text) }
+html.v2.calc-v2 .text-area--result { background:var(--input-bg) }
+html.v2.calc-v2 .result-label { color:var(--muted) }
+html.v2.calc-v2 .error-banner { background:var(--surface); color:var(--cv-danger) }
+html.v2.calc-v2 .error-banner .error-title { color:var(--cv-danger) }
+html.v2.calc-v2 .tool-status { color:var(--muted) }
+html.v2.calc-v2 .tool-status.is-error { color:var(--cv-danger) }
+html.v2.calc-v2 .tool-status.is-success { color:var(--accent-text) }
+html.v2.calc-v2 .breadcrumb { color:var(--muted) }
+html.v2.calc-v2 .breadcrumb a { color:var(--accent-text) }
+html.v2.calc-v2 .breadcrumb a:hover { color:var(--accent-text) }
+html.v2.calc-v2 .breadcrumb .sep { color:var(--muted) }
+html.v2.calc-v2 .breadcrumb .current { color:var(--muted) }
+html.v2.calc-v2 .footer-links a { color:var(--accent-text) }
+html.v2.calc-v2 .footer-links a:hover { color:var(--accent-text) }
+html.v2.calc-v2 .uc-category { background:var(--surface); color:var(--text) }
+html.v2.calc-v2 .uc-category option { background:var(--input-bg); color:var(--text) }
+html.v2.calc-v2 .uc-label { color:var(--muted) }
+html.v2.calc-v2 .uc-fields .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.calc-v2 .uc-unit option { background:var(--input-bg); color:var(--text) }
+html.v2.calc-v2 .uc-swap { color:var(--accent-text) }
+html.v2.calc-v2 .uc-result { background:var(--surface) }
+html.v2.calc-v2 .tool-status.error { color:var(--cv-danger) }
+html.v2.calc-v2 .uc-link { color:var(--accent-text) }
+html.v2.calc-v2 .uc-table th { color:var(--muted) }
+html.v2.calc-v2 .uc-table td:first-child { color:var(--text) }
+html.v2.calc-v2 .uc-table td:last-child { color:var(--accent-text) }
+html.v2.calc-v2 .uc-table tbody tr:nth-child(even) { background:var(--surface) }
+html.v2.calc-v2 .uc-rel-list a { color:var(--accent-text) }
+html.v2.calc-v2 .uc-rel-list .rel-desc { color:var(--muted) }
+html.v2.calc-v2 .tz-grid .text-input option { background:var(--input-bg); color:var(--text) }
+html.v2.calc-v2 .tz-result-main { color:var(--text) }
+html.v2.calc-v2 .tz-result-arrow { color:var(--accent-text) }
+html.v2.calc-v2 .tz-result-sub { color:var(--muted) }
+html.v2.calc-v2 .tz-result-sub .day-note { color:var(--cv-warn) }
+html.v2.calc-v2 .conv-table th { color:var(--muted) }
+html.v2.calc-v2 .conv-table td:first-child { color:var(--text) }
+html.v2.calc-v2 .conv-table td:last-child { color:var(--accent-text) }
+html.v2.calc-v2 .conv-table tbody tr:nth-child(even) { background:var(--surface) }
+html.v2.calc-v2 .conv-table .day-note { color:var(--cv-warn) }
+html.v2.calc-v2 .vr-card { background:var(--surface) }
+html.v2.calc-v2 .vr-card-label { color:var(--muted) }
+html.v2.calc-v2 .vr-card-value { color:var(--text) }
+html.v2.calc-v2 .vr-card-sub { color:var(--muted) }
+html.v2.calc-v2 .vr-card--accent .vr-card-value { color:var(--accent-text) }
+html.v2.calc-v2 .card.tool-card .result-label { color:var(--muted) }
+html.v2.calc-v2 .card.tool-card .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.calc-v2 .stat-item { background:var(--surface) }
+html.v2.calc-v2 .stat-item .stat-label { color:var(--muted) }
+html.v2.calc-v2 .stat-item .stat-value { color:var(--text) }
+html.v2.calc-v2 #res-per-person { color:var(--accent-text) }
+html.v2.calc-v2 .stat-item:last-child .stat-value { color:var(--accent-text) }
+html.v2.calc-v2 .field-label { color:var(--text) }
+html.v2.calc-v2 .field-optional { color:var(--muted) }
+html.v2.calc-v2 .course-header { color:var(--muted) }
+html.v2.calc-v2 .course-name { background:var(--surface); color:var(--text) }
+html.v2.calc-v2 .course-credits { background:var(--surface); color:var(--text) }
+html.v2.calc-v2 .course-grade { background:var(--surface); color:var(--text) }
+html.v2.calc-v2 .course-name::placeholder { color:var(--muted) }
+html.v2.calc-v2 .course-remove { color:var(--muted) }
+html.v2.calc-v2 .course-remove:hover { color:var(--cv-danger) }
+html.v2.calc-v2 .cumulative-box { background:var(--surface) }
+html.v2.calc-v2 .unit-btn { color:var(--muted) }
+html.v2.calc-v2 .unit-btn:hover { color:var(--text) }
+html.v2.calc-v2 .unit-btn.active { color:var(--accent-text) }
+html.v2.calc-v2 .section-label { color:var(--text) }
+html.v2.calc-v2 .bmi-card { background:var(--surface) }
+html.v2.calc-v2 .bmi-card.cat-normal .bmi-value { color:var(--accent-text) }
+html.v2.calc-v2 .bmi-card.cat-normal .bmi-category { color:var(--accent-text) }
+html.v2.calc-v2 .bmi-card.cat-obese .bmi-value { color:var(--cv-danger) }
+html.v2.calc-v2 .bmi-card.cat-obese .bmi-category { color:var(--cv-danger) }
+html.v2.calc-v2 .bodyfat-result { background:var(--surface) }
+html.v2.calc-v2 .bf-value { color:var(--text) }
+html.v2.calc-v2 .bf-label { color:var(--muted) }
+html.v2.calc-v2 .bodyfat-result.bf-athletic .bf-value { color:var(--accent-text) }
+html.v2.calc-v2 .bodyfat-result.bf-fit .bf-value { color:var(--accent-text) }
+html.v2.calc-v2 .bodyfat-result.bf-average .bf-value { color:var(--cv-warn) }
+html.v2.calc-v2 .bodyfat-result.bf-obese .bf-value { color:var(--cv-danger) }
+html.v2.calc-v2 .bodyfat-result.bf-low .bf-value { color:var(--cv-danger) }
+html.v2.calc-v2 .disclaimer { color:var(--muted); background:var(--surface) }
+html.v2.calc-v2 .st-rate-note { color:var(--muted) }
+html.v2.calc-v2 .mode-tab { background:var(--surface); color:var(--muted) }
+html.v2.calc-v2 .mode-tab.is-active { color:var(--accent-text) }
+html.v2.calc-v2 .mode-tab:hover:not(.is-active) { color:var(--text) }
+html.v2.calc-v2 .pt-check { color:var(--text) }
+html.v2.calc-v2 .cm-macro-row { color:var(--muted) }
+html.v2.calc-v2 .cm-macro-bar { background:var(--surface) }
+html.v2.calc-v2 .debt-table th { color:var(--muted); background:var(--surface) }
+html.v2.calc-v2 .debt-del { color:var(--cv-danger) }
+html.v2.calc-v2 .conv-table td { color:var(--text) }
+html.v2.calc-v2 .mode-tabs { background:var(--surface) }
+html.v2.calc-v2 .mode-tab { color:var(--muted) }
+html.v2.calc-v2 .mode-tab:hover { color:var(--text) }
+html.v2.calc-v2 .mode-panel .result-label { color:var(--muted) }
+html.v2.calc-v2 .mode-panel .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.calc-v2 .mode-panel .text-input::placeholder { color:var(--muted) }
+html.v2.calc-v2 .stat-value { color:var(--accent-text) }
+html.v2.calc-v2 .fx-rate-note { color:var(--muted) }
+html.v2.calc-v2 .fx-rate-note .updated { color:var(--accent-text) }
+html.v2.calc-v2 .manual-rate-row label { color:var(--cv-warn) }
+html.v2.calc-v2 .conv-table-note { color:var(--muted) }
+html.v2.calc-v2 .fd-banner-link { color:var(--accent-text) }
+html.v2.calc-v2 .fd-chip { background:var(--surface); color:var(--muted) }
+html.v2.calc-v2 .fd-chip.is-active { color:var(--accent-text) }
+html.v2.calc-v2 .fd-chip:hover { color:var(--text) }
+html.v2.calc-v2 .fd-table th { color:var(--muted); background:var(--surface) }
+html.v2.calc-v2 .fd-table td { color:var(--text) }
+html.v2.calc-v2 .fd-food-name { color:var(--text) }
+html.v2.calc-v2 .fd-cat { color:var(--accent-text) }
+html.v2.calc-v2 .fd-per100 { color:var(--muted) }
+html.v2.calc-v2 .tool-card .tool-heading { color:var(--text) }
+html.v2.calc-v2 .tool-card { background:var(--surface) }
+html.v2.calc-v2 .tool-actions .result-label { color:var(--muted) }
+html.v2.calc-v2 .tool-actions .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.calc-v2 .tool-actions .text-input::placeholder { color:var(--muted) }
+html.v2.calc-v2 .rc-legend-item { color:var(--muted) }
+html.v2.calc-v2 .text-area--code { background:var(--input-bg); color:var(--text) }
+html.v2.calc-v2 .text-area--code::placeholder { color:var(--muted) }
+html.v2.calc-v2 .error-banner { color:var(--text) }
+html.v2.calc-v2 .tool-card .btn.btn-secondary { color:var(--accent-text) }
+html.v2.calc-v2 .drop-text { color:var(--text) }
+html.v2.calc-v2 .drop-or { color:var(--muted) }
+html.v2.calc-v2 .file-meta { color:var(--muted) }
+html.v2.calc-v2 .file-meta .meta-name { color:var(--text) }
+html.v2.calc-v2 .mapping-hint { color:var(--muted) }
+html.v2.calc-v2 .builder-label { color:var(--muted) }
+html.v2.calc-v2 .builder-label em { color:var(--muted) }
+html.v2.calc-v2 .builder-select { background:var(--input-bg); color:var(--text) }
+html.v2.calc-v2 .builder-input { background:var(--input-bg); color:var(--text) }
+html.v2.calc-v2 .preview-title { color:var(--accent-text) }
+html.v2.calc-v2 .preview-table th { background:var(--input-bg); color:var(--muted) }
+html.v2.calc-v2 .preview-table td { color:var(--text) }
+html.v2.calc-v2 .seo-card p { color:var(--muted) }
+html.v2.calc-v2 .vat-tab { color:var(--text) }
+html.v2.calc-v2 .vat-tab.is-active { color:var(--accent-text) }
+html.v2.calc-v2 .vat-reduced-row label { color:var(--muted) }
+html.v2.calc-v2 .vat-rate-note { color:var(--muted) }
