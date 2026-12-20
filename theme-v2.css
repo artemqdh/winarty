@@ -771,3 +771,7 @@ html.v2 .back-link { color: var(--accent-text); }
 /* 404 page: keep the homepage CTA's dark label on its cyan fill */
 html.v2 a.nf-home { color: #0f172a; }
 html.v2 .nf-code { color: transparent; }
+
+/* Homepage: bump tiny muted labels on dark panels above 4.5:1 */
+html.v2 .status-metric span,
+html.v2 .trust-item span { color: #94a3b8; }
