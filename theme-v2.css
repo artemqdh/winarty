@@ -206,6 +206,9 @@ html.v2 .v2-menu a {
 }
 html.v2 .v2-menu a:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--accent-text); }
 
+/* Dark-locked pages: theme is fixed, hide the toggle */
+html.v2[data-theme-lock] .theme-toggle { display: none; }
+
 html.v2 .theme-toggle {
   display: inline-flex;
   align-items: center;
