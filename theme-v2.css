@@ -775,3 +775,7 @@ html.v2 .nf-code { color: transparent; }
 /* Homepage: bump tiny muted labels on dark panels above 4.5:1 */
 html.v2 .status-metric span,
 html.v2 .trust-item span { color: #94a3b8; }
+
+/* css-unit & number-base converter families: keep the result panel dark in both themes
+   so the cyan/mono output colors retain contrast */
+html.v2 .cu-result { background: #0f172a; }
