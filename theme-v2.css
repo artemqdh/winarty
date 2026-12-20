@@ -794,3 +794,43 @@ html.v2.game-cozy .related-tools h2 { color: #8a7458 !important; }
 
 /* Design-tool pages whose SEO market-card sections stack with no gap */
 html.v2.seo-stack .market-card + .market-card { margin-top: 24px; }
+
+/* ==========================================================================
+   Info/landing pages (homepage, about, contact, privacy, terms):
+   light-mode legibility fixes. Dark panels (status-panel, cat-cards,
+   quick-links chips) keep their dark chrome; only text colors adapt.
+   ========================================================================== */
+@media (prefers-color-scheme: light) {
+  html.v2-info:not([data-theme="dark"]) .section-kicker,
+  html.v2-info:not([data-theme="dark"]) .eyebrow { color: #7c3aed; }
+  html.v2-info:not([data-theme="dark"]) .trust-article a { color: #7c3aed; }
+  html.v2-info:not([data-theme="dark"]) .trust-article a:hover,
+  html.v2-info:not([data-theme="dark"]) .tool-card-footer span:last-child:hover { color: #6d28d9; }
+  html.v2-info:not([data-theme="dark"]) .tool-card-footer span:last-child { color: #7c3aed; }
+  html.v2-info:not([data-theme="dark"]) .cat-card .tool-card-footer span:last-child { color: rgba(255,255,255,0.9); }
+  html.v2-info:not([data-theme="dark"]) .trust-icon { color: #0891b2; }
+  html.v2-info:not([data-theme="dark"]) .status-panel .status-label,
+  html.v2-info:not([data-theme="dark"]) .status-panel .live-pill,
+  html.v2-info:not([data-theme="dark"]) .status-panel .status-metric span { color: #94a3b8; }
+  html.v2-info:not([data-theme="dark"]) .status-panel .status-metric strong { color: #f1f5f9; }
+  html.v2-info:not([data-theme="dark"]) .trust-strip { background: var(--surface); }
+  html.v2-info:not([data-theme="dark"]) .trust-item span { color: var(--muted); }
+  html.v2-info:not([data-theme="dark"]) .ad-banner-top,
+  html.v2-info:not([data-theme="dark"]) .ad-banner-bottom { background: rgba(15, 23, 42, 0.04); color: #64748b; }
+}
+html.v2-info[data-theme="light"] .section-kicker,
+html.v2-info[data-theme="light"] .eyebrow { color: #7c3aed; }
+html.v2-info[data-theme="light"] .trust-article a { color: #7c3aed; }
+html.v2-info[data-theme="light"] .trust-article a:hover,
+html.v2-info[data-theme="light"] .tool-card-footer span:last-child:hover { color: #6d28d9; }
+html.v2-info[data-theme="light"] .tool-card-footer span:last-child { color: #7c3aed; }
+html.v2-info[data-theme="light"] .cat-card .tool-card-footer span:last-child { color: rgba(255,255,255,0.9); }
+html.v2-info[data-theme="light"] .trust-icon { color: #0891b2; }
+html.v2-info[data-theme="light"] .status-panel .status-label,
+html.v2-info[data-theme="light"] .status-panel .live-pill,
+html.v2-info[data-theme="light"] .status-panel .status-metric span { color: #94a3b8; }
+html.v2-info[data-theme="light"] .status-panel .status-metric strong { color: #f1f5f9; }
+html.v2-info[data-theme="light"] .trust-strip { background: var(--surface); }
+html.v2-info[data-theme="light"] .trust-item span { color: var(--muted); }
+html.v2-info[data-theme="light"] .ad-banner-top,
+html.v2-info[data-theme="light"] .ad-banner-bottom { background: rgba(15, 23, 42, 0.04); color: #64748b; }
