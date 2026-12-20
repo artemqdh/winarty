@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="v2" data-theme-lock="dark">
 <head>
+  <script src="../../theme-init.js"></script>
   <link rel="dns-prefetch" href="//cmp.uniconsent.com" />
   <link rel="preconnect" href="https://cmp.uniconsent.com" crossorigin />
   <script src="https://cmp.uniconsent.com/v2/cmp.js" data-license="7d3658e738"></script>
@@ -23,6 +24,8 @@
   <meta name="apple-mobile-web-app-title" content="Winarty" />
   <link rel="manifest" href="../../site.webmanifest" />
   <meta name="description" content="Merge multiple PDF files into one document instantly in your browser. 100% free, secure, and private. No uploads required." />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0b1220" data-v2="light" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#070c17" data-v2="dark" />
   <link rel="canonical" href="https://winarty.com/file-tools/pdf-merger/">
       <script type="application/ld+json">
   {
@@ -72,58 +75,58 @@
   </script>    <link rel="stylesheet" href="./styles.css">
 
     <link rel="stylesheet" href="../../styles.css">
+      <link rel="stylesheet" href="../../theme-v2.css">
+    <link rel="preload" as="font" type="font/woff2" href="../../fonts/inter-var-latin.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="../../fonts/space-grotesk-var-latin.woff2" crossorigin />
+    <script src="../../theme.js" defer></script>
   </head>
 <body>
 
-  <div class="page">
-
-    <!-- ===== Header ===== -->
-    <header class="site-header">
-      <a class="brand" href="../../index.html">
-        <span class="brand-mark">W</span>
+  <!-- ===== Header ===== -->
+  <header class="v2-header">
+    <div class="v2-header-inner">
+      <a class="v2-brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">W</span>
         <span class="brand-text">
           <strong>Winarty</strong>
           <small>PDF Merger</small>
         </span>
       </a>
-      <div class="gh-nav">
-        <div class="gh-drop">
-          <button type="button" class="gh-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="gh-caret">▾</span></button>
-          <div class="gh-menu">
+      <div class="v2-nav">
+        <div class="v2-drop">
+          <button type="button" class="v2-dropbtn" aria-haspopup="true" aria-expanded="false">Categories <span class="v2-caret" aria-hidden="true">&#9662;</span></button>
+          <div class="v2-menu">
             <a href="../../developer-tools/index.html">Developer Tools</a>
-            <a href="../../file-tools/index.html">File & PDF Tools</a>
+            <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
             <a href="../../crypto-tools/index.html">Crypto Tools</a>
-            <a href="../../text-tools/index.html">Text & Writing Tools</a>
+            <a href="../../text-tools/index.html">Text &amp; Writing Tools</a>
             <a href="../../calculators/index.html">Calculators</a>
             <a href="../../design-tools/index.html">Design Tools</a>
             <a href="../../productivity/index.html">Productivity</a>
             <a href="../../games/index.html">Games</a>
           </div>
         </div>
-        <button type="button" class="gh-burger" aria-label="Toggle categories menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <a class="v2-navlink" href="../../blog/index.html">Blog</a>
+        <button type="button" class="theme-toggle" aria-label="Switch to dark theme"></button>
+        <button type="button" class="v2-menubtn" aria-expanded="false" aria-controls="v2-mobile">Menu</button>
       </div>
-      <nav class="gh-mobile" id="ghm-367" aria-label="Categories">
-        <a href="../../developer-tools/index.html">Developer Tools</a>
-        <a href="../../file-tools/index.html">File & PDF Tools</a>
-        <a href="../../crypto-tools/index.html">Crypto Tools</a>
-        <a href="../../text-tools/index.html">Text & Writing Tools</a>
-        <a href="../../calculators/index.html">Calculators</a>
-        <a href="../../design-tools/index.html">Design Tools</a>
-        <a href="../../productivity/index.html">Productivity</a>
-        <a href="../../games/index.html">Games</a>
-      </nav>
-    </header>
-    <script>
-(function(){
-  var m=document.getElementById('ghm-367');if(!m)return;
-  var h=m.closest('.site-header');
-  var b=h.querySelector('.gh-burger'),d=h.querySelector('.gh-dropbtn');
-  if(b)b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',String(o));});
-  if(d)d.addEventListener('click',function(){var p=d.parentElement,o=p.classList.toggle('is-open');d.setAttribute('aria-expanded',String(o));});
-  document.addEventListener('click',function(e){if(d&&!e.target.closest('.gh-drop'))d.parentElement.classList.remove('is-open');});
-  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('is-open');if(b)b.setAttribute('aria-expanded','false');}});
-})();
-    </script>
+    </div>
+    <nav class="v2-mobile" id="v2-mobile" aria-label="Categories">
+      <span class="v2-mobile-label">Categories</span>
+      <a href="../../developer-tools/index.html">Developer Tools</a>
+      <a href="../../file-tools/index.html">File &amp; PDF Tools</a>
+      <a href="../../crypto-tools/index.html">Crypto Tools</a>
+      <a href="../../text-tools/index.html">Text &amp; Writing Tools</a>
+      <a href="../../calculators/index.html">Calculators</a>
+      <a href="../../design-tools/index.html">Design Tools</a>
+      <a href="../../productivity/index.html">Productivity</a>
+      <a href="../../games/index.html">Games</a>
+      <a href="../../blog/index.html">Blog</a>
+    </nav>
+  </header>
+
+
+  <div class="page">
 
     <main>
 
