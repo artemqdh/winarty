@@ -715,6 +715,17 @@ html.v2 .tz-result-sub { color: var(--text-2); }
 html.v2 .tz-result-main { color: var(--text); }
 html.v2 .section-label { color: var(--muted); }
 html.v2 .field-label { color: var(--text-2); }
+/* Result-card labels on always-dark local cards (#1e293b, never themed) */
+html.v2 .vr-card-label { color: #94a3b8; }
+/* Notes/labels that sit on themed surfaces — adopt the muted token */
+html.v2 .st-rate-note,
+html.v2 .vat-rate-note,
+html.v2 .fx-rate-note,
+html.v2 .rel-desc,
+html.v2 .rc-legend-item,
+html.v2 .day-note { color: var(--muted); }
+html.v2 .vat-tab { color: var(--text-2); }
+html.v2 .vat-tab.is-active { color: var(--accent-text); }
 
 /* ==========================================================================
    Mobile
