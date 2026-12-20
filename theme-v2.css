@@ -727,6 +727,31 @@ html.v2 .day-note { color: var(--muted); }
 html.v2 .vat-tab { color: var(--text-2); }
 html.v2 .vat-tab.is-active { color: var(--accent-text); }
 
+/* Category hub pages — all 7 share an inline <style> block with
+   dark-theme colors on cards, hero text, quick links and footer. */
+html.v2 .cat-hero p { color: var(--text-2); }
+html.v2 .tool-count { color: var(--text-2); }
+html.v2 .tool-card {
+  background: var(--surface);
+  border-color: var(--border);
+}
+html.v2 .tool-card h3 { color: var(--text); }
+html.v2 .tool-card p { color: var(--text-2); }
+html.v2 .tool-category,
+html.v2 .tool-card-footer,
+html.v2 .quick-links-label,
+html.v2 .site-footer,
+html.v2 .breadcrumb .current,
+html.v2 .breadcrumb .sep { color: var(--muted); }
+html.v2 .quick-links-row a {
+  color: var(--text-2);
+  border-color: var(--border);
+  background: var(--surface);
+}
+html.v2 .quick-links-row a:hover { color: var(--accent-text); }
+html.v2 .site-footer .footer-links a { color: var(--accent-text); }
+html.v2 .back-link { color: var(--accent-text); }
+
 /* ==========================================================================
    Mobile
    ========================================================================== */
