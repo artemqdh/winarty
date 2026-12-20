@@ -998,3 +998,68 @@ html.v2.calc-v2 .vat-tab { color:var(--text) }
 html.v2.calc-v2 .vat-tab.is-active { color:var(--accent-text) }
 html.v2.calc-v2 .vat-reduced-row label { color:var(--muted) }
 html.v2.calc-v2 .vat-rate-note { color:var(--muted) }
+html.v2.vr-v2 body { color:var(--text); background:var(--surface) }
+html.v2.vr-v2 .brand-text small { color:var(--muted) }
+html.v2.vr-v2 .back-link { color:var(--muted) }
+html.v2.vr-v2 .back-link:hover { color:var(--text) }
+html.v2.vr-v2 .card { background:var(--surface) }
+html.v2.vr-v2 .page-title { color:var(--text) }
+html.v2.vr-v2 .page-subtitle { color:var(--muted) }
+html.v2.vr-v2 .text-area { background:var(--input-bg); color:var(--text) }
+html.v2.vr-v2 .text-area::placeholder { color:var(--muted) }
+html.v2.vr-v2 .btn-secondary { color:var(--text) }
+html.v2.vr-v2 .stat-box { background:var(--surface) }
+html.v2.vr-v2 .stat-value { color:var(--text) }
+html.v2.vr-v2 .stat-box--accent .stat-value { color:var(--accent-text) }
+html.v2.vr-v2 .stat-label { color:var(--muted) }
+html.v2.vr-v2 .faq-card p { color:var(--muted) }
+html.v2.vr-v2 .related-tools > p a { color:var(--accent-text) }
+html.v2.vr-v2 .related-tools h2 { color:var(--muted) }
+html.v2.vr-v2 .related-tools a:not(p a) { color:var(--text) }
+html.v2.vr-v2 .related-tools a:not(p a):hover { color:var(--accent-text) }
+html.v2.vr-v2 .site-footer { color:var(--muted) }
+html.v2.vr-v2 .tool-heading { color:var(--text) }
+html.v2.vr-v2 .text-area--result { background:var(--input-bg) }
+html.v2.vr-v2 .result-label { color:var(--muted) }
+html.v2.vr-v2 .error-banner { background:var(--surface); color:var(--cv-danger) }
+html.v2.vr-v2 .error-banner .error-title { color:var(--cv-danger) }
+html.v2.vr-v2 .tool-status { color:var(--muted) }
+html.v2.vr-v2 .tool-status.is-error { color:var(--cv-danger) }
+html.v2.vr-v2 .tool-status.is-success { color:var(--accent-text) }
+html.v2.vr-v2 .breadcrumb { color:var(--muted) }
+html.v2.vr-v2 .breadcrumb a { color:var(--accent-text) }
+html.v2.vr-v2 .breadcrumb a:hover { color:var(--accent-text) }
+html.v2.vr-v2 .breadcrumb .sep { color:var(--muted) }
+html.v2.vr-v2 .breadcrumb .current { color:var(--muted) }
+html.v2.vr-v2 .footer-links a { color:var(--accent-text) }
+html.v2.vr-v2 .footer-links a:hover { color:var(--accent-text) }
+html.v2.vr-v2 .uc-category { background:var(--surface); color:var(--text) }
+html.v2.vr-v2 .uc-category option { background:var(--input-bg); color:var(--text) }
+html.v2.vr-v2 .uc-label { color:var(--muted) }
+html.v2.vr-v2 .uc-fields .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.vr-v2 .uc-unit option { background:var(--input-bg); color:var(--text) }
+html.v2.vr-v2 .uc-swap { color:var(--accent-text) }
+html.v2.vr-v2 .uc-result { background:var(--surface) }
+html.v2.vr-v2 .tool-status.error { color:var(--cv-danger) }
+html.v2.vr-v2 .uc-link { color:var(--accent-text) }
+html.v2.vr-v2 .uc-table th { color:var(--muted) }
+html.v2.vr-v2 .uc-table td:first-child { color:var(--text) }
+html.v2.vr-v2 .uc-table td:last-child { color:var(--accent-text) }
+html.v2.vr-v2 .uc-table tbody tr:nth-child(even) { background:var(--surface) }
+html.v2.vr-v2 .uc-rel-list a { color:var(--accent-text) }
+html.v2.vr-v2 .uc-rel-list .rel-desc { color:var(--muted) }
+html.v2.vr-v2 .tz-grid .text-input option { background:var(--input-bg); color:var(--text) }
+html.v2.vr-v2 .tz-result-main { color:var(--text) }
+html.v2.vr-v2 .tz-result-arrow { color:var(--accent-text) }
+html.v2.vr-v2 .tz-result-sub { color:var(--muted) }
+html.v2.vr-v2 .tz-result-sub .day-note { color:var(--cv-warn) }
+html.v2.vr-v2 .conv-table th { color:var(--muted) }
+html.v2.vr-v2 .conv-table td:first-child { color:var(--text) }
+html.v2.vr-v2 .conv-table td:last-child { color:var(--accent-text) }
+html.v2.vr-v2 .conv-table tbody tr:nth-child(even) { background:var(--surface) }
+html.v2.vr-v2 .conv-table .day-note { color:var(--cv-warn) }
+html.v2.vr-v2 .vr-card { background:var(--surface) }
+html.v2.vr-v2 .vr-card-label { color:var(--muted) }
+html.v2.vr-v2 .vr-card-value { color:var(--text) }
+html.v2.vr-v2 .vr-card-sub { color:var(--muted) }
+html.v2.vr-v2 .vr-card--accent .vr-card-value { color:var(--accent-text) }
