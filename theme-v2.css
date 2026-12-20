@@ -701,6 +701,21 @@ html.v2 .changelog-cta p {
   color: var(--muted) !important;
 }
 
+/* Calculator variant pages — local stylesheets hardcode dark-theme text
+   colors on tables and result blocks that now sit on themed surfaces.
+   Non-important so inline/script colors still win; td:first/last-child
+   selectors included to out-specify local `td:first-child` color rules. */
+html.v2 main table th { color: var(--muted); }
+html.v2 main table td { color: var(--text-2); }
+html.v2 main table td:first-child { color: var(--text-2); }
+html.v2 main table td:last-child { color: var(--accent-text); }
+html.v2 main table td a { color: var(--accent-text); }
+html.v2 .tool-heading { color: var(--text); }
+html.v2 .tz-result-sub { color: var(--text-2); }
+html.v2 .tz-result-main { color: var(--text); }
+html.v2 .section-label { color: var(--muted); }
+html.v2 .field-label { color: var(--text-2); }
+
 /* ==========================================================================
    Mobile
    ========================================================================== */
