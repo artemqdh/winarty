@@ -84,3 +84,12 @@ There is no build step. Verify like this:
 
 - Pages are being converted to the v2 theme (theme-v2.css + theme.js + v2 header) by codemod, not by hand.
 - The `scripts/_gen_*.js` generators still emit the OLD header, footer and head markup. Re-running any of them would overwrite v2 changes on the pages they generate. Do NOT run generator scripts without asking first.
+
+## 8. Design system (v2)
+
+- All pages use `class="v2"` on `<html>`, `theme-v2.css`, `theme-init.js`, `theme.js` and the self-hosted fonts in `fonts/`. Never add Google Fonts, CDNs or other external fonts or scripts.
+- Colors come from CSS variables (`--bg`, `--surface`, `--border`, `--text`, `--text-2`, `--muted`, `--accent`, `--accent-text`, `--btn-bg`, `--btn-text`). No hardcoded colors in new or edited pages. The homepage uses its own scoped `--hm-*` tokens under `html.v2.home`. Family-specific overrides live in `theme-v2.css`; extend the matching block instead of adding page-level colors.
+- Pages must work in both themes. Games and the 404 page are theme-locked dark (`data-theme-lock="dark"`); a new page that cannot work in light mode may be locked dark, with the reason noted.
+- The shared header and footer are applied by `scripts/_v2_apply.js` and `scripts/_v2_apply_topnav.js`. The `_gen_*` page generators still emit the old header, footer and head markup, so never run one without asking, and if asked, convert its output afterwards. Do not run scripts that write files unless the task says so.
+- Whenever tools are added, removed or renamed, regenerate `search-index.json` with `scripts/build-search-index.js`, and update `sitemap.xml`. Every sitemap URL must exist, return 200, not be redirected and not be noindex.
+- Before handing over page changes, run the content-unchanged check (`scripts/_v2_check.js`, comparing against a snapshot of the pre-change tree) when the task says content must not change.
