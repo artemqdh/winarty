@@ -147,3 +147,12 @@
 /pixelated-planet/* /games/pixelated-planet/:splat 301
 /qr-code-generator/ /design-tools/qr-code-generator/ 301
 /qr-code-generator/* /design-tools/qr-code-generator/:splat 301
+
+# Broken doubled-suffix VAT URLs found in Search Console -> correct country pages
+/calculators/vat-calculator/australia-gst-gst-calculator/ /calculators/vat-calculator/australia-gst-calculator/ 301
+/calculators/vat-calculator/new-zealand-gst-gst-calculator/ /calculators/vat-calculator/new-zealand-gst-calculator/ 301
+/calculators/vat-calculator/canada-gst-gst-calculator/ /calculators/vat-calculator/canada-gst-calculator/ 301
+/calculators/vat-calculator/japan-consumption-tax-consumption-tax-calculator/ /calculators/vat-calculator/japan-consumption-tax-calculator/ 301
+/calculators/vat-calculator/singapore-gst-gst-calculator/ /calculators/vat-calculator/singapore-gst-calculator/ 301
+/calculators/vat-calculator/saudi-arabia-undefined-calculator/ /calculators/vat-calculator/saudi-arabia-vat-calculator/ 301
+/calculators/vat-calculator/india-gst-gst-calculator/ /calculators/vat-calculator/india-gst-calculator/ 301
