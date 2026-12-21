@@ -2130,7 +2130,7 @@ html.v2.home .hm-go{position:absolute;right:18px;bottom:18px;width:34px;height:3
 html.v2.home .hm-go .hm-ic{position:static;width:16px;height:16px}
 html.v2.home .hm-favs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
 html.v2.home .hm-fav{display:block;background:var(--hm-panel);color:var(--hm-onp);border-radius:20px;padding:24px;text-decoration:none}
-html.v2.home .hm-fav h3{font:700 20px/1.2 var(--font-head);margin:0 0 4px}
+html.v2.home .hm-fav h3{font:700 20px/1.2 var(--font-head);margin:0 0 4px;color:var(--hm-onp)}
 html.v2.home .hm-fav p{margin:0 0 18px;font-size:14.5px;color:var(--hm-onp2)}
 html.v2.home .hm-pv{background:rgba(0,0,0,.22);border-radius:12px;padding:16px;min-height:110px;box-sizing:border-box}
 html.v2.home .hm-pvn{font:700 36px/1.1 var(--font-head)}
