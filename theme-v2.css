@@ -2148,3 +2148,21 @@ html.v2.home .hm-bench :is(a,button,input,select,textarea,[tabindex]):focus-visi
   html.v2.home .hm-bench{padding:20px}
   html.v2.home .hm-sec{margin-top:48px}
 }
+
+/* Homepage inputs: strip site-wide input chrome.
+   Site rule html.v2 input:not(...x4) scores (0,5,2) with !important on
+   background/border/color, so homepage overrides key off the element IDs. */
+html.v2.home #hm-in,html.v2.home #hm-q{
+  border:0 !important;background:transparent !important;padding:0 !important;margin:0 !important;
+  box-shadow:none !important;border-radius:0;outline:none;height:auto;min-width:0;
+  appearance:none;-webkit-appearance:none;
+}
+html.v2.home #hm-in{width:100%;line-height:1;font:700 52px/1 var(--font-head);color:var(--hm-onp) !important;caret-color:var(--hm-acc)}
+@media (max-width:600px){html.v2.home #hm-in{font-size:40px}}
+html.v2.home #hm-q{flex:1;font:16px var(--font-body);color:var(--hm-ink) !important}
+html.v2.home #hm-q::-webkit-search-cancel-button,
+html.v2.home #hm-q::-webkit-search-decoration,
+html.v2.home #hm-q::-webkit-search-results-button{display:none;appearance:none;-webkit-appearance:none}
+html.v2.home .hm-read:focus-within{outline:2px solid var(--hm-acc);outline-offset:2px}
+html.v2.home .hm-search:focus-within{outline:2px solid var(--hm-ink);outline-offset:2px}
+html.v2.home .hm-read output.hm-num{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
