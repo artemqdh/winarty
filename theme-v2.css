@@ -1328,3 +1328,738 @@ html.v2.dt-v2 .swatch-hex { color:var(--text) }
 html.v2.dt-v2 .swatch-rgb { color:var(--muted) }
 html.v2.dt-v2 .swatch-copy { color:var(--accent-text) }
 html.v2.dt-v2 .swatch-copy:hover { color:var(--text) }
+
+/* ==========================================================================
+   Phase E token remap scopes: ft-v2 file-tools, prod-v2 productivity,
+   tt-v2 text-tools, dev-v2 developer-tools.
+   ========================================================================== */
+html.v2.ft-v2, html.v2.prod-v2, html.v2.tt-v2, html.v2.dev-v2 { --cv-danger: #dc2626; --cv-danger-text: #b91c1c; --cv-warn: #b45309; }
+html.v2.ft-v2[data-theme="dark"], html.v2.prod-v2[data-theme="dark"], html.v2.tt-v2[data-theme="dark"], html.v2.dev-v2[data-theme="dark"] { --cv-danger: #f87171; --cv-danger-text: #fca5a5; --cv-warn: #fbbf24; }
+@media (prefers-color-scheme: dark) {
+  html.v2.ft-v2:not([data-theme="light"]), html.v2.prod-v2:not([data-theme="light"]), html.v2.tt-v2:not([data-theme="light"]), html.v2.dev-v2:not([data-theme="light"]) { --cv-danger: #f87171; --cv-danger-text: #fca5a5; --cv-warn: #fbbf24; }
+}
+html.v2.ft-v2 body { color:var(--text); background:var(--surface) }
+html.v2.ft-v2 .brand-text small { color:var(--muted) }
+html.v2.ft-v2 .back-link { color:var(--muted) }
+html.v2.ft-v2 .back-link:hover { color:var(--text) }
+html.v2.ft-v2 .card { background:var(--surface) }
+html.v2.ft-v2 .page-title { color:var(--text) }
+html.v2.ft-v2 .page-subtitle { color:var(--muted) }
+html.v2.ft-v2 .text-area { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .text-area::placeholder { color:var(--muted) }
+html.v2.ft-v2 .btn-secondary { color:var(--text) }
+html.v2.ft-v2 .stat-box { background:var(--surface) }
+html.v2.ft-v2 .stat-value { color:var(--text) }
+html.v2.ft-v2 .stat-box--accent .stat-value { color:var(--accent-text) }
+html.v2.ft-v2 .stat-label { color:var(--muted) }
+html.v2.ft-v2 .faq-card p { color:var(--muted) }
+html.v2.ft-v2 .related-tools > p a { color:var(--accent-text) }
+html.v2.ft-v2 .related-tools h2 { color:var(--muted) }
+html.v2.ft-v2 .related-tools a:not(p a) { color:var(--text) }
+html.v2.ft-v2 .related-tools a:not(p a):hover { color:var(--accent-text) }
+html.v2.ft-v2 .site-footer { color:var(--muted) }
+html.v2.ft-v2 .tool-heading { color:var(--text) }
+html.v2.ft-v2 .text-area--result { background:var(--input-bg) }
+html.v2.ft-v2 .result-label { color:var(--muted) }
+html.v2.ft-v2 .error-banner { background:var(--surface); color:var(--cv-danger) }
+html.v2.ft-v2 .error-banner .error-title { color:var(--cv-danger) }
+html.v2.ft-v2 .tool-status { color:var(--muted) }
+html.v2.ft-v2 .tool-status.is-error { color:var(--cv-danger) }
+html.v2.ft-v2 .tool-status.is-success { color:var(--accent-text) }
+html.v2.ft-v2 .breadcrumb { color:var(--muted) }
+html.v2.ft-v2 .breadcrumb a { color:var(--accent-text) }
+html.v2.ft-v2 .breadcrumb a:hover { color:var(--accent-text) }
+html.v2.ft-v2 .breadcrumb .sep { color:var(--muted) }
+html.v2.ft-v2 .breadcrumb .current { color:var(--muted) }
+html.v2.ft-v2 .footer-links a { color:var(--accent-text) }
+html.v2.ft-v2 .footer-links a:hover { color:var(--accent-text) }
+html.v2.ft-v2 .text-area--code { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .text-area--code::placeholder { color:var(--muted) }
+html.v2.ft-v2 .error-banner { color:var(--text) }
+html.v2.ft-v2 .tool-card .btn.btn-secondary { color:var(--accent-text) }
+html.v2.ft-v2 .drop-text { color:var(--text) }
+html.v2.ft-v2 .drop-or { color:var(--muted) }
+html.v2.ft-v2 .file-item { background:var(--surface) }
+html.v2.ft-v2 .file-thumb { background:var(--surface) }
+html.v2.ft-v2 .file-name { color:var(--text) }
+html.v2.ft-v2 .file-sizes { color:var(--muted) }
+html.v2.ft-v2 .file-sizes .new-size { color:var(--accent-text) }
+html.v2.ft-v2 .file-status.processing { color:var(--cv-warn) }
+html.v2.ft-v2 .file-status.done { color:var(--accent-text) }
+html.v2.ft-v2 .file-status.error { color:var(--cv-danger) }
+html.v2.ft-v2 .builder-label { color:var(--muted) }
+html.v2.ft-v2 .builder-input { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .builder-select { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .settings-note { color:var(--muted) }
+html.v2.ft-v2 .progress-text { color:var(--muted) }
+html.v2.ft-v2 .seo-card p { color:var(--muted) }
+html.v2.ft-v2 .dropzone { background:var(--surface) }
+html.v2.ft-v2 .dropzone-text { color:var(--text) }
+html.v2.ft-v2 .dropzone-text strong { color:var(--text) }
+html.v2.ft-v2 .dropzone-hint { color:var(--muted) }
+html.v2.ft-v2 .file-info { background:var(--surface); color:var(--text) }
+html.v2.ft-v2 .file-info .file-name { color:var(--text) }
+html.v2.ft-v2 .file-info .file-meta { color:var(--muted) }
+html.v2.ft-v2 .quality-row label { color:var(--text) }
+html.v2.ft-v2 .quality-value { color:var(--accent-text) }
+html.v2.ft-v2 .target-input { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .target-input::placeholder { color:var(--muted) }
+html.v2.ft-v2 .target-unit { color:var(--muted) }
+html.v2.ft-v2 .target-hint { color:var(--muted) }
+html.v2.ft-v2 .size-preview { color:var(--text) }
+html.v2.ft-v2 .size-preview .preview-original { color:var(--muted) }
+html.v2.ft-v2 .size-preview .preview-arrow { color:var(--muted) }
+html.v2.ft-v2 .size-preview .preview-new { color:var(--accent-text) }
+html.v2.ft-v2 .size-preview .preview-saved { color:var(--muted) }
+html.v2.ft-v2 .size-preview .preview-note { color:var(--muted) }
+html.v2.ft-v2 .size-preview.previewing .preview-new { color:var(--accent-text) }
+html.v2.ft-v2 .result-box { background:var(--surface) }
+html.v2.ft-v2 .result-box--accent .stat-value { color:var(--accent-text) }
+html.v2.ft-v2 .tool-disclaimer { color:var(--muted) }
+html.v2.ft-v2 .convert-status { color:var(--accent-text) }
+html.v2.ft-v2 .convert-status.error { color:var(--cv-danger) }
+html.v2.ft-v2 .dropzone-icon { color:var(--accent-text) }
+html.v2.ft-v2 .file-info { background:var(--surface) }
+html.v2.ft-v2 .tool-disclaimer { color:var(--muted); background:var(--surface) }
+html.v2.ft-v2 .progress-label { color:var(--muted) }
+html.v2.ft-v2 .heic-item { background:var(--surface) }
+html.v2.ft-v2 .heic-thumb { background:var(--surface) }
+html.v2.ft-v2 .heic-name { color:var(--text) }
+html.v2.ft-v2 .heic-sub { color:var(--muted) }
+html.v2.ft-v2 .heic-status { color:var(--muted) }
+html.v2.ft-v2 .heic-status.busy { color:var(--accent-text) }
+html.v2.ft-v2 .heic-status.ok { color:var(--accent-text) }
+html.v2.ft-v2 .heic-status.err { color:var(--cv-danger) }
+html.v2.ft-v2 .drop-zone { background:var(--surface); color:var(--text) }
+html.v2.ft-v2 .drop-zone small { color:var(--muted) }
+html.v2.ft-v2 #aspect-ratio.text-input { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 #aspect-ratio option { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 #crop-container { background:var(--surface) }
+html.v2.ft-v2 #crop-container .cropper-container { background:var(--surface) }
+html.v2.ft-v2 #crop-container .cropper-wrap-box { background:var(--surface) }
+html.v2.ft-v2 #crop-container .cropper-drag-box { background:var(--surface) }
+html.v2.ft-v2 #crop-container .cropper-canvas { background:var(--surface) }
+html.v2.ft-v2 #crop-container .cropper-face { background:var(--surface) }
+html.v2.ft-v2 #crop-container .cropper-line { background:var(--surface) }
+html.v2.ft-v2 #crop-container .cropper-point { background:var(--surface) }
+html.v2.ft-v2 .field-label { color:var(--muted) }
+html.v2.ft-v2 .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .text-input::placeholder { color:var(--muted) }
+html.v2.ft-v2 .preview-box { background:var(--input-bg) }
+html.v2.ft-v2 .preview-dims { background:var(--input-bg); color:var(--muted) }
+html.v2.ft-v2 .aspect-check { color:var(--text) }
+html.v2.ft-v2 .preview-wrap { background:var(--input-bg) }
+html.v2.ft-v2 .ocr-status { color:var(--accent-text) }
+html.v2.ft-v2 .output-meta { color:var(--muted) }
+html.v2.ft-v2 .dropzone-title { color:var(--text) }
+html.v2.ft-v2 .dropzone-sub { color:var(--muted) }
+html.v2.ft-v2 .thumb-item { background:var(--surface) }
+html.v2.ft-v2 .thumb-item img { background:var(--surface) }
+html.v2.ft-v2 .thumb-name { color:var(--muted) }
+html.v2.ft-v2 .thumb-remove { background:var(--surface); color:var(--text) }
+html.v2.ft-v2 .thumb-remove:hover { color:var(--text) }
+html.v2.ft-v2 .preview-wrap img { background:var(--input-bg) }
+html.v2.ft-v2 .preview-meta #preview-name { color:var(--text) }
+html.v2.ft-v2 .preview-meta #preview-dims { color:var(--muted) }
+html.v2.ft-v2 .other-converters-list a { color:var(--accent-text) }
+html.v2.ft-v2 .field-label { color:var(--text) }
+html.v2.ft-v2 .meta-line { color:var(--muted) }
+html.v2.ft-v2 .num-input { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .num-input::placeholder { color:var(--muted) }
+html.v2.ft-v2 .result-preview { background:var(--input-bg) }
+html.v2.ft-v2 .drop-zone { background:var(--surface) }
+html.v2.ft-v2 .drop-zone strong { color:var(--text) }
+html.v2.ft-v2 .drop-zone .dz-hint { color:var(--muted) }
+html.v2.ft-v2 .file-info strong { color:var(--text) }
+html.v2.ft-v2 .pages-badge { color:var(--accent-text) }
+html.v2.ft-v2 .size-chip { background:var(--surface) }
+html.v2.ft-v2 .size-chip .label { color:var(--muted) }
+html.v2.ft-v2 .size-chip .value { color:var(--text) }
+html.v2.ft-v2 .size-chip.savings .value.is-smaller { color:var(--accent-text) }
+html.v2.ft-v2 .size-chip.savings .value.is-larger { color:var(--cv-danger) }
+html.v2.ft-v2 .tool-status.error { color:var(--cv-danger) }
+html.v2.ft-v2 .btn-warning { color:var(--text) !important }
+html.v2.ft-v2 .file-row { background:var(--surface) }
+html.v2.ft-v2 .file-row .file-order { color:var(--accent-text) }
+html.v2.ft-v2 .file-row .file-row-name { color:var(--text) }
+html.v2.ft-v2 .file-row .file-row-size { color:var(--muted) }
+html.v2.ft-v2 .file-row .file-remove { color:var(--muted) }
+html.v2.ft-v2 .file-row .file-remove:hover { color:var(--cv-danger) }
+html.v2.ft-v2 .merge-status { color:var(--accent-text) }
+html.v2.ft-v2 .merge-status.error { color:var(--cv-danger) }
+html.v2.ft-v2 .file-row .file-remove { color:var(--cv-danger) }
+html.v2.ft-v2 .field-optional { color:var(--muted) }
+html.v2.ft-v2 .rot-value { color:var(--accent-text) }
+html.v2.ft-v2 .rot-btn { color:var(--text) }
+html.v2.ft-v2 .rot-btn:hover { color:var(--accent-text) }
+html.v2.ft-v2 .wm-text-input { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .wm-text-input::placeholder { color:var(--muted) }
+html.v2.ft-v2 .wm-field input[type="color"] { background:var(--input-bg) }
+html.v2.ft-v2 .wm-opacity-val { color:var(--accent-text) }
+html.v2.ft-v2 .sig-tab { color:var(--muted) }
+html.v2.ft-v2 .sig-tab:hover { color:var(--text) }
+html.v2.ft-v2 .sig-tab.active { color:var(--accent-text) }
+html.v2.ft-v2 .sig-hint { color:var(--muted) }
+html.v2.ft-v2 .sig-name-input { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .sig-font-select { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .sig-page-select { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .sig-name-input::placeholder { color:var(--muted) }
+html.v2.ft-v2 .sig-type-preview { background:var(--input-bg) }
+html.v2.ft-v2 #pages-input { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 #pages-input::placeholder { color:var(--muted) }
+html.v2.ft-v2 .warning-note { color:var(--cv-warn) }
+html.v2.ft-v2 .page-controls .ctrl-label { color:var(--text) }
+html.v2.ft-v2 .format-select { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .page-card { background:var(--surface) }
+html.v2.ft-v2 .page-thumb { background:var(--surface) }
+html.v2.ft-v2 .page-card .page-label { color:var(--muted) }
+html.v2.ft-v2 .load-status { color:var(--muted) }
+html.v2.ft-v2 .format-select option { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .ctrl-label { color:var(--muted) }
+html.v2.ft-v2 .format-toggle-btn { background-color:var(--surface); color:var(--text) }
+html.v2.ft-v2 .format-toggle-btn.active { color:var(--text) !important }
+html.v2.ft-v2 .scan-hint { color:var(--muted) }
+html.v2.ft-v2 .scan-preview-wrap { background:var(--input-bg) }
+html.v2.ft-v2 .delimiter-select { background:var(--input-bg); color:var(--text) }
+html.v2.ft-v2 .video-meta { color:var(--muted) }
+html.v2.ft-v2 .video-meta .meta-name { color:var(--text) }
+html.v2.ft-v2 .trim-readout { color:var(--accent-text) }
+html.v2.ft-v2 .file-warning a { color:var(--cv-warn) }
+html.v2.ft-v2 .docx-preview-label { color:var(--muted) }
+html.v2.ft-v2 .docx-preview-wrap.visible { background:var(--input-bg) }
+html.v2.ft-v2 .docx-preview::-webkit-scrollbar-track { background:var(--input-bg) }
+html.v2.prod-v2 body { color:var(--text); background:var(--surface) }
+html.v2.prod-v2 .brand-text small { color:var(--muted) }
+html.v2.prod-v2 .back-link { color:var(--muted) }
+html.v2.prod-v2 .back-link:hover { color:var(--text) }
+html.v2.prod-v2 .card { background:var(--surface) }
+html.v2.prod-v2 .page-title { color:var(--text) }
+html.v2.prod-v2 .page-subtitle { color:var(--muted) }
+html.v2.prod-v2 .text-area { background:var(--input-bg); color:var(--text) }
+html.v2.prod-v2 .text-area::placeholder { color:var(--muted) }
+html.v2.prod-v2 .btn-secondary { color:var(--text) }
+html.v2.prod-v2 .stat-box { background:var(--surface) }
+html.v2.prod-v2 .stat-value { color:var(--text) }
+html.v2.prod-v2 .stat-box--accent .stat-value { color:var(--accent-text) }
+html.v2.prod-v2 .stat-label { color:var(--muted) }
+html.v2.prod-v2 .faq-card p { color:var(--muted) }
+html.v2.prod-v2 .related-tools > p a { color:var(--accent-text) }
+html.v2.prod-v2 .related-tools h2 { color:var(--muted) }
+html.v2.prod-v2 .related-tools a:not(p a) { color:var(--text) }
+html.v2.prod-v2 .related-tools a:not(p a):hover { color:var(--accent-text) }
+html.v2.prod-v2 .site-footer { color:var(--muted) }
+html.v2.prod-v2 .tool-heading { color:var(--text) }
+html.v2.prod-v2 .text-area--result { background:var(--input-bg) }
+html.v2.prod-v2 .result-label { color:var(--muted) }
+html.v2.prod-v2 .error-banner { background:var(--surface); color:var(--cv-danger) }
+html.v2.prod-v2 .error-banner .error-title { color:var(--cv-danger) }
+html.v2.prod-v2 .tool-status { color:var(--muted) }
+html.v2.prod-v2 .tool-status.is-error { color:var(--cv-danger) }
+html.v2.prod-v2 .tool-status.is-success { color:var(--accent-text) }
+html.v2.prod-v2 .breadcrumb { color:var(--muted) }
+html.v2.prod-v2 .breadcrumb a { color:var(--accent-text) }
+html.v2.prod-v2 .breadcrumb a:hover { color:var(--accent-text) }
+html.v2.prod-v2 .breadcrumb .sep { color:var(--muted) }
+html.v2.prod-v2 .breadcrumb .current { color:var(--muted) }
+html.v2.prod-v2 .footer-links a { color:var(--accent-text) }
+html.v2.prod-v2 .footer-links a:hover { color:var(--accent-text) }
+html.v2.prod-v2 .today-label { color:var(--text) }
+html.v2.prod-v2 #clear-day { color:var(--cv-danger) }
+html.v2.prod-v2 #clear-day:hover { color:var(--cv-danger) }
+html.v2.prod-v2 .slot-time { color:var(--muted) }
+html.v2.prod-v2 .slot.is-now .slot-time { color:var(--accent-text) }
+html.v2.prod-v2 .slot-input { background:var(--input-bg); color:var(--text) }
+html.v2.prod-v2 .slot-input::placeholder { color:var(--muted) }
+html.v2.prod-v2 .wheel-side .field-label { color:var(--muted) }
+html.v2.prod-v2 .wheel-options { background:var(--input-bg); color:var(--text) }
+html.v2.prod-v2 .wheel-options::placeholder { color:var(--muted) }
+html.v2.prod-v2 .options-hint { color:var(--muted) }
+html.v2.prod-v2 .winner-label { color:var(--muted) }
+html.v2.prod-v2 #winner-text { color:var(--text) }
+html.v2.prod-v2 .field-label { color:var(--muted) }
+html.v2.prod-v2 .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.prod-v2 .text-input::placeholder { color:var(--muted) }
+html.v2.prod-v2 .mode-tabs { background:var(--surface) }
+html.v2.prod-v2 .mode-tab { color:var(--muted) }
+html.v2.prod-v2 .mode-tab:hover { color:var(--text) }
+html.v2.prod-v2 .card-count { color:var(--muted) }
+html.v2.prod-v2 .fc-item { background:var(--surface) }
+html.v2.prod-v2 .fc-text strong { color:var(--text) }
+html.v2.prod-v2 .fc-text small { color:var(--muted) }
+html.v2.prod-v2 .fc-delete { color:var(--muted) }
+html.v2.prod-v2 .fc-delete:hover { color:var(--cv-danger) }
+html.v2.prod-v2 .fc-empty { color:var(--muted) }
+html.v2.prod-v2 .flip-card-front { background:var(--surface) }
+html.v2.prod-v2 .flip-card-back { background:var(--surface) }
+html.v2.prod-v2 .flip-label { color:var(--muted) }
+html.v2.prod-v2 .flip-text { color:var(--text) }
+html.v2.prod-v2 .flip-card-back .flip-text { color:var(--accent-text) }
+html.v2.prod-v2 .flip-hint { color:var(--muted) }
+html.v2.prod-v2 .counter { color:var(--muted) }
+html.v2.prod-v2 .study-empty { color:var(--muted) }
+html.v2.prod-v2 .glass { background:var(--surface) }
+html.v2.prod-v2 .glass-inner { background:var(--surface) }
+html.v2.prod-v2 .glass-btn { color:var(--text) }
+html.v2.prod-v2 .mode-btn:not(.active) { color:var(--muted) }
+html.v2.prod-v2 .mode-btn:not(.active):hover { color:var(--text) }
+html.v2.prod-v2 .sound-card { background:var(--surface) }
+html.v2.prod-v2 .sound-toggle { background:var(--surface) }
+html.v2.prod-v2 .todo-item { background:var(--surface) }
+html.v2.prod-v2 .todo-text { color:var(--text) }
+html.v2.prod-v2 .todo-item.done .todo-text { color:var(--muted) }
+html.v2.prod-v2 .todo-del { color:var(--muted) }
+html.v2.prod-v2 .todo-del:hover { color:var(--cv-danger) }
+html.v2.prod-v2 .text-area--code { background:var(--input-bg); color:var(--text) }
+html.v2.prod-v2 .text-area--code::placeholder { color:var(--muted) }
+html.v2.prod-v2 .error-banner { color:var(--text) }
+html.v2.prod-v2 .tool-card .btn.btn-secondary { color:var(--accent-text) }
+html.v2.prod-v2 .gantt-label { color:var(--muted) }
+html.v2.prod-v2 .gantt-date { background:var(--surface); color:var(--text) }
+html.v2.prod-v2 .gantt-table th { color:var(--muted); background:var(--surface) }
+html.v2.prod-v2 .gantt-task-name { background:var(--surface); color:var(--text) }
+html.v2.prod-v2 .gantt-task-dur { background:var(--surface); color:var(--text) }
+html.v2.prod-v2 .gantt-task-start { background:var(--surface); color:var(--text) }
+html.v2.prod-v2 .gantt-task-color { background:var(--surface); color:var(--text) }
+html.v2.prod-v2 .gantt-del { color:var(--muted) }
+html.v2.prod-v2 .gantt-del:hover { color:var(--cv-danger) }
+html.v2.prod-v2 .gantt-empty { color:var(--muted) }
+html.v2.prod-v2 .gantt-hint { color:var(--muted) }
+html.v2.prod-v2 .habit-item { background:var(--surface) }
+html.v2.prod-v2 .habit-name { color:var(--text) }
+html.v2.prod-v2 .habit-item.is-done .habit-name { color:var(--text) }
+html.v2.prod-v2 .streak { color:var(--cv-warn) }
+html.v2.prod-v2 .habit-btn--check { color:var(--muted) }
+html.v2.prod-v2 .habit-btn--check:hover { color:var(--accent-text) }
+html.v2.prod-v2 .habit-btn--delete { color:var(--muted) }
+html.v2.prod-v2 .habit-btn--delete:hover { color:var(--cv-danger) }
+html.v2.prod-v2 .habit-empty { color:var(--muted) }
+html.v2.prod-v2 .kanban-title-input { background:var(--input-bg); color:var(--text) }
+html.v2.prod-v2 .kanban-col { background:var(--surface) }
+html.v2.prod-v2 .kanban-col-title { color:var(--text) }
+html.v2.prod-v2 .kanban-col-title:focus { background:var(--surface) }
+html.v2.prod-v2 .kanban-count { color:var(--accent-text) }
+html.v2.prod-v2 .kanban-col-del { color:var(--muted) }
+html.v2.prod-v2 .kanban-col-del:hover { color:var(--cv-danger) }
+html.v2.prod-v2 .kanban-empty { color:var(--muted) }
+html.v2.prod-v2 .kanban-card { background:var(--surface) }
+html.v2.prod-v2 .kanban-card-title { color:var(--text) }
+html.v2.prod-v2 .kanban-card-desc { color:var(--muted) }
+html.v2.prod-v2 .kanban-card-del { color:var(--muted) }
+html.v2.prod-v2 .kanban-card-del:hover { color:var(--cv-danger) }
+html.v2.prod-v2 .kanban-card-edit { background:var(--surface); color:var(--text) }
+html.v2.prod-v2 .kanban-add-input { background:var(--input-bg); color:var(--text) }
+html.v2.prod-v2 .kanban-add-input::placeholder { color:var(--muted) }
+html.v2.prod-v2 .kanban-add-btn { color:var(--accent-text) }
+html.v2.prod-v2 .kanban-note { color:var(--muted) }
+html.v2.prod-v2 .kanban-save-status.is-saving { color:var(--cv-warn) }
+html.v2.prod-v2 .kanban-note .kanban-save-status { color:var(--accent-text) }
+html.v2.prod-v2 .kanban-move-btn { background:var(--surface); color:var(--muted) }
+html.v2.prod-v2 .kanban-move-btn:hover { color:var(--text) }
+html.v2.prod-v2 .kanban-modal-backdrop { background:var(--surface) }
+html.v2.prod-v2 .kanban-modal-dialog { background:var(--surface) }
+html.v2.prod-v2 .kanban-modal-head h3 { color:var(--text) }
+html.v2.prod-v2 .kanban-modal-close { color:var(--muted) }
+html.v2.prod-v2 .kanban-modal-close:hover { color:var(--text) }
+html.v2.prod-v2 .kanban-modal-body img { background:var(--surface) }
+html.v2.prod-v2 .uc-category { background:var(--surface); color:var(--text) }
+html.v2.prod-v2 .uc-category option { background:var(--input-bg); color:var(--text) }
+html.v2.prod-v2 .uc-label { color:var(--muted) }
+html.v2.prod-v2 .uc-fields .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.prod-v2 .uc-unit option { background:var(--input-bg); color:var(--text) }
+html.v2.prod-v2 .uc-swap { color:var(--accent-text) }
+html.v2.prod-v2 .tool-status.error { color:var(--cv-danger) }
+html.v2.prod-v2 .uc-link { color:var(--accent-text) }
+html.v2.prod-v2 .uc-table th { color:var(--muted) }
+html.v2.prod-v2 .uc-table td:first-child { color:var(--text) }
+html.v2.prod-v2 .uc-table td:last-child { color:var(--accent-text) }
+html.v2.prod-v2 .uc-table tbody tr:nth-child(even) { background:var(--surface) }
+html.v2.prod-v2 .uc-rel-list a { color:var(--accent-text) }
+html.v2.prod-v2 .uc-rel-list .rel-desc { color:var(--muted) }
+html.v2.prod-v2 .tz-grid .text-input option { background:var(--input-bg); color:var(--text) }
+html.v2.prod-v2 .tz-result-main { color:var(--text) }
+html.v2.prod-v2 .tz-result-arrow { color:var(--accent-text) }
+html.v2.prod-v2 .tz-result-sub { color:var(--muted) }
+html.v2.prod-v2 .tz-result-sub .day-note { color:var(--cv-warn) }
+html.v2.prod-v2 .conv-table th { color:var(--muted) }
+html.v2.prod-v2 .conv-table td:first-child { color:var(--text) }
+html.v2.prod-v2 .conv-table td:last-child { color:var(--accent-text) }
+html.v2.prod-v2 .conv-table tbody tr:nth-child(even) { background:var(--surface) }
+html.v2.prod-v2 .conv-table .day-note { color:var(--cv-warn) }
+html.v2.prod-v2 .vr-card { background:var(--surface) }
+html.v2.prod-v2 .vr-card-label { color:var(--muted) }
+html.v2.prod-v2 .vr-card-value { color:var(--text) }
+html.v2.prod-v2 .vr-card-sub { color:var(--muted) }
+html.v2.prod-v2 .vr-card--accent .vr-card-value { color:var(--accent-text) }
+html.v2.prod-v2 .st-rate-note { color:var(--muted) }
+html.v2.prod-v2 .nw-section-label { color:var(--muted) }
+html.v2.prod-v2 .nw-negative .vr-card-value { color:var(--cv-danger) }
+html.v2.prod-v2 .nw-delta-pos { color:var(--accent-text) }
+html.v2.prod-v2 .nw-delta-neg { color:var(--cv-danger) }
+html.v2.prod-v2 .nw-table th { color:var(--muted) }
+html.v2.prod-v2 .nw-pos { color:var(--accent-text) }
+html.v2.prod-v2 .nw-neg { color:var(--cv-danger) }
+html.v2.prod-v2 .nw-del { color:var(--muted) }
+html.v2.prod-v2 .nw-del:hover { color:var(--cv-danger) }
+html.v2.prod-v2 .tl-label { color:var(--muted) }
+html.v2.prod-v2 .tl-date { background:var(--surface); color:var(--text) }
+html.v2.prod-v2 .tl-table th { color:var(--muted); background:var(--surface) }
+html.v2.prod-v2 .tl-table td { color:var(--text) }
+html.v2.prod-v2 .tl-name { background:var(--surface); color:var(--text) }
+html.v2.prod-v2 .tl-dur { background:var(--surface); color:var(--text) }
+html.v2.prod-v2 .tl-dep { background:var(--surface); color:var(--text) }
+html.v2.prod-v2 .tl-del { color:var(--muted) }
+html.v2.prod-v2 .tl-del:hover { color:var(--cv-danger) }
+html.v2.prod-v2 .tl-stat { background:var(--surface) }
+html.v2.prod-v2 .tl-stat-value { color:var(--accent-text) }
+html.v2.prod-v2 .tl-stat-label { color:var(--muted) }
+html.v2.prod-v2 .tl-dep-tag { color:var(--muted) }
+html.v2.prod-v2 .tl-critical-mark { color:var(--accent-text) }
+html.v2.prod-v2 .mode-toggle { background:var(--surface) }
+html.v2.prod-v2 .mode-btn { color:var(--muted) }
+html.v2.prod-v2 .mode-btn:hover { color:var(--text) }
+html.v2.prod-v2 .stat-lbl { color:var(--muted) }
+html.v2.prod-v2 .stat-num { color:var(--text) }
+html.v2.prod-v2 #stat-time { color:var(--accent-text) }
+html.v2.prod-v2 #stat-wpm { color:var(--accent-text) }
+html.v2.prod-v2 #stat-streak { color:var(--cv-danger) }
+html.v2.prod-v2 .text-display { background:var(--surface); color:var(--muted) }
+html.v2.prod-v2 .word-display { background:var(--surface); color:var(--muted) }
+html.v2.prod-v2 .char.correct { color:var(--text) }
+html.v2.prod-v2 .char.wrong { color:var(--cv-danger) }
+html.v2.prod-v2 .char.current { color:var(--text) }
+html.v2.prod-v2 .modal-overlay { background:var(--surface) }
+html.v2.prod-v2 .modal-card { background:var(--surface) }
+html.v2.prod-v2 .modal-stats .stat-num { color:var(--accent-text) }
+html.v2.tt-v2 body { color:var(--text); background:var(--surface) }
+html.v2.tt-v2 .brand-text small { color:var(--muted) }
+html.v2.tt-v2 .back-link { color:var(--muted) }
+html.v2.tt-v2 .back-link:hover { color:var(--text) }
+html.v2.tt-v2 .card { background:var(--surface) }
+html.v2.tt-v2 .page-title { color:var(--text) }
+html.v2.tt-v2 .page-subtitle { color:var(--muted) }
+html.v2.tt-v2 .field-label { color:var(--muted) }
+html.v2.tt-v2 .text-area { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 .text-area::placeholder { color:var(--muted) }
+html.v2.tt-v2 .text-area--output { color:var(--accent-text) }
+html.v2.tt-v2 .mode-btn { color:var(--text) }
+html.v2.tt-v2 .mode-btn:hover { color:var(--accent-text) }
+html.v2.tt-v2 .btn-secondary { color:var(--text) }
+html.v2.tt-v2 .faq-card p { color:var(--muted) }
+html.v2.tt-v2 .related-tools > p a { color:var(--accent-text) }
+html.v2.tt-v2 .related-tools h2 { color:var(--muted) }
+html.v2.tt-v2 .related-tools a:not(p a) { color:var(--text) }
+html.v2.tt-v2 .related-tools a:not(p a):hover { color:var(--accent-text) }
+html.v2.tt-v2 .site-footer { color:var(--muted) }
+html.v2.tt-v2 .breadcrumb { color:var(--muted) }
+html.v2.tt-v2 .breadcrumb a { color:var(--accent-text) }
+html.v2.tt-v2 .breadcrumb a:hover { color:var(--accent-text) }
+html.v2.tt-v2 .breadcrumb .sep { color:var(--muted) }
+html.v2.tt-v2 .breadcrumb .current { color:var(--muted) }
+html.v2.tt-v2 .footer-links a { color:var(--accent-text) }
+html.v2.tt-v2 .footer-links a:hover { color:var(--accent-text) }
+html.v2.tt-v2 .stat-box { background:var(--surface) }
+html.v2.tt-v2 .stat-value { color:var(--text) }
+html.v2.tt-v2 .stat-label { color:var(--muted) }
+html.v2.tt-v2 .stat-sub { color:var(--muted) }
+html.v2.tt-v2 .limits-heading { color:var(--text) }
+html.v2.tt-v2 .limit-name { color:var(--text) }
+html.v2.tt-v2 .limit-count { color:var(--accent-text) }
+html.v2.tt-v2 .limit-count.is-over { color:var(--cv-danger) }
+html.v2.tt-v2 .stat-box--accent .stat-value { color:var(--accent-text) }
+html.v2.tt-v2 .summary-box { background:var(--surface) }
+html.v2.tt-v2 .summary-box .summary-value { color:var(--accent-text) }
+html.v2.tt-v2 .summary-box .summary-label { color:var(--muted) }
+html.v2.tt-v2 .summary-box.has-issues .summary-value { color:var(--cv-warn) }
+html.v2.tt-v2 .issue-item { background:var(--surface) }
+html.v2.tt-v2 .issue-type { color:var(--cv-warn) }
+html.v2.tt-v2 .issue-text { color:var(--text) }
+html.v2.tt-v2 .issue-text code { color:var(--text) }
+html.v2.tt-v2 .issue-hint { color:var(--muted) }
+html.v2.tt-v2 .tool-heading { color:var(--text) }
+html.v2.tt-v2 .text-area--result { background:var(--input-bg) }
+html.v2.tt-v2 .result-label { color:var(--muted) }
+html.v2.tt-v2 .error-banner { background:var(--surface); color:var(--cv-danger) }
+html.v2.tt-v2 .error-banner .error-title { color:var(--cv-danger) }
+html.v2.tt-v2 .tool-status { color:var(--muted) }
+html.v2.tt-v2 .tool-status.is-error { color:var(--cv-danger) }
+html.v2.tt-v2 .tool-status.is-success { color:var(--accent-text) }
+html.v2.tt-v2 .text-area--code { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 .text-area--code::placeholder { color:var(--muted) }
+html.v2.tt-v2 .error-banner { color:var(--text) }
+html.v2.tt-v2 .tool-card .btn.btn-secondary { color:var(--accent-text) }
+html.v2.tt-v2 .ht-label { color:var(--muted) }
+html.v2.tt-v2 .ht-input { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 .ht-select { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 .ht-check { color:var(--text) }
+html.v2.tt-v2 .ht-platform { background:var(--surface); color:var(--muted) }
+html.v2.tt-v2 .ht-platform:hover { color:var(--accent-text) }
+html.v2.tt-v2 .ht-meta { color:var(--muted) }
+html.v2.tt-v2 .ht-chip { color:var(--accent-text) }
+html.v2.tt-v2 .ht-chip.is-copied { color:var(--text) }
+html.v2.tt-v2 .results-table th { color:var(--muted); background:var(--surface) }
+html.v2.tt-v2 .results-table td { color:var(--text) }
+html.v2.tt-v2 .results-table td.num { color:var(--accent-text) }
+html.v2.tt-v2 .results-table td.phrase { color:var(--text) }
+html.v2.tt-v2 .results-empty { color:var(--muted) }
+html.v2.tt-v2 #kd-input.text-area { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 #kd-ngram.text-input { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 #kd-ngram option { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 .results-table-wrap { background:var(--surface) }
+html.v2.tt-v2 .results-table th { background:var(--surface); color:var(--muted) }
+html.v2.tt-v2 .results-table tr:nth-child(even) td { background:var(--surface) }
+html.v2.tt-v2 #lorem-count.text-input { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 #lorem-type.text-input { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 #lorem-type option { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 label.result-label:has(input[type="checkbox"]) { color:var(--text) }
+html.v2.tt-v2 #lorem-output.text-area--result { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 .mode-tabs { background:var(--surface) }
+html.v2.tt-v2 .mode-tab { color:var(--muted) }
+html.v2.tt-v2 .mode-tab:hover { color:var(--text) }
+html.v2.tt-v2 .text-area--result { background:var(--input-bg); color:var(--accent-text) }
+html.v2.tt-v2 .nato-cell { background:var(--surface) }
+html.v2.tt-v2 .nato-word { color:var(--text) }
+html.v2.tt-v2 .text-area--result { color:var(--accent-text) }
+html.v2.tt-v2 .nato-letter { color:var(--accent-text) }
+html.v2.tt-v2 .uc-category { background:var(--surface); color:var(--text) }
+html.v2.tt-v2 .uc-category option { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 .uc-label { color:var(--muted) }
+html.v2.tt-v2 .uc-fields .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 .uc-unit option { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 .uc-swap { color:var(--accent-text) }
+html.v2.tt-v2 .uc-result { background:var(--surface) !important; color:var(--accent-text) !important }
+html.v2.tt-v2 .tool-status.error { color:var(--cv-danger) }
+html.v2.tt-v2 .uc-link { color:var(--accent-text) }
+html.v2.tt-v2 .uc-table th { color:var(--muted) }
+html.v2.tt-v2 .uc-table td:first-child { color:var(--text) }
+html.v2.tt-v2 .uc-table td:last-child { color:var(--accent-text) }
+html.v2.tt-v2 .uc-table tbody tr:nth-child(even) { background:var(--surface) }
+html.v2.tt-v2 .uc-rel-list a { color:var(--accent-text) }
+html.v2.tt-v2 .uc-rel-list .rel-desc { color:var(--muted) }
+html.v2.tt-v2 .tz-grid .text-input option { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 .tz-result-main { color:var(--text) }
+html.v2.tt-v2 .tz-result-arrow { color:var(--accent-text) }
+html.v2.tt-v2 .tz-result-sub { color:var(--muted) }
+html.v2.tt-v2 .tz-result-sub .day-note { color:var(--cv-warn) }
+html.v2.tt-v2 .conv-table th { color:var(--muted) }
+html.v2.tt-v2 .conv-table td:first-child { color:var(--text) }
+html.v2.tt-v2 .conv-table td:last-child { color:var(--accent-text) }
+html.v2.tt-v2 .conv-table tbody tr:nth-child(even) { background:var(--surface) }
+html.v2.tt-v2 .conv-table .day-note { color:var(--cv-warn) }
+html.v2.tt-v2 .vr-card { background:var(--surface) }
+html.v2.tt-v2 .vr-card-label { color:var(--muted) }
+html.v2.tt-v2 .vr-card-value { color:var(--text) }
+html.v2.tt-v2 .vr-card-sub { color:var(--muted) }
+html.v2.tt-v2 .vr-card--accent .vr-card-value { color:var(--accent-text) }
+html.v2.tt-v2 .st-rate-note { color:var(--muted) }
+html.v2.tt-v2 .md-item { background:var(--surface) }
+html.v2.tt-v2 .md-text { color:var(--text) }
+html.v2.tt-v2 .md-badge--ok { color:var(--accent-text) }
+html.v2.tt-v2 .md-badge--warn { color:var(--cv-warn) }
+html.v2.tt-v2 .md-badge--bad { color:var(--cv-danger) }
+html.v2.tt-v2 .md-hint { color:var(--muted) }
+html.v2.tt-v2 .tool-actions .result-label { color:var(--text) }
+html.v2.tt-v2 #dedup-input { background:var(--input-bg) }
+html.v2.tt-v2 #dedup-output { background:var(--input-bg) }
+html.v2.tt-v2 #line-stats { color:var(--accent-text) !important }
+html.v2.tt-v2 .sl-label { color:var(--muted) }
+html.v2.tt-v2 .sl-input { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 .sl-select { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 .sl-meta { color:var(--muted) }
+html.v2.tt-v2 .sl-card { background:var(--surface) }
+html.v2.tt-v2 .sl-slogan { color:var(--text) }
+html.v2.tt-v2 .sl-cat { color:var(--accent-text) }
+html.v2.tt-v2 .sl-cliche { color:var(--cv-warn) }
+html.v2.tt-v2 #slug-input { background:var(--input-bg) }
+html.v2.tt-v2 #slug-separator { background:var(--surface); color:var(--text) }
+html.v2.tt-v2 #slug-separator option { background:var(--input-bg); color:var(--text) }
+html.v2.tt-v2 #slug-output { background:var(--surface) }
+html.v2.tt-v2 .options-box { background:var(--input-bg) }
+html.v2.tt-v2 .options-label { color:var(--muted) }
+html.v2.tt-v2 .opt-check { color:var(--text) }
+html.v2.tt-v2 #input-text { background:var(--input-bg) }
+html.v2.tt-v2 #output-text { background:var(--input-bg) }
+html.v2.tt-v2 .opt-check:hover { color:var(--text) }
+html.v2.tt-v2 .diff-output { background:var(--surface); color:var(--text) }
+html.v2.tt-v2 .diff-output:empty::before { color:var(--muted) }
+html.v2.tt-v2 .diff-output del { color:var(--cv-danger) }
+html.v2.tt-v2 .diff-legend { color:var(--muted) }
+html.v2.tt-v2 .pal-check { color:var(--text) }
+html.v2.tt-v2 .pal-result.is-yes { color:var(--accent-text) }
+html.v2.tt-v2 .pal-result.is-no { color:var(--muted) }
+html.v2.tt-v2 select.text-input { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 body { color:var(--text); background:var(--surface) }
+html.v2.dev-v2 .brand-text small { color:var(--muted) }
+html.v2.dev-v2 .back-link { color:var(--muted) }
+html.v2.dev-v2 .back-link:hover { color:var(--text) }
+html.v2.dev-v2 .card { background:var(--surface) }
+html.v2.dev-v2 .page-title { color:var(--text) }
+html.v2.dev-v2 .page-subtitle { color:var(--muted) }
+html.v2.dev-v2 .tool-heading { color:var(--text) }
+html.v2.dev-v2 .field-label { color:var(--muted) }
+html.v2.dev-v2 .clock-item { background:var(--surface) }
+html.v2.dev-v2 .clock-label { color:var(--muted) }
+html.v2.dev-v2 .clock-value { color:var(--text) }
+html.v2.dev-v2 .clock-value--mono { color:var(--accent-text) }
+html.v2.dev-v2 .clock-sub { color:var(--muted) }
+html.v2.dev-v2 .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 .text-input::placeholder { color:var(--muted) }
+html.v2.dev-v2 .unit-option { color:var(--text) }
+html.v2.dev-v2 .btn-secondary { color:var(--text) }
+html.v2.dev-v2 .result-label { color:var(--muted) }
+html.v2.dev-v2 .result-value { color:var(--text) }
+html.v2.dev-v2 .result-value--mono { color:var(--accent-text) }
+html.v2.dev-v2 .tool-status { color:var(--muted) }
+html.v2.dev-v2 .tool-status.is-error { color:var(--cv-danger) }
+html.v2.dev-v2 .tool-status.is-success { color:var(--accent-text) }
+html.v2.dev-v2 .faq-card p { color:var(--muted) }
+html.v2.dev-v2 .related-tools > p a { color:var(--accent-text) }
+html.v2.dev-v2 .related-tools h2 { color:var(--muted) }
+html.v2.dev-v2 .related-tools a:not(p a) { color:var(--text) }
+html.v2.dev-v2 .related-tools a:not(p a):hover { color:var(--accent-text) }
+html.v2.dev-v2 .site-footer { color:var(--muted) }
+html.v2.dev-v2 .breadcrumb { color:var(--muted) }
+html.v2.dev-v2 .breadcrumb a { color:var(--accent-text) }
+html.v2.dev-v2 .breadcrumb a:hover { color:var(--accent-text) }
+html.v2.dev-v2 .breadcrumb .sep { color:var(--muted) }
+html.v2.dev-v2 .breadcrumb .current { color:var(--muted) }
+html.v2.dev-v2 .footer-links a { color:var(--accent-text) }
+html.v2.dev-v2 .footer-links a:hover { color:var(--accent-text) }
+html.v2.dev-v2 .clock-card { background:var(--surface) }
+html.v2.dev-v2 .clock-value--sm { color:var(--text) }
+html.v2.dev-v2 .card.tool-card { background:var(--surface) }
+html.v2.dev-v2 .result-box { background:var(--surface) }
+html.v2.dev-v2 .copy-btn { color:var(--accent-text) }
+html.v2.dev-v2 .tool-status.error { color:var(--cv-danger) }
+html.v2.dev-v2 .perm-col { background:var(--surface) }
+html.v2.dev-v2 .perm-col-title { color:var(--text) }
+html.v2.dev-v2 .perm-col-sub { color:var(--muted) }
+html.v2.dev-v2 .perm-check { color:var(--text) }
+html.v2.dev-v2 .perm-check b { color:var(--accent-text) }
+html.v2.dev-v2 .output-card { background:var(--surface) }
+html.v2.dev-v2 .output-label { color:var(--muted) }
+html.v2.dev-v2 .output-input { background:var(--input-bg); color:var(--accent-text) }
+html.v2.dev-v2 .text-input--select { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 .text-input--select option { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 .cron-label { color:var(--muted) }
+html.v2.dev-v2 .cron-input { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 .cron-input::placeholder { color:var(--muted) }
+html.v2.dev-v2 .cron-range { color:var(--muted) }
+html.v2.dev-v2 .cron-hint { color:var(--muted) }
+html.v2.dev-v2 .cron-hint code { color:var(--accent-text) }
+html.v2.dev-v2 .expr-label { color:var(--muted) }
+html.v2.dev-v2 .expr-value { color:var(--text) }
+html.v2.dev-v2 .human-text.is-error { color:var(--cv-danger) }
+html.v2.dev-v2 .text-area { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 .text-area::placeholder { color:var(--muted) }
+html.v2.dev-v2 .stat-box { background:var(--surface) }
+html.v2.dev-v2 .stat-value { color:var(--text) }
+html.v2.dev-v2 .stat-box--accent .stat-value { color:var(--accent-text) }
+html.v2.dev-v2 .stat-label { color:var(--muted) }
+html.v2.dev-v2 .text-area--result { background:var(--input-bg) }
+html.v2.dev-v2 .error-banner { background:var(--surface); color:var(--cv-danger) }
+html.v2.dev-v2 .error-banner .error-title { color:var(--cv-danger) }
+html.v2.dev-v2 .text-area--code { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 .text-area--code::placeholder { color:var(--muted) }
+html.v2.dev-v2 .error-banner { color:var(--text) }
+html.v2.dev-v2 .tool-card .btn.btn-secondary { color:var(--accent-text) }
+html.v2.dev-v2 .drop-text { color:var(--text) }
+html.v2.dev-v2 .drop-or { color:var(--muted) }
+html.v2.dev-v2 .file-meta { color:var(--muted) }
+html.v2.dev-v2 .file-meta .meta-name { color:var(--text) }
+html.v2.dev-v2 .file-meta .meta-cols { color:var(--accent-text) }
+html.v2.dev-v2 .builder-label { color:var(--muted) }
+html.v2.dev-v2 .builder-select { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 .check-item { color:var(--text) }
+html.v2.dev-v2 .stat-box--added { background:var(--surface) }
+html.v2.dev-v2 .stat-box--added .stat-value { color:var(--accent-text) }
+html.v2.dev-v2 .stat-box--removed { background:var(--surface) }
+html.v2.dev-v2 .stat-box--removed .stat-value { color:var(--cv-danger) }
+html.v2.dev-v2 .stat-box--changed { background:var(--surface) }
+html.v2.dev-v2 .stat-box--changed .stat-value { color:var(--cv-warn) }
+html.v2.dev-v2 .diff-table th { background:var(--surface); color:var(--muted) }
+html.v2.dev-v2 .diff-table td { color:var(--text) }
+html.v2.dev-v2 .badge-added { color:var(--accent-text) }
+html.v2.dev-v2 .badge-removed { color:var(--cv-danger) }
+html.v2.dev-v2 .badge-changed { color:var(--cv-warn) }
+html.v2.dev-v2 .badge-unchanged { color:var(--muted) }
+html.v2.dev-v2 .cell-old { color:var(--cv-danger) }
+html.v2.dev-v2 td.diff-changes { color:var(--cv-warn) }
+html.v2.dev-v2 .seo-card p { color:var(--muted) }
+html.v2.dev-v2 .format-toggle-btn { background-color:var(--surface); color:var(--text) }
+html.v2.dev-v2 .format-toggle-btn.active { color:#ffffff !important }
+html.v2.dev-v2 textarea.text-input { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 textarea.text-input::placeholder { color:var(--muted) }
+html.v2.dev-v2 .mode-tabs { background:var(--surface) }
+html.v2.dev-v2 .mode-tab { color:var(--muted) }
+html.v2.dev-v2 .mode-tab:hover { color:var(--text) }
+html.v2.dev-v2 .drop-zone { background:var(--surface); color:var(--text) }
+html.v2.dev-v2 .drop-zone small { color:var(--muted) }
+html.v2.dev-v2 .preview-box { background:var(--input-bg) }
+html.v2.dev-v2 .preview-box img { background:var(--input-bg) }
+html.v2.dev-v2 .meta-line { color:var(--muted) }
+html.v2.dev-v2 .base64-output { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 .base64-input { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 .base64-output::placeholder { color:var(--muted) }
+html.v2.dev-v2 .base64-input::placeholder { color:var(--muted) }
+html.v2.dev-v2 .jwt-status.is-ok { background:var(--surface) }
+html.v2.dev-v2 .jwt-status.is-ok .status-title { color:var(--accent-text) }
+html.v2.dev-v2 .jwt-status.is-expired { background:var(--surface) }
+html.v2.dev-v2 .jwt-status.is-expired .status-title { color:var(--cv-danger) }
+html.v2.dev-v2 .jwt-status.is-warning { background:var(--surface) }
+html.v2.dev-v2 .jwt-status.is-warning .status-title { color:var(--cv-warn) }
+html.v2.dev-v2 .jwt-status .status-title { color:var(--text) }
+html.v2.dev-v2 .jwt-status .status-detail { color:var(--text) }
+html.v2.dev-v2 .jwt-json { background:var(--surface); color:var(--text) }
+html.v2.dev-v2 .claim-box { background:var(--surface) }
+html.v2.dev-v2 .claim-label { color:var(--muted) }
+html.v2.dev-v2 .claim-value { color:var(--text) }
+html.v2.dev-v2 .claim-sub { color:var(--muted) }
+html.v2.dev-v2 .jwt-disclaimer { color:var(--muted) }
+html.v2.dev-v2 .seo-card code { color:var(--accent-text) }
+html.v2.dev-v2 .password-display { background:var(--surface) }
+html.v2.dev-v2 .password-output { color:var(--text) }
+html.v2.dev-v2 .strength-label { color:var(--muted) }
+html.v2.dev-v2 .strength-label.weak { color:var(--cv-danger) }
+html.v2.dev-v2 .strength-label.fair { color:var(--cv-warn) }
+html.v2.dev-v2 .strength-label.good { color:var(--accent-text) }
+html.v2.dev-v2 .strength-label.strong { color:var(--accent-text) }
+html.v2.dev-v2 .option-label { color:var(--muted) }
+html.v2.dev-v2 .option-value { color:var(--accent-text) }
+html.v2.dev-v2 .option-toggle { color:var(--text) }
+html.v2.dev-v2 .toggle-box { background:var(--surface) }
+html.v2.dev-v2 .tips-list li { color:var(--muted) }
+html.v2.dev-v2 .tips-list li::marker { color:var(--accent-text) }
+html.v2.dev-v2 .pattern-slash { color:var(--muted) }
+html.v2.dev-v2 .pattern-input { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 .pattern-input::placeholder { color:var(--muted) }
+html.v2.dev-v2 .flag-chip { color:var(--text) }
+html.v2.dev-v2 .flag-chip em { color:var(--muted) }
+html.v2.dev-v2 .flag-chip:has(input:checked) em { color:var(--accent-text) }
+html.v2.dev-v2 .preset-label { color:var(--muted) }
+html.v2.dev-v2 .preset-chip { color:var(--muted) }
+html.v2.dev-v2 .preset-chip:hover { color:var(--accent-text) }
+html.v2.dev-v2 .live-note { color:var(--muted) }
+html.v2.dev-v2 .match-count { color:var(--accent-text) }
+html.v2.dev-v2 .match-more { color:var(--muted) }
+html.v2.dev-v2 .highlight-box { background:var(--surface); color:var(--text) }
+html.v2.dev-v2 .highlight-box { background:var(--surface) }
+html.v2.dev-v2 .tool-status.is-error { color:var(--text) }
+html.v2.dev-v2 .char-counter { color:var(--muted) }
+html.v2.dev-v2 .char-counter.over { color:var(--cv-danger) }
+html.v2.dev-v2 .preview-heading { color:var(--muted) }
+html.v2.dev-v2 .og-image-placeholder { color:var(--muted) }
+html.v2.dev-v2 .builder-input { background:var(--input-bg); color:var(--text) }
+html.v2.dev-v2 .builder-block { background:var(--surface) }
+html.v2.dev-v2 .builder-heading { color:var(--accent-text) }
+html.v2.dev-v2 .check-item .check-type { color:var(--muted) }
+html.v2.dev-v2 .row-eq { color:var(--muted) }
+html.v2.dev-v2 .btn-remove { background:var(--surface); color:var(--cv-danger) }
+html.v2.dev-v2 .btn-remove:hover { background:var(--surface) }
+html.v2.dev-v2 .sql-output { background:var(--surface) }
+
+/* Inline style="color:#hex" repairs on Phase E pages (muted text -> token) */
+html.v2.ft-v2 [style*="color:#94a3b8"], html.v2.ft-v2 [style*="color:#64748b"],
+html.v2.prod-v2 [style*="color:#475569"], html.v2.prod-v2 [style*="color:#64748b"],
+html.v2.prod-v2 [style*="color:#94a3b8"], html.v2.tt-v2 [style*="color:#94a3b8"],
+html.v2.tt-v2 [style*="color:#64748b"], html.v2.dev-v2 [style*="color:#94a3b8"],
+html.v2.dev-v2 [style*="color:#64748b"], html.v2.dev-v2 [style*="color:#475569"] { color: var(--muted) !important; }
