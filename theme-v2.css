@@ -2085,7 +2085,8 @@ html.v2.home[data-theme="dark"]{
   --hm-card:#0f2431; --hm-line:#1f4251; --hm-acc:#ff9f1c; --hm-onacc:#0a1626;
 }
 html.v2.home .w{max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box}
-html.v2.home body{background:var(--hm-main) !important;color:var(--hm-ink) !important}
+html.v2.home,html.v2.home *,html.v2.home *::before,html.v2.home *::after{box-sizing:border-box}
+html.v2.home body{background:var(--hm-main) !important;color:var(--hm-ink) !important;margin:0}
 html.v2.home .hm-hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px;align-items:center;padding:72px 0 56px}
 html.v2.home .hm-eye{margin:0 0 16px;font-size:14px;font-weight:500;letter-spacing:.04em;color:var(--hm-ink2)}
 html.v2.home h1{font:700 clamp(2.5rem,6vw,4.5rem)/1.02 var(--font-head);letter-spacing:-.03em;margin:0}
