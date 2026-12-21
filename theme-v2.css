@@ -1063,3 +1063,87 @@ html.v2.vr-v2 .vr-card-label { color:var(--muted) }
 html.v2.vr-v2 .vr-card-value { color:var(--text) }
 html.v2.vr-v2 .vr-card-sub { color:var(--muted) }
 html.v2.vr-v2 .vr-card--accent .vr-card-value { color:var(--accent-text) }
+
+/* ==========================================================================
+   cc-v2: token remap for legacy hardcoded-dark crypto-tools stylesheets
+   (crypto-converter shared + per-variant + crypto-tax-calculator).
+   ========================================================================== */
+html.v2.cc-v2, html.v2.ctx-v2 { --cv-danger: #dc2626; --cv-danger-text: #b91c1c; --cv-warn: #b45309; }
+html.v2.cc-v2[data-theme="dark"], html.v2.ctx-v2[data-theme="dark"] { --cv-danger: #f87171; --cv-danger-text: #fca5a5; --cv-warn: #fbbf24; }
+@media (prefers-color-scheme: dark) {
+  html.v2.cc-v2:not([data-theme="light"]), html.v2.ctx-v2:not([data-theme="light"]) { --cv-danger: #f87171; --cv-danger-text: #fca5a5; --cv-warn: #fbbf24; }
+}
+html.v2.cc-v2 body { color:var(--text); background:var(--surface) }
+html.v2.cc-v2 .brand-text small { color:var(--muted) }
+html.v2.cc-v2 .live-badge { color:var(--accent-text) }
+html.v2.cc-v2 .back-link { color:var(--muted) }
+html.v2.cc-v2 .back-link:hover { color:var(--text) }
+html.v2.cc-v2 .card { background:var(--surface) }
+html.v2.cc-v2 .page-title { color:var(--text) }
+html.v2.cc-v2 .intro-text { color:var(--muted) }
+html.v2.cc-v2 .field-label { color:var(--muted) }
+html.v2.cc-v2 .field-box { background:var(--surface) }
+html.v2.cc-v2 #amount-input { color:var(--text) }
+html.v2.cc-v2 #amount-input::placeholder { color:var(--muted) }
+html.v2.cc-v2 .result-value { color:var(--accent-text) }
+html.v2.cc-v2 select { background-color:var(--input-bg); color:var(--text) }
+html.v2.cc-v2 select optgroup { color:var(--muted) }
+html.v2.cc-v2 .swap-btn { color:var(--accent-text) }
+html.v2.cc-v2 .rate-line { color:var(--muted) }
+html.v2.cc-v2 .rate-line b { color:var(--text) }
+html.v2.cc-v2 .rate-value { color:var(--accent-text) !important }
+html.v2.cc-v2 .rate-time { color:var(--muted) }
+html.v2.cc-v2 .quick-label { color:var(--muted) }
+html.v2.cc-v2 .quick-chip { color:var(--text) }
+html.v2.cc-v2 .quick-chip:hover { color:var(--accent-text) }
+html.v2.cc-v2 .ticker-item { background:var(--surface) }
+html.v2.cc-v2 .ticker-code { color:var(--muted) }
+html.v2.cc-v2 .ticker-name { color:var(--muted) }
+html.v2.cc-v2 .ticker-price { color:var(--text) }
+html.v2.cc-v2 .ticker-change.up { color:var(--accent-text) }
+html.v2.cc-v2 .ticker-change.down { color:var(--cv-danger) }
+html.v2.cc-v2 .ticker-change.flat { color:var(--muted) }
+html.v2.cc-v2 .faq-card p { color:var(--muted) }
+html.v2.cc-v2 .popular-link { background:var(--surface); color:var(--text) }
+html.v2.cc-v2 .popular-link:hover { color:var(--accent-text) }
+html.v2.cc-v2 .related-tools > p a { color:var(--accent-text) }
+html.v2.cc-v2 .related-tools h2 { color:var(--muted) }
+html.v2.cc-v2 .related-tools a:not(p a) { color:var(--text) }
+html.v2.cc-v2 .related-tools a:not(p a):hover { color:var(--accent-text) }
+html.v2.cc-v2 .site-footer { color:var(--muted) }
+html.v2.cc-v2 .fine-print { color:var(--muted) }
+html.v2.cc-v2 .breadcrumb { color:var(--muted) }
+html.v2.cc-v2 .breadcrumb a { color:var(--accent-text) }
+html.v2.cc-v2 .breadcrumb a:hover { color:var(--accent-text) }
+html.v2.cc-v2 .breadcrumb .sep { color:var(--muted) }
+html.v2.cc-v2 .breadcrumb .current { color:var(--muted) }
+html.v2.cc-v2 .footer-links a { color:var(--accent-text) }
+html.v2.cc-v2 .footer-links a:hover { color:var(--accent-text) }
+html.v2.cc-v2 .amount-chip { color:var(--text) }
+html.v2.cc-v2 .amount-chip:hover { color:var(--accent-text) }
+html.v2.cc-v2 .conv-table th { color:var(--accent-text) }
+html.v2.cc-v2 .guide-card ol { color:var(--text) }
+html.v2.cc-v2 .page-subtitle { color:var(--muted) }
+html.v2.cc-v2 .text-area { background:var(--input-bg); color:var(--text) }
+html.v2.cc-v2 .text-area::placeholder { color:var(--muted) }
+html.v2.cc-v2 .btn-secondary { color:var(--text) }
+html.v2.cc-v2 .stat-box { background:var(--surface) }
+html.v2.cc-v2 .stat-value { color:var(--text) }
+html.v2.cc-v2 .stat-box--accent .stat-value { color:var(--accent-text) }
+html.v2.cc-v2 .stat-label { color:var(--muted) }
+html.v2.cc-v2 .tool-heading { color:var(--text) }
+html.v2.cc-v2 .text-area--result { background:var(--input-bg) }
+html.v2.cc-v2 .result-label { color:var(--muted) }
+html.v2.cc-v2 .error-banner { background:var(--surface); color:var(--cv-danger) }
+html.v2.cc-v2 .error-banner .error-title { color:var(--cv-danger) }
+html.v2.cc-v2 .tool-status { color:var(--muted) }
+html.v2.cc-v2 .tool-status.is-error { color:var(--cv-danger) }
+html.v2.cc-v2 .tool-status.is-success { color:var(--accent-text) }
+html.v2.cc-v2 .tool-card .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.cc-v2 .tool-card .text-input::placeholder { color:var(--muted) }
+html.v2.cc-v2 .field-hint { color:var(--muted) }
+html.v2.cc-v2 #results.stat-item { background:var(--surface) }
+html.v2.cc-v2 .stat-item { background:var(--surface) }
+html.v2.cc-v2 .stat-item .stat-label { color:var(--muted) }
+html.v2.cc-v2 .stat-item .stat-value { color:var(--text) }
+html.v2.cc-v2 .tool-disclaimer { color:var(--muted); background:var(--surface) }
