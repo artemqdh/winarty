@@ -1147,3 +1147,184 @@ html.v2.cc-v2 .stat-item { background:var(--surface) }
 html.v2.cc-v2 .stat-item .stat-label { color:var(--muted) }
 html.v2.cc-v2 .stat-item .stat-value { color:var(--text) }
 html.v2.cc-v2 .tool-disclaimer { color:var(--muted); background:var(--surface) }
+
+/* ==========================================================================
+   dt-v2: token remap for legacy hardcoded-dark design-tools stylesheets.
+   Preview/output areas (stages, canvases, QR, ascii, thumbnails) keep their
+   intrinsic colors; only the UI around them adapts.
+   ========================================================================== */
+html.v2.dt-v2, html.v2.dtv-v2 { --cv-danger: #dc2626; --cv-danger-text: #b91c1c; --cv-warn: #b45309; }
+html.v2.dt-v2[data-theme="dark"], html.v2.dtv-v2[data-theme="dark"] { --cv-danger: #f87171; --cv-danger-text: #fca5a5; --cv-warn: #fbbf24; }
+@media (prefers-color-scheme: dark) {
+  html.v2.dt-v2:not([data-theme="light"]), html.v2.dtv-v2:not([data-theme="light"]) { --cv-danger: #f87171; --cv-danger-text: #fca5a5; --cv-warn: #fbbf24; }
+}
+html.v2.dt-v2 body { color:var(--text); background:var(--surface) }
+html.v2.dt-v2 .brand-text small { color:var(--muted) }
+html.v2.dt-v2 .back-link { color:var(--muted) }
+html.v2.dt-v2 .back-link:hover { color:var(--text) }
+html.v2.dt-v2 .card { background:var(--surface) }
+html.v2.dt-v2 .page-title { color:var(--text) }
+html.v2.dt-v2 .page-subtitle { color:var(--muted) }
+html.v2.dt-v2 .text-area { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .text-area::placeholder { color:var(--muted) }
+html.v2.dt-v2 .btn-secondary { color:var(--text) }
+html.v2.dt-v2 .stat-box { background:var(--surface) }
+html.v2.dt-v2 .stat-value { color:var(--text) }
+html.v2.dt-v2 .stat-box--accent .stat-value { color:var(--accent-text) }
+html.v2.dt-v2 .stat-label { color:var(--muted) }
+html.v2.dt-v2 .faq-card p { color:var(--muted) }
+html.v2.dt-v2 .related-tools > p a { color:var(--accent-text) }
+html.v2.dt-v2 .related-tools h2 { color:var(--muted) }
+html.v2.dt-v2 .related-tools a:not(p a) { color:var(--text) }
+html.v2.dt-v2 .related-tools a:not(p a):hover { color:var(--accent-text) }
+html.v2.dt-v2 .site-footer { color:var(--muted) }
+html.v2.dt-v2 .tool-heading { color:var(--text) }
+html.v2.dt-v2 .text-area--result { background:var(--input-bg) }
+html.v2.dt-v2 .result-label { color:var(--muted) }
+html.v2.dt-v2 .error-banner { background:var(--surface); color:var(--cv-danger) }
+html.v2.dt-v2 .error-banner .error-title { color:var(--cv-danger) }
+html.v2.dt-v2 .tool-status { color:var(--muted) }
+html.v2.dt-v2 .tool-status.is-error { color:var(--cv-danger) }
+html.v2.dt-v2 .tool-status.is-success { color:var(--accent-text) }
+html.v2.dt-v2 .breadcrumb { color:var(--muted) }
+html.v2.dt-v2 .breadcrumb a { color:var(--accent-text) }
+html.v2.dt-v2 .breadcrumb a:hover { color:var(--accent-text) }
+html.v2.dt-v2 .breadcrumb .sep { color:var(--muted) }
+html.v2.dt-v2 .breadcrumb .current { color:var(--muted) }
+html.v2.dt-v2 .footer-links a { color:var(--accent-text) }
+html.v2.dt-v2 .footer-links a:hover { color:var(--accent-text) }
+html.v2.dt-v2 .text-area--code { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .text-area--code::placeholder { color:var(--muted) }
+html.v2.dt-v2 .error-banner { color:var(--text) }
+html.v2.dt-v2 .tool-card .btn.btn-secondary { color:var(--accent-text) }
+html.v2.dt-v2 .cert-drop { color:var(--muted) }
+html.v2.dt-v2 .cert-drop-or { color:var(--muted) }
+html.v2.dt-v2 .cert-drop code { color:var(--accent-text) }
+html.v2.dt-v2 .cert-template-name { color:var(--muted) }
+html.v2.dt-v2 .cert-label { color:var(--muted) }
+html.v2.dt-v2 .cert-input { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .cert-select { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .cert-csv-more { color:var(--muted) }
+html.v2.dt-v2 .cert-hint { color:var(--muted) }
+html.v2.dt-v2 .cert-status { color:var(--accent-text) }
+html.v2.dt-v2 .uc-category { background:var(--surface); color:var(--text) }
+html.v2.dt-v2 .uc-category option { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .uc-label { color:var(--muted) }
+html.v2.dt-v2 .uc-fields .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .uc-unit option { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .uc-swap { color:var(--accent-text) }
+html.v2.dt-v2 .uc-result { background:var(--surface) !important; color:var(--accent-text) !important }
+html.v2.dt-v2 .tool-status.error { color:var(--cv-danger) }
+html.v2.dt-v2 .uc-link { color:var(--accent-text) }
+html.v2.dt-v2 .uc-table th { color:var(--muted) }
+html.v2.dt-v2 .uc-table td:first-child { color:var(--text) }
+html.v2.dt-v2 .uc-table td:last-child { color:var(--accent-text) }
+html.v2.dt-v2 .uc-table tbody tr:nth-child(even) { background:var(--surface) }
+html.v2.dt-v2 .uc-rel-list a { color:var(--accent-text) }
+html.v2.dt-v2 .uc-rel-list .rel-desc { color:var(--muted) }
+html.v2.dt-v2 .tz-grid .text-input option { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .tz-result-main { color:var(--text) }
+html.v2.dt-v2 .tz-result-arrow { color:var(--accent-text) }
+html.v2.dt-v2 .tz-result-sub { color:var(--muted) }
+html.v2.dt-v2 .tz-result-sub .day-note { color:var(--cv-warn) }
+html.v2.dt-v2 .conv-table th { color:var(--muted) }
+html.v2.dt-v2 .conv-table td:first-child { color:var(--text) }
+html.v2.dt-v2 .conv-table td:last-child { color:var(--accent-text) }
+html.v2.dt-v2 .conv-table tbody tr:nth-child(even) { background:var(--surface) }
+html.v2.dt-v2 .conv-table .day-note { color:var(--cv-warn) }
+html.v2.dt-v2 .vr-card { background:var(--surface) }
+html.v2.dt-v2 .vr-card-label { color:var(--muted) }
+html.v2.dt-v2 .vr-card-value { color:var(--text) }
+html.v2.dt-v2 .vr-card-sub { color:var(--muted) }
+html.v2.dt-v2 .vr-card--accent .vr-card-value { color:var(--accent-text) }
+html.v2.dt-v2 .cf-num-grid .mini-label { color:var(--muted) }
+html.v2.dt-v2 .cf-row-label { color:var(--accent-text) }
+html.v2.dt-v2 .cf-copy { color:var(--accent-text) }
+html.v2.dt-v2 input[type="color"]#color-picker { background:var(--input-bg) }
+html.v2.dt-v2 .text-input { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .text-input::placeholder { color:var(--muted) }
+html.v2.dt-v2 .rgb-field label { color:var(--muted) }
+html.v2.dt-v2 .shape-tab { background:var(--surface); color:var(--muted) }
+html.v2.dt-v2 .shape-tab:hover { color:var(--accent-text) }
+html.v2.dt-v2 .shape-tab.is-active { color:var(--text) }
+html.v2.dt-v2 .clip-hint { color:var(--muted) }
+html.v2.dt-v2 .clip-label { color:var(--muted) }
+html.v2.dt-v2 .clip-field select { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .builder-select { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .clip-value { color:var(--accent-text) }
+html.v2.dt-v2 #angle-value { color:var(--accent-text) }
+html.v2.dt-v2 .stop-row { background:var(--surface) }
+html.v2.dt-v2 .stop-color { background:var(--surface) }
+html.v2.dt-v2 .stop-pos-label { color:var(--accent-text) }
+html.v2.dt-v2 .stop-remove { background:var(--surface); color:var(--cv-danger) }
+html.v2.dt-v2 .stop-remove:hover:not(:disabled) { background:var(--surface) }
+html.v2.dt-v2 .stop-remove:disabled { color:var(--muted) }
+html.v2.dt-v2 .stop-remove.disabled { color:var(--muted) }
+html.v2.dt-v2 .mask-tab { background:var(--surface); color:var(--muted) }
+html.v2.dt-v2 .mask-tab:hover { color:var(--accent-text) }
+html.v2.dt-v2 .stop-trans-wrap { color:var(--muted) }
+html.v2.dt-v2 .stop-pos-val { color:var(--accent-text) }
+html.v2.dt-v2 .stop-remove { color:var(--cv-danger) }
+html.v2.dt-v2 .st-rate-note { color:var(--muted) }
+html.v2.dt-v2 .field-label { color:var(--muted) }
+html.v2.dt-v2 .drop-zone { background:var(--surface); color:var(--text) }
+html.v2.dt-v2 .drop-zone small { color:var(--muted) }
+html.v2.dt-v2 .aspect-check { color:var(--text) }
+html.v2.dt-v2 .file-meta { color:var(--muted) }
+html.v2.dt-v2 .file-meta strong { color:var(--text) }
+html.v2.dt-v2 .file-meta small { color:var(--muted) }
+html.v2.dt-v2 .exif-empty { background:var(--surface); color:var(--accent-text) }
+html.v2.dt-v2 .exif-key { color:var(--muted) }
+html.v2.dt-v2 .exif-val { color:var(--text) }
+html.v2.dt-v2 .strip-desc { color:var(--muted) }
+html.v2.dt-v2 .dropzone { background:var(--surface) }
+html.v2.dt-v2 .dropzone-text { color:var(--text) }
+html.v2.dt-v2 .dropzone-text strong { color:var(--text) }
+html.v2.dt-v2 .dropzone-hint { color:var(--muted) }
+html.v2.dt-v2 .file-info { background:var(--surface); color:var(--text) }
+html.v2.dt-v2 .file-info .file-name { color:var(--text) }
+html.v2.dt-v2 .file-info .file-meta { color:var(--muted) }
+html.v2.dt-v2 .quality-row label { color:var(--text) }
+html.v2.dt-v2 .quality-value { color:var(--accent-text) }
+html.v2.dt-v2 .target-input { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .target-input::placeholder { color:var(--muted) }
+html.v2.dt-v2 .target-unit { color:var(--muted) }
+html.v2.dt-v2 .target-hint { color:var(--muted) }
+html.v2.dt-v2 .result-box { background:var(--surface) }
+html.v2.dt-v2 .result-box--accent .stat-value { color:var(--accent-text) }
+html.v2.dt-v2 .tool-disclaimer { color:var(--muted) }
+html.v2.dt-v2 .convert-status { color:var(--accent-text) }
+html.v2.dt-v2 .convert-status.error { color:var(--cv-danger) }
+html.v2.dt-v2 .dropzone-icon { color:var(--accent-text) }
+html.v2.dt-v2 .file-info { background:var(--surface) }
+html.v2.dt-v2 .tool-disclaimer { color:var(--muted); background:var(--surface) }
+html.v2.dt-v2 .dropzone-title { color:var(--text) }
+html.v2.dt-v2 .dropzone-sub { color:var(--muted) }
+html.v2.dt-v2 .ibr-card { background:var(--surface) }
+html.v2.dt-v2 .ibr-card-label { color:rgba(226,232,240,0.6) }
+html.v2.dt-v2 .ibr-color { background:var(--surface) }
+html.v2.dt-v2 .corner-toggle { background:var(--surface); color:var(--muted) }
+html.v2.dt-v2 .preset-group-title { color:var(--muted) }
+html.v2.dt-v2 .preset-btn { color:var(--text) }
+html.v2.dt-v2 .preset-name { color:var(--text) }
+html.v2.dt-v2 .preset-dims { color:var(--accent-text) }
+html.v2.dt-v2 .original-info { color:var(--muted) }
+html.v2.dt-v2 .original-info strong { color:var(--text) }
+html.v2.dt-v2 .original-info small { color:var(--muted) }
+html.v2.dt-v2 .crop-hint { color:var(--muted) }
+html.v2.dt-v2 .svg-check { color:var(--text) }
+html.v2.dt-v2 .drop-zone { color:var(--muted) }
+html.v2.dt-v2 .drop-zone:hover { color:var(--text) }
+html.v2.dt-v2 .drop-zone.dragover { color:var(--text) }
+html.v2.dt-v2 .drop-zone strong { color:var(--text) }
+html.v2.dt-v2 .preview-box { background:var(--input-bg) }
+html.v2.dt-v2 .pixel-picker h3 { color:var(--muted) }
+html.v2.dt-v2 .pixel-hex { color:var(--text) }
+html.v2.dt-v2 .pixel-rgb { color:var(--muted) }
+html.v2.dt-v2 .pixel-copy { color:var(--accent-text) }
+html.v2.dt-v2 .pixel-copy:hover { color:var(--text) }
+html.v2.dt-v2 .magnifier { background:var(--input-bg); color:var(--text) }
+html.v2.dt-v2 .swatch-hex { color:var(--text) }
+html.v2.dt-v2 .swatch-rgb { color:var(--muted) }
+html.v2.dt-v2 .swatch-copy { color:var(--accent-text) }
+html.v2.dt-v2 .swatch-copy:hover { color:var(--text) }
