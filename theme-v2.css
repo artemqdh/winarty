@@ -2167,3 +2167,8 @@ html.v2.home #hm-q::-webkit-search-results-button{display:none;appearance:none;-
 html.v2.home .hm-read:focus-within{outline:2px solid var(--hm-acc);outline-offset:2px}
 html.v2.home .hm-search:focus-within{outline:2px solid var(--hm-ink);outline-offset:2px}
 html.v2.home .hm-read output.hm-num{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html.v2.cc-v2 .ticker-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+html.v2.cc-v2 .ticker-item{min-width:0}
+html.v2.cc-v2 .ticker-top{min-width:0}
+html.v2.cc-v2 .ticker-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html.v2.cc-v2 .ticker-price{min-width:0}
