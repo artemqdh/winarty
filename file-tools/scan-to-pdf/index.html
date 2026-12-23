@@ -23,7 +23,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png" />
   <meta name="apple-mobile-web-app-title" content="Winarty" />
   <link rel="manifest" href="../../site.webmanifest" />
-  <meta name="description" content="Scan documents with your camera or upload a photo and convert them to PDF instantly. Extract text with OCR. 100% free, private, and no uploads required." />
+  <meta name="description" content="Scan documents with your camera or upload photos and convert them to PDF with built-in OCR. Free and private — files stay in your browser, never uploaded." />
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0b1220" data-v2="light" />
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#070c17" data-v2="dark" />
   <link rel="canonical" href="https://winarty.com/file-tools/scan-to-pdf/">
@@ -35,7 +35,7 @@
     "url": "https://winarty.com/file-tools/scan-to-pdf/",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Web Browser",
-    "description": "Scan documents with your camera or upload a photo and convert them to PDF instantly. Extract text with OCR. 100% free, private, and no uploads required.",
+    "description": "Scan documents with your camera or upload photos and convert them to PDF with built-in OCR. Free and private — files stay in your browser, never uploaded.",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
   }
   </script>
@@ -47,7 +47,7 @@
       {
         "@type": "Question",
         "name": "Does the camera photo or document get uploaded anywhere?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. Photos are captured locally in your browser and OCR runs entirely on your device using Tesseract.js. Nothing is sent to a server, so sensitive documents like contracts, IDs, or medical records stay private." }
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Photos are captured in your browser and processed there — they are never uploaded to a server, so sensitive documents like contracts, IDs, or medical records stay on your device. The OCR engine and its language data are downloaded the first time you use the scan feature, so a connection is needed for that step." }
       },
       {
         "@type": "Question",
@@ -75,7 +75,7 @@
   </script>    <link rel="stylesheet" href="./styles.css">
 
     <link rel="stylesheet" href="../../styles.css">
-  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
       <link rel="stylesheet" href="../../theme-v2.css">
     <link rel="preload" as="font" type="font/woff2" href="../../fonts/inter-var-latin.woff2" crossorigin />
@@ -205,14 +205,14 @@
       <section class="card market-card seo-card" aria-label="About scanning documents privately">
         <h2>Digitize paper documents without cloud scanners</h2>
         <p>Turning paper documents into digital files usually means either a dedicated scanner app that uploads your photos to someone else's server, or a cloud scanning service that stores your documents remotely. For contracts, IDs, medical paperwork, or anything personal, that upload is a real privacy risk — your documents sit on third-party infrastructure you don't control.</p>
-        <p>This tool keeps everything on your device. Your camera feed is processed locally, OCR runs in your browser via Tesseract.js, and the PDF is generated with jsPDF without a single byte leaving your machine. Snap a photo, extract the text, and download a PDF — the whole workflow works offline after the libraries load.</p>
+        <p>This tool keeps your files on your device. Your camera feed is processed in your browser, OCR runs via Tesseract.js, and the PDF is generated with jsPDF — your photos are never uploaded. The OCR engine and its language data are downloaded the first time you use the scan feature, so a connection is needed for that step. Snap a photo, extract the text, and download a PDF.</p>
       </section>
 
       <!-- ===== FAQ ===== -->
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>Does the camera photo or document get uploaded anywhere?</h3>
-        <p>No. Photos are captured locally in your browser and OCR runs entirely on your device using Tesseract.js. Nothing is sent to a server, so sensitive documents like contracts, IDs, or medical records stay private.</p>
+        <p>No. Photos are captured in your browser and processed there — they are never uploaded to a server, so sensitive documents like contracts, IDs, or medical records stay on your device. The OCR engine and its language data are downloaded the first time you use the scan feature, so a connection is needed for that step.</p>
         <h3>How accurate is the OCR text extraction?</h3>
         <p>OCR accuracy depends on image quality — well-lit, flat, high-contrast photos of printed text work best. Handwriting is harder to recognize than printed text. You can always review the extracted text before copying it.</p>
         <h3>Can I use this on my phone?</h3>

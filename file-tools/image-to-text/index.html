@@ -47,12 +47,12 @@
       {
         "@type": "Question",
         "name": "What is OCR and how does it work?",
-        "acceptedAnswer": { "@type": "Answer", "text": "OCR (Optical Character Recognition) is technology that analyzes the shapes of characters in an image and converts them into editable text. This tool uses Tesseract.js — the same open-source OCR engine used by companies worldwide — running entirely inside your browser, so your image never leaves your device." }
+        "acceptedAnswer": { "@type": "Answer", "text": "OCR (Optical Character Recognition) is technology that analyzes the shapes of characters in an image and converts them into editable text. This tool uses Tesseract.js — the same open-source OCR engine used by companies worldwide — running in your browser, so your image is never uploaded. The OCR engine and its language data are downloaded the first time you use the tool, so a connection is needed for that step." }
       },
       {
         "@type": "Question",
         "name": "Is my image uploaded to a server?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. The Winarty Image to Text converter runs 100% client-side. Your image is processed locally in your browser using WebAssembly — it is never uploaded, stored, or shared with any server. This makes it safe for sensitive documents like receipts, IDs, and contracts." }
+        "acceptedAnswer": { "@type": "Answer", "text": "No. The Winarty Image to Text converter processes your image in your browser using WebAssembly — it is never uploaded, stored, or shared with any server. The OCR engine and its language data are downloaded the first time you use the tool, so a connection is needed for that step. This makes it safe for sensitive documents like receipts, IDs, and contracts." }
       },
       {
         "@type": "Question",
@@ -144,7 +144,7 @@
       </nav>
 
       <h1 class="page-title">Image to Text Converter (OCR)</h1>
-      <p class="page-subtitle">Extract editable text from images, screenshots, and scanned documents — free, private, and 100% in your browser.</p>
+      <p class="page-subtitle">Extract editable text from images, screenshots, and scanned documents — free and private — processed in your browser, never uploaded.</p>
 
       <!-- ===== Converter tool ===== -->
       <section class="card tool-card" aria-label="Image to text OCR converter">
@@ -191,16 +191,16 @@
         <h2>What is OCR?</h2>
         <p>OCR — short for Optical Character Recognition — is the technology that lets computers "read" text inside images. Instead of seeing a photo of a receipt as just pixels, OCR software analyzes the shapes of letters and numbers and converts them into real, editable text you can copy, paste, and search.</p>
         <p>People use image-to-text conversion every day: copying text from a screenshot, digitizing a paper receipt for expense reports, turning a photographed whiteboard into notes, or extracting data from a scanned contract. Anywhere text is trapped inside a picture, OCR sets it free.</p>
-        <p>This Winarty converter runs entirely inside your browser using Tesseract.js, the world's most widely used open-source OCR engine, compiled to WebAssembly. Your image is analyzed locally on your device — it is never uploaded to a server, never stored, and never seen by anyone else. That makes it safe for sensitive material like IDs, bank statements, medical documents, and private screenshots.</p>
+        <p>This Winarty converter runs Tesseract.js, the world's most widely used open-source OCR engine, compiled to WebAssembly, inside your browser. Your image is analyzed on your device — it is never uploaded to a server, never stored, and never seen by anyone else. The OCR engine and its language data are downloaded the first time you use the tool, so a connection is needed for that step. That makes it safe for sensitive material like IDs, bank statements, medical documents, and private screenshots.</p>
       </section>
 
       <!-- ===== FAQ ===== -->
       <section class="card market-card faq-card" aria-label="Frequently asked questions">
         <h2>Frequently Asked Questions</h2>
         <h3>What is OCR and how does it work?</h3>
-        <p>OCR (Optical Character Recognition) is technology that analyzes the shapes of characters in an image and converts them into editable text. This tool uses Tesseract.js — the same open-source OCR engine used by companies worldwide — running entirely inside your browser, so your image never leaves your device.</p>
+        <p>OCR (Optical Character Recognition) is technology that analyzes the shapes of characters in an image and converts them into editable text. This tool uses Tesseract.js — the same open-source OCR engine used by companies worldwide — running in your browser, so your image is never uploaded. The OCR engine and its language data are downloaded the first time you use the tool, so a connection is needed for that step.</p>
         <h3>Is my image uploaded to a server?</h3>
-        <p>No. The Winarty Image to Text converter runs 100% client-side. Your image is processed locally in your browser using WebAssembly — it is never uploaded, stored, or shared with any server. This makes it safe for sensitive documents like receipts, IDs, and contracts.</p>
+        <p>No. The Winarty Image to Text converter processes your image in your browser using WebAssembly — it is never uploaded, stored, or shared with any server. The OCR engine and its language data are downloaded the first time you use the tool, so a connection is needed for that step. This makes it safe for sensitive documents like receipts, IDs, and contracts.</p>
         <h3>Which image formats are supported?</h3>
         <p>The converter supports JPG, JPEG, PNG, and WebP images — including screenshots from your phone or computer. For best results, use a clear, well-lit image where the text fills a good portion of the frame.</p>
         <h3>Why did it say no text was found?</h3>
