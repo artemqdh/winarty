@@ -58,6 +58,21 @@
         "@type": "Question",
         "name": "What is the Rule of 72?",
         "acceptedAnswer": { "@type": "Answer", "text": "The Rule of 72 is a quick mental shortcut: divide 72 by your annual interest rate to estimate how many years it takes for money to double. At 8% interest, 72 ÷ 8 = 9 years to double." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between compound and simple interest?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Simple interest is calculated only on the original amount: $10,000 at 7% for 10 years earns $7,000 and ends at $17,000. Compound interest earns interest on the interest as well — the same $10,000 at 7% compounded monthly ends at about $20,097. The gap between the two grows with time and rate." }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does compounding frequency change the result?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Frequency has a real but modest effect. $10,000 at 7% for 10 years grows to $19,671.51 compounded annually, $20,096.61 compounded monthly, and $20,136.18 compounded daily. The interest rate matters far more than the frequency." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use this calculator for savings and for loans?",
+        "acceptedAnswer": { "@type": "Answer", "text": "It models the growth of savings: a deposit or regular contributions earning a fixed rate over time. Loans work differently — interest is charged on a declining balance and each payment covers principal as well as interest — so use a dedicated loan calculator such as our loan calculator for that." }
       }
     ]
   }
@@ -187,6 +202,22 @@
           </div>
           <svg id="ci-chart" class="ci-chart" viewBox="0 0 600 200" preserveAspectRatio="none" role="img" aria-label="The chart appears after you calculate."></svg>
           <div class="ci-axis"><span id="ci-x0"></span><span id="ci-x1"></span></div>
+          <div class="ci-tablebar">
+            <span class="ci-tabletitle">Year-by-year breakdown</span>
+            <button id="btn-copy-csv" class="btn btn-secondary" type="button">Copy as CSV</button>
+          </div>
+          <p id="ci-copy-status" class="ci-copystatus" role="status"></p>
+          <details class="ci-details">
+            <summary>Show the year-by-year table</summary>
+            <div class="ci-table-scroll">
+              <table class="ci-table">
+                <thead>
+                  <tr><th>Year</th><th class="num">Contributed</th><th class="num">Interest earned</th><th class="num">Balance</th></tr>
+                </thead>
+                <tbody id="ci-rows"></tbody>
+              </table>
+            </div>
+          </details>
         </section>
       </div>
 
@@ -207,6 +238,52 @@
           <p>More frequent compounding means interest is added to the balance more often, so it starts earning interest sooner. Daily compounding produces a slightly higher final amount than monthly, which beats quarterly, and so on.</p>
           <h3>What is the Rule of 72?</h3>
           <p>The Rule of 72 is a quick mental shortcut: divide 72 by your annual interest rate to estimate how many years it takes for money to double. At 8% interest, 72 ÷ 8 = 9 years to double.</p>
+          <h3>What is the difference between compound and simple interest?</h3>
+          <p>Simple interest is calculated only on the original amount: $10,000 at 7% for 10 years earns $7,000 and ends at $17,000. Compound interest earns interest on the interest as well — the same $10,000 at 7% compounded monthly ends at about $20,097. The gap between the two grows with time and rate.</p>
+          <h3>How much does compounding frequency change the result?</h3>
+          <p>Frequency has a real but modest effect. $10,000 at 7% for 10 years grows to $19,671.51 compounded annually, $20,096.61 compounded monthly, and $20,136.18 compounded daily. The interest rate matters far more than the frequency.</p>
+          <h3>Can I use this calculator for savings and for loans?</h3>
+          <p>It models the growth of savings: a deposit or regular contributions earning a fixed rate over time. Loans work differently — interest is charged on a declining balance and each payment covers principal as well as interest — so use a dedicated loan calculator such as our <a href="../loan-calculator/index.html">loan calculator</a> for that.</p>
+        </section>
+      </div>
+
+      <div class="ci-examples">
+        <section>
+          <h2 class="ci-h2">Example: $10,000 plus $200 a month at 7% for 10 years</h2>
+          <p>This is the calculator's default scenario: a $10,000 starting deposit, $200 added every month, a 7% annual rate compounded monthly. After the first year the balance is $13,201 — already $801 above the $12,400 contributed, because the interest itself started earning interest within months. By year 10 the balance reaches $54,714: $34,000 contributed and $20,714 of interest. Notice how the yearly gains accelerate: early interest is small, later interest is large. That acceleration is the whole idea of compounding, and it is why the same rate produces very different results over 5 years versus 30.</p>
+          <div class="ci-tablewrap">
+            <table class="ci-table">
+              <thead>
+                <tr><th>Year</th><th class="num">Contributed</th><th class="num">Interest earned</th><th class="num">Balance</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td class="num">$12,400</td><td class="num">$801</td><td class="num">$13,201</td></tr>
+                <tr><td>2</td><td class="num">$14,800</td><td class="num">$1,834</td><td class="num">$16,634</td></tr>
+                <tr><td>3</td><td class="num">$17,200</td><td class="num">$3,115</td><td class="num">$20,315</td></tr>
+                <tr><td>5</td><td class="num">$22,000</td><td class="num">$6,495</td><td class="num">$28,495</td></tr>
+                <tr><td>7</td><td class="num">$26,800</td><td class="num">$11,100</td><td class="num">$37,900</td></tr>
+                <tr><td>10</td><td class="num">$34,000</td><td class="num">$20,714</td><td class="num">$54,714</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section>
+          <h2 class="ci-h2">How much does $1,000 grow?</h2>
+          <p>A single $1,000 deposit, compounded monthly, produces very different outcomes depending on the rate and the time involved. Doubling the rate roughly doubles the interest; doubling the time more than doubles it. This table is an illustration that assumes a constant rate and monthly compounding — real-world returns vary year to year.</p>
+          <div class="ci-tablewrap">
+            <table class="ci-table">
+              <thead>
+                <tr><th>Annual rate</th><th class="num">After 10 years</th><th class="num">After 20 years</th><th class="num">After 30 years</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>4%</td><td class="num">$1,491</td><td class="num">$2,223</td><td class="num">$3,314</td></tr>
+                <tr><td>6%</td><td class="num">$1,819</td><td class="num">$3,310</td><td class="num">$6,023</td></tr>
+                <tr><td>8%</td><td class="num">$2,220</td><td class="num">$4,927</td><td class="num">$10,936</td></tr>
+                <tr><td>10%</td><td class="num">$2,707</td><td class="num">$7,328</td><td class="num">$19,837</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>It shows how rate and time matter more than anything else: the same $1,000 can end up near $1,500 or near $20,000 depending only on those two choices. Starting earlier gives every dollar more years to compound, which is why small regular deposits beat occasional large ones.</p>
         </section>
       </div>
 

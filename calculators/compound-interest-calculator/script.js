@@ -126,6 +126,74 @@
       $('ci-x1').textContent = 'Year ' + last.year;
       svg.setAttribute('aria-label', 'Bar chart. Balance grows from ' + fmt.format(first.balance) + ' in year ' + first.year + ' to ' + fmt.format(last.balance) + ' in year ' + last.year + '.');
     }
+    var lastRows = null;
+    function renderRows(rows) {
+      var tbody = $('ci-rows');
+      if (!tbody) return;
+      while (tbody.firstChild) tbody.removeChild(tbody.firstChild);
+      if (!rows || !rows.length) { lastRows = null; return; }
+      lastRows = rows;
+      rows.forEach(function (r) {
+        var tr = document.createElement('tr');
+        var vals = [r.year, r.contributed, Math.max(r.balance - r.contributed, 0), r.balance];
+        vals.forEach(function (v, i) {
+          var td = document.createElement('td');
+          td.textContent = i === 0 ? v : fmt.format(v);
+          if (i > 0) td.className = 'num';
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      });
+    }
+    function csvText(rows) {
+      var lines = ['Year,Contributed,Interest earned,Balance'];
+      rows.forEach(function (r) {
+        lines.push([
+          r.year,
+          r.contributed.toFixed(2),
+          Math.max(r.balance - r.contributed, 0).toFixed(2),
+          r.balance.toFixed(2)
+        ].join(','));
+      });
+      return lines.join('\n');
+    }
+    function copyFallback(text, done, fail) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'absolute';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        if (document.execCommand('copy')) done(); else fail();
+      } catch (e) { fail(); }
+      document.body.removeChild(ta);
+    }
+    var copyBtn = $('btn-copy-csv');
+    if (copyBtn) copyBtn.addEventListener('click', function () {
+      var st = $('ci-copy-status');
+      if (!lastRows || !lastRows.length) {
+        st.textContent = 'Calculate first to get data to copy.';
+        st.className = 'ci-copystatus';
+        return;
+      }
+      var text = csvText(lastRows);
+      var ok = function () {
+        st.textContent = 'CSV copied to clipboard.';
+        st.className = 'ci-copystatus is-ok';
+        setTimeout(function () { st.textContent = ''; }, 2500);
+      };
+      var bad = function () {
+        st.textContent = 'Copy failed — your browser blocked the clipboard.';
+        st.className = 'ci-copystatus';
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(ok, function () { copyFallback(text, ok, bad); });
+      } else {
+        copyFallback(text, ok, bad);
+      }
+    });
     window.showCompoundResult = function (r) {
       if (!r || !isFinite(r.final)) {
         $('ci-label').textContent = 'Your balance';
@@ -133,6 +201,7 @@
         $('ci-contrib').textContent = '\u2014';
         $('ci-interest').textContent = '\u2014';
         drawChart(null);
+        renderRows(null);
         return;
       }
       $('ci-label').textContent = 'Balance after ' + r.years + (r.years === 1 ? ' year' : ' years');
@@ -140,6 +209,7 @@
       $('ci-contrib').textContent = fmt.format(r.contributed);
       $('ci-interest').textContent = fmt.format(Math.max(r.final - r.contributed, 0));
       drawChart(r.rows);
+      renderRows(r.rows);
     };
     if (window.__compoundPending !== undefined) {
       var p = window.__compoundPending;
