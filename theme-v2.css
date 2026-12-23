@@ -653,6 +653,23 @@ html.v2 .ci-below p,html.v2 .ci-col p{line-height:1.6;color:var(--text-2)}
 }
 
 /* ==========================================================================
+   Tip calculator — reuses the shared ci-* card/table/key-figure styles and
+   adds only the bill/tip split bar and its legend.
+   ========================================================================== */
+html.v2 .tp-barwrap{margin:-8px 0 20px}
+html.v2 .tp-bar{display:block;width:100%;height:28px;border-radius:var(--radius);overflow:hidden}
+html.v2 .tp-bar-bill{fill:var(--chart-contrib)}
+html.v2 .tp-bar-tip{fill:var(--accent)}
+html.v2 .tp-barkey{display:flex;gap:20px;margin-top:8px;font-size:13px;color:var(--muted)}
+html.v2 .tp-barkey>span{display:inline-flex;align-items:center;gap:6px}
+html.v2 .tp-barkey .ci-key{margin-right:0}
+html.v2 .tp-copyrow{margin-top:20px}
+html.v2 .tp-tips{margin-top:56px}
+@media (max-width:600px){
+  html.v2 .tp-tips{margin-top:40px}
+}
+
+/* ==========================================================================
    Legacy content text — shared tool stylesheets hardcode dark-theme text
    colors (#94a3b8, #cbd5e1, #e2e8f0 ...). Map the recurring content-text
    selectors onto theme tokens so they stay readable in both themes.

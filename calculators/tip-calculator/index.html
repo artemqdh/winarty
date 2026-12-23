@@ -68,6 +68,16 @@
         "@type": "Question",
         "name": "Does this include tax?",
         "acceptedAnswer": { "@type": "Answer", "text": "The calculator uses whatever bill amount you enter. If you want to tip on the pre-tax subtotal (a common etiquette choice), enter the subtotal before tax." }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I work out a tip in my head?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Move the decimal point one place to the left for 10% — on $46 that is $4.60. Double it for 20% ($9.20), or add half of it for 15% ($6.90). Round to the nearest dollar and the result is close enough for most bills." }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I calculate the tip on the amount before or after tax?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Both are used. Many people calculate the tip on the pre-tax subtotal, while others tip on the final amount including tax — it is a personal choice rather than a rule, so enter whichever bill figure you prefer." }
       }
     ]
   }
@@ -150,57 +160,118 @@
 <h1 class="page-title">Tip Calculator</h1>
       <p class="page-subtitle">Calculate your tip and split the bill — fast, free, and private.</p>
 
-      <!-- ===== Calculator ===== -->
-      <section class="card tool-card" aria-label="Tip calculator">
-
-        <label class="result-label" for="bill-amount">Bill Amount ($)</label>
-        <input id="bill-amount" class="text-input" type="number" step="any" min="0" placeholder="e.g. 84.50" />
-
-        <label class="result-label" for="tip-percent">Tip Percentage (%)</label>
-        <input id="tip-percent" class="text-input" type="number" step="any" min="0" placeholder="e.g. 18" />
-        <div class="tool-actions" style="margin-top:8px;">
-          <button class="btn btn-secondary tip-preset" type="button" data-tip="10">10%</button>
-          <button class="btn btn-secondary tip-preset" type="button" data-tip="15">15%</button>
-          <button class="btn btn-secondary tip-preset" type="button" data-tip="20">20%</button>
-          <button class="btn btn-secondary tip-preset" type="button" data-tip="25">25%</button>
-        </div>
-
-        <label class="result-label" for="num-people">Number of People</label>
-        <input id="num-people" class="text-input" type="number" step="1" min="1" value="1" style="max-width:120px;" />
-
-        <div class="tool-actions" style="margin-top:10px;">
-          <button id="btn-calculate" class="btn btn-primary" type="button">Calculate</button>
-          <button id="btn-clear" class="btn btn-secondary" type="button">Clear</button>
-        </div>
-
-        <p class="tool-status" id="status" role="status"></p>
-
-        <div id="results" class="stats-grid" style="display:none; margin-top:16px;">
-          <div class="stat-item">
-            <span class="stat-label">Tip Amount</span>
-            <span class="stat-value" id="res-tip">—</span>
+      <!-- ===== Tool ===== -->
+      <div class="ci-layout tp-layout">
+        <section class="ci-card" aria-labelledby="tp-in">
+          <h2 id="tp-in" class="ci-h">Your bill</h2>
+          <div class="ci-fields">
+            <div class="ci-field">
+              <label for="bill-amount">Bill Amount ($)</label>
+              <input id="bill-amount" class="text-input" type="number" step="any" min="0" placeholder="e.g. 84.50" />
+            </div>
+            <div class="ci-field">
+              <label for="tip-percent">Tip Percentage (%)</label>
+              <input id="tip-percent" class="text-input" type="number" step="any" min="0" placeholder="e.g. 18" />
+            </div>
+            <div class="ci-field">
+              <label for="num-people">Number of People</label>
+              <input id="num-people" class="text-input" type="number" step="1" min="1" value="1" />
+            </div>
           </div>
-          <div class="stat-item">
-            <span class="stat-label">Total Bill</span>
-            <span class="stat-value" id="res-total">—</span>
+          <div class="tool-actions" style="margin-top:8px;">
+            <button class="btn btn-secondary tip-preset" type="button" data-tip="10">10%</button>
+            <button class="btn btn-secondary tip-preset" type="button" data-tip="15">15%</button>
+            <button class="btn btn-secondary tip-preset" type="button" data-tip="20">20%</button>
+            <button class="btn btn-secondary tip-preset" type="button" data-tip="25">25%</button>
           </div>
-          <div class="stat-item">
-            <span class="stat-label">Amount Per Person</span>
-            <span class="stat-value" id="res-per-person">—</span>
+          <div class="ci-actions">
+            <button id="btn-calculate" class="btn btn-primary" type="button">Calculate</button>
+            <button id="btn-clear" class="btn btn-secondary" type="button">Clear</button>
           </div>
+          <p class="tool-status" id="status" role="status"></p>
+          <div class="ci-keyfigs">
+            <dl>
+              <div class="ci-kf">
+                <dt>Tip per person</dt>
+                <dd id="tp-kf-tip">&mdash;</dd>
+              </div>
+              <div class="ci-kf">
+                <dt>Bill per person (before tip)</dt>
+                <dd id="tp-kf-bill">&mdash;</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+
+        <section class="ci-card" aria-labelledby="tp-label">
+          <p id="tp-label" class="ci-sub">Each person pays</p>
+          <p id="res-per-person" class="ci-balance" aria-live="polite">&mdash;</p>
+          <div class="ci-stats">
+            <div><span class="ci-key ci-key-i" aria-hidden="true"></span><span class="ci-stat-l">Tip</span><p id="res-tip" class="ci-stat-v ci-int">&mdash;</p></div>
+            <div><span class="ci-key ci-key-c" aria-hidden="true"></span><span class="ci-stat-l">Total bill</span><p id="res-total" class="ci-stat-v">&mdash;</p></div>
+          </div>
+          <div class="tp-barwrap">
+            <svg id="tp-bar" class="tp-bar" viewBox="0 0 600 28" preserveAspectRatio="none" role="img" aria-label="The split between bill and tip appears after you calculate."></svg>
+            <div class="tp-barkey">
+              <span><span class="ci-key ci-key-c" aria-hidden="true"></span>Bill</span>
+              <span><span class="ci-key ci-key-i" aria-hidden="true"></span>Tip</span>
+            </div>
+          </div>
+          <div class="ci-tablebar tp-copyrow">
+            <button id="btn-copy-result" class="btn btn-secondary" type="button">Copy result</button>
+          </div>
+          <p id="tp-copy-status" class="ci-copystatus" role="status"></p>
+        </section>
+      </div>
+
+      <div class="ci-below tp-below">
+        <div class="ci-col">
+          <section>
+            <h2 class="ci-h2">How the tip is calculated</h2>
+            <p>The tip is a simple percentage of the bill you enter. The calculator multiplies the bill by the tip rate, adds the result to the bill for the total, and divides the total by the number of people to get the per-person amount. Everything is rounded to cents for display.</p>
+            <p class="ci-formula">tip = bill &times; tip rate<br>total = bill + tip<br>each person = total / number of people</p>
+          </section>
+          <section>
+            <h2 class="ci-h2">Example: $85.50 bill, 18% tip, 3 people</h2>
+            <p>On an $85.50 restaurant bill with an 18% tip split three ways, the tip comes to $15.39 and the total is $100.89. Each person pays $33.63. The bill portion alone is $28.50 per person, so the tip adds $5.13 each.</p>
+          </section>
         </div>
+        <div class="ci-col">
+          <section class="ci-faq">
+            <h2>Frequently Asked Questions</h2>
+            <h3>How much should I tip?</h3>
+            <p>In the US, 15–20% is standard for restaurant service, with 18–20% common for good service. For delivery, 10–15% is typical, and for takeout, 10% or rounding up is often appreciated. For etiquette tips and worked examples, see <a href="/blog/how-to-calculate-tip/">our guide to calculating tips</a>.</p>
+            <h3>How do I calculate a tip?</h3>
+            <p>Multiply the bill amount by the tip percentage divided by 100. For example, a $50 bill with a 20% tip is $50 × 0.20 = $10 in tip.</p>
+            <h3>Does this include tax?</h3>
+            <p>The calculator uses whatever bill amount you enter. If you want to tip on the pre-tax subtotal (a common etiquette choice), enter the subtotal before tax.</p>
+            <h3>How can I work out a tip in my head?</h3>
+            <p>Move the decimal point one place to the left for 10% — on $46 that is $4.60. Double it for 20% ($9.20), or add half of it for 15% ($6.90). Round to the nearest dollar and the result is close enough for most bills.</p>
+            <h3>Should I calculate the tip on the amount before or after tax?</h3>
+            <p>Both are used. Many people calculate the tip on the pre-tax subtotal, while others tip on the final amount including tax — it is a personal choice rather than a rule, so enter whichever bill figure you prefer.</p>
+          </section>
+        </div>
+      </div>
 
-      </section>
-
-      <!-- ===== FAQ ===== -->
-      <section class="card market-card faq-card" aria-label="Frequently asked questions">
-        <h2>Frequently Asked Questions</h2>
-        <h3>How much should I tip?</h3>
-        <p>In the US, 15–20% is standard for restaurant service, with 18–20% common for good service. For delivery, 10–15% is typical, and for takeout, 10% or rounding up is often appreciated. For etiquette tips and worked examples, see <a href="/blog/how-to-calculate-tip/">our guide to calculating tips</a>.</p>
-        <h3>How do I calculate a tip?</h3>
-        <p>Multiply the bill amount by the tip percentage divided by 100. For example, a $50 bill with a 20% tip is $50 × 0.20 = $10 in tip.</p>
-        <h3>Does this include tax?</h3>
-        <p>The calculator uses whatever bill amount you enter. If you want to tip on the pre-tax subtotal (a common etiquette choice), enter the subtotal before tax.</p>
+      <section class="ci-grow tp-tips">
+        <h2 class="ci-h2">Tip amounts for common bills</h2>
+        <p>Quick reference for the tip on a bill at the most common percentages. Find the bill in the left column and read across — for example, 18% of $60 is $10.80.</p>
+        <div class="ci-tablewrap">
+          <table class="ci-table">
+            <thead>
+              <tr><th>Bill</th><th class="num">15% tip</th><th class="num">18% tip</th><th class="num">20% tip</th><th class="num">25% tip</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>$20</td><td class="num">$3.00</td><td class="num">$3.60</td><td class="num">$4.00</td><td class="num">$5.00</td></tr>
+              <tr><td>$40</td><td class="num">$6.00</td><td class="num">$7.20</td><td class="num">$8.00</td><td class="num">$10.00</td></tr>
+              <tr><td>$60</td><td class="num">$9.00</td><td class="num">$10.80</td><td class="num">$12.00</td><td class="num">$15.00</td></tr>
+              <tr><td>$80</td><td class="num">$12.00</td><td class="num">$14.40</td><td class="num">$16.00</td><td class="num">$20.00</td></tr>
+              <tr><td>$100</td><td class="num">$15.00</td><td class="num">$18.00</td><td class="num">$20.00</td><td class="num">$25.00</td></tr>
+              <tr><td>$150</td><td class="num">$22.50</td><td class="num">$27.00</td><td class="num">$30.00</td><td class="num">$37.50</td></tr>
+              <tr><td>$200</td><td class="num">$30.00</td><td class="num">$36.00</td><td class="num">$40.00</td><td class="num">$50.00</td></tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->
