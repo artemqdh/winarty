@@ -613,7 +613,10 @@ html.v2 .ci-bar-c{fill:var(--chart-contrib)}
 html.v2 .ci-bar-i{fill:var(--accent)}
 html.v2 .ci-axis{display:flex;justify-content:space-between;margin-top:8px;font-size:13px;color:var(--muted)}
 html.v2 .ci-note{margin:16px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
-html.v2 .ci-below{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px;margin-top:56px}
+html.v2 .ci-below{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px;margin-top:56px;align-items:start}
+html.v2 .ci-col{display:flex;flex-direction:column;gap:24px;min-width:0}
+html.v2 .ci-grow{margin-top:56px}
+html.v2 .ci-grow p{line-height:1.6;color:var(--text-2)}
 html.v2 .ci-h2{font:700 24px/1.2 var(--font-head);margin:0 0 14px}
 html.v2 .ci-below p{line-height:1.6;color:var(--text-2)}
 html.v2 .ci-formula{margin:14px 0;padding:16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto}
@@ -642,8 +645,7 @@ html.v2 .ci-table th,html.v2 .ci-table td{padding:8px 12px;text-align:left;borde
 html.v2 .ci-table thead th{position:sticky;top:0;z-index:1;background:var(--surface);color:var(--muted);font-weight:600}
 html.v2 .ci-table .num,html.v2 .ci-table td.num,html.v2 .ci-table th.num{text-align:right;font-variant-numeric:tabular-nums}
 html.v2 .ci-table tbody tr:last-child td{font-weight:600}
-html.v2 .ci-examples{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px;margin-top:56px}
-html.v2 .ci-examples p{line-height:1.6;color:var(--text-2)}
+html.v2 .ci-below p,html.v2 .ci-col p{line-height:1.6;color:var(--text-2)}
 @media (max-width:600px){
   html.v2 .ci-card{padding:20px}
   html.v2 .ci-chart{height:160px}
