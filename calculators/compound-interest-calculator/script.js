@@ -69,7 +69,11 @@
     const totalFV = depositFV + contribFV;
     const totalInvested = principal + monthly * 12 * t;
 
-    emit({ years: t, final: totalFV, contributed: totalInvested, rows: buildRows(principal, monthly, ratePct, years, n) });
+    const eay = Math.pow(1 + r / n, n) - 1;
+    const eayText = isFinite(eay) ? (eay * 100).toFixed(2) + '%' : '—';
+    const dblText = ratePct > 0 ? (72 / ratePct).toFixed(1) + ' years' : '—';
+
+    emit({ years: t, final: totalFV, contributed: totalInvested, rows: buildRows(principal, monthly, ratePct, years, n), eay: eayText, dbl: dblText });
     setStatus('Calculated!', 'is-success');
   }
 
@@ -200,6 +204,8 @@
         $('ci-final').textContent = '\u2014';
         $('ci-contrib').textContent = '\u2014';
         $('ci-interest').textContent = '\u2014';
+        $('ci-eay').textContent = '—';
+        $('ci-double').textContent = '—';
         drawChart(null);
         renderRows(null);
         return;
@@ -208,6 +214,8 @@
       $('ci-final').textContent = fmt.format(r.final);
       $('ci-contrib').textContent = fmt.format(r.contributed);
       $('ci-interest').textContent = fmt.format(Math.max(r.final - r.contributed, 0));
+      $('ci-eay').textContent = r.eay;
+      $('ci-double').textContent = r.dbl;
       drawChart(r.rows);
       renderRows(r.rows);
     };

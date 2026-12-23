@@ -592,8 +592,8 @@ html.v2 .text-area--result {
 /* ==========================================================================
    Compound-interest calculator layout
    ========================================================================== */
-html.v2 .ci-layout{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;align-items:start}
-html.v2 .ci-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px}
+html.v2 .ci-layout{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;align-items:stretch}
+html.v2 .ci-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px;display:flex;flex-direction:column}
 html.v2 .ci-h{font:700 20px/1.2 var(--font-head);margin:0 0 20px}
 html.v2 .ci-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:18px}
 html.v2 .ci-field label{display:block;font-size:14px;font-weight:500;margin:0 0 6px}
@@ -621,6 +621,14 @@ html.v2 .ci-faq h3{font:700 16px/1.3 var(--font-head);margin:0 0 4px}
 html.v2 .ci-faq p{margin:0 0 16px}
 html.v2 .ci-related{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);display:flex;gap:12px 28px;flex-wrap:wrap;font-size:15px;align-items:baseline}
 html.v2 .ci-rel-t{font-weight:600}
+html.v2 .ci-keyfigs{margin-top:auto;padding-top:20px;border-top:1px solid var(--border)}
+html.v2 .ci-keyfigs dl{margin:0;display:grid;gap:12px}
+html.v2 .ci-kf{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+html.v2 .ci-kf dt{font-size:13px;color:var(--muted)}
+html.v2 .ci-kf-note{font-size:11px}
+html.v2 .ci-kf dd{margin:0;font:600 20px/1.2 var(--font-head);color:var(--text);white-space:nowrap}
+html.v2 .ci-breakdown{margin-top:24px}
+html.v2 .ci-breakdown .ci-tablebar{margin-top:0}
 html.v2 .ci-tablebar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:28px}
 html.v2 .ci-tabletitle{font:600 15px/1.3 var(--font-body);color:var(--text)}
 html.v2 .ci-copystatus{min-height:20px;margin:8px 0 0;font-size:13px;color:var(--muted)}

@@ -191,6 +191,18 @@
             <button id="btn-clear" class="btn btn-secondary" type="button">Clear</button>
           </div>
           <p class="tool-status" id="status" role="status"></p>
+          <div class="ci-keyfigs">
+            <dl>
+              <div class="ci-kf">
+                <dt>Effective annual yield</dt>
+                <dd id="ci-eay">&mdash;</dd>
+              </div>
+              <div class="ci-kf">
+                <dt>Time to double (Rule of 72) <span class="ci-kf-note">estimate</span></dt>
+                <dd id="ci-double">&mdash;</dd>
+              </div>
+            </dl>
+          </div>
         </section>
 
         <section class="ci-card" aria-labelledby="ci-label">
@@ -202,24 +214,27 @@
           </div>
           <svg id="ci-chart" class="ci-chart" viewBox="0 0 600 200" preserveAspectRatio="none" role="img" aria-label="The chart appears after you calculate."></svg>
           <div class="ci-axis"><span id="ci-x0"></span><span id="ci-x1"></span></div>
-          <div class="ci-tablebar">
-            <span class="ci-tabletitle">Year-by-year breakdown</span>
-            <button id="btn-copy-csv" class="btn btn-secondary" type="button">Copy as CSV</button>
-          </div>
-          <p id="ci-copy-status" class="ci-copystatus" role="status"></p>
-          <details class="ci-details">
-            <summary>Show the year-by-year table</summary>
-            <div class="ci-table-scroll">
-              <table class="ci-table">
-                <thead>
-                  <tr><th>Year</th><th class="num">Contributed</th><th class="num">Interest earned</th><th class="num">Balance</th></tr>
-                </thead>
-                <tbody id="ci-rows"></tbody>
-              </table>
-            </div>
-          </details>
         </section>
       </div>
+
+      <section class="ci-card ci-breakdown" aria-label="Year-by-year breakdown">
+        <div class="ci-tablebar">
+          <span class="ci-tabletitle">Year-by-year breakdown</span>
+          <button id="btn-copy-csv" class="btn btn-secondary" type="button">Copy as CSV</button>
+        </div>
+        <p id="ci-copy-status" class="ci-copystatus" role="status"></p>
+        <details class="ci-details">
+          <summary>Show the year-by-year table</summary>
+          <div class="ci-table-scroll">
+            <table class="ci-table">
+              <thead>
+                <tr><th>Year</th><th class="num">Contributed</th><th class="num">Interest earned</th><th class="num">Balance</th></tr>
+              </thead>
+              <tbody id="ci-rows"></tbody>
+            </table>
+          </div>
+        </details>
+      </section>
 
       <p class="ci-note">This calculator is for educational purposes only and does not constitute financial advice.</p>
 
