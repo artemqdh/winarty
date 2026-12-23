@@ -68,6 +68,16 @@
         "@type": "Question",
         "name": "What does 5 choose 2 mean?",
         "acceptedAnswer": { "@type": "Answer", "text": "5C2 counts the ways to pick 2 items from 5 without regard to order — there are 10: AB, AC, AD, AE, BC, BD, BE, CD, CE, DE. The order you pick them does not create a new combination, which is why 5C2 = 10 while 5P2 = 20." }
+      },
+      {
+        "@type": "Question",
+        "name": "When does repetition matter?",
+        "acceptedAnswer": { "@type": "Answer", "text": "This calculator assumes each item can be chosen at most once. If repetition is allowed the counts change completely: a 4-digit lock code has 10^4 = 10,000 possibilities because digits can repeat, while a 4-digit code with no repeated digits has only P(10, 4) = 5,040." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is 0! equal to 1?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Factorials count arrangements of a set, and there is exactly one way to arrange nothing: the empty arrangement. Defining 0! = 1 also makes the formulas work at the edges — C(n, 0) = 1 and C(n, n) = 1 fall out correctly." }
       }
     ]
   }
@@ -227,15 +237,70 @@
         <p>These calculations power probability, statistics, cryptography, genetics (Punnett squares count genotype combinations) and everyday problems: lottery odds, poker hands, password possibilities, tournament brackets. The calculator above handles both formulas at once — enter n and r, and it shows the combination, the permutation, and the factorial expression so you can verify the math yourself.</p>
       </section>
 
-      <!-- ===== FAQ ===== -->
-      <section class="card market-card faq-card" aria-label="Frequently asked questions">
-        <h2>Frequently Asked Questions</h2>
-        <h3>What is the difference between combinations and permutations?</h3>
-        <p>Combinations (nCr) count the ways to choose r items from n where order does not matter — {A,B} is the same as {B,A}. Permutations (nPr) count arrangements where order matters — AB and BA are different. Permutations always equal or exceed combinations for the same n and r.</p>
-        <h3>How do you calculate n choose r?</h3>
-        <p>nCr = n! / (r! × (n−r)!). For example, 10 choose 3 = 10! / (3! × 7!) = 120. The calculator above computes this instantly and also shows the permutation result 10P3 = 720.</p>
-        <h3>What does 5 choose 2 mean?</h3>
-        <p>5C2 counts the ways to pick 2 items from 5 without regard to order — there are 10: AB, AC, AD, AE, BC, BD, BE, CD, CE, DE. The order you pick them does not create a new combination, which is why 5C2 = 10 while 5P2 = 20.</p>
+      <div class="ci-below">
+        <div class="ci-col">
+          <section>
+            <h2 class="ci-h2">The four formulas</h2>
+            <p>Combinations and permutations each come in a version where items cannot repeat and one where they can. The calculator above covers the two no-repetition cases; the repetition versions appear in probability and counting problems where order or reuse changes the answer.</p>
+            <div class="ci-tablewrap">
+              <table class="ci-table">
+                <thead>
+                  <tr><th>Case</th><th>Formula</th><th class="num">Example</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Combination, no repetition</td><td>C(n, r) = n! / (r! &times; (n&minus;r)!)</td><td class="num">C(10, 3) = 120</td></tr>
+                  <tr><td>Permutation, no repetition</td><td>P(n, r) = n! / (n&minus;r)!</td><td class="num">P(10, 3) = 720</td></tr>
+                  <tr><td>Combination with repetition</td><td>C(n+r&minus;1, r) = (n+r&minus;1)! / (r! &times; (n&minus;1)!)</td><td class="num">C(5, 3) = 35</td></tr>
+                  <tr><td>Permutation with repetition</td><td>n<sup>r</sup></td><td class="num">10<sup>4</sup> = 10,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <section>
+            <h2 class="ci-h2">Worked examples</h2>
+            <p>A committee of 3 chosen from 10 people is a combination: C(10, 3) = 120, because the order people are picked does not matter. A 4-digit lock code is a permutation with repetition: each of the 4 positions has 10 choices, so 10<sup>4</sup> = 10,000 codes. A 5-card hand from a 52-card deck is C(52, 5) = 2,598,960 — large enough that listing every hand is out of the question, which is exactly why the formula exists.</p>
+          </section>
+        </div>
+        <div class="ci-col">
+          <section class="ci-faq">
+            <h2>Frequently Asked Questions</h2>
+            <h3>What is the difference between combinations and permutations?</h3>
+            <p>Combinations (nCr) count the ways to choose r items from n where order does not matter — {A,B} is the same as {B,A}. Permutations (nPr) count arrangements where order matters — AB and BA are different. Permutations always equal or exceed combinations for the same n and r.</p>
+            <h3>How do you calculate n choose r?</h3>
+            <p>nCr = n! / (r! × (n−r)!). For example, 10 choose 3 = 10! / (3! × 7!) = 120. The calculator above computes this instantly and also shows the permutation result 10P3 = 720.</p>
+            <h3>What does 5 choose 2 mean?</h3>
+            <p>5C2 counts the ways to pick 2 items from 5 without regard to order — there are 10: AB, AC, AD, AE, BC, BD, BE, CD, CE, DE. The order you pick them does not create a new combination, which is why 5C2 = 10 while 5P2 = 20.</p>
+            <h3>When does repetition matter?</h3>
+            <p>This calculator assumes each item can be chosen at most once. If repetition is allowed the counts change completely: a 4-digit lock code has 10^4 = 10,000 possibilities because digits can repeat, while a 4-digit code with no repeated digits has only P(10, 4) = 5,040.</p>
+            <h3>Why is 0! equal to 1?</h3>
+            <p>Factorials count arrangements of a set, and there is exactly one way to arrange nothing: the empty arrangement. Defining 0! = 1 also makes the formulas work at the edges — C(n, 0) = 1 and C(n, n) = 1 fall out correctly.</p>
+          </section>
+        </div>
+      </div>
+
+      <section class="ci-grow">
+        <h2 class="ci-h2">Pascal's triangle: C(n, r) for n = 0 to 10</h2>
+        <p>Each entry is the number of ways to choose r items from n without repetition. Read any row to see how the counts grow — row 10 already contains C(10, 5) = 252 in the middle, and the symmetry (1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1) is a direct consequence of C(n, r) = C(n, n&minus;r).</p>
+        <div class="ci-tablewrap">
+          <table class="ci-table">
+            <thead>
+              <tr><th>n \ r</th><th class="num">0</th><th class="num">1</th><th class="num">2</th><th class="num">3</th><th class="num">4</th><th class="num">5</th><th class="num">6</th><th class="num">7</th><th class="num">8</th><th class="num">9</th><th class="num">10</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>0</td><td class="num">1</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr>
+              <tr><td>1</td><td class="num">1</td><td class="num">1</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr>
+              <tr><td>2</td><td class="num">1</td><td class="num">2</td><td class="num">1</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr>
+              <tr><td>3</td><td class="num">1</td><td class="num">3</td><td class="num">3</td><td class="num">1</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr>
+              <tr><td>4</td><td class="num">1</td><td class="num">4</td><td class="num">6</td><td class="num">4</td><td class="num">1</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr>
+              <tr><td>5</td><td class="num">1</td><td class="num">5</td><td class="num">10</td><td class="num">10</td><td class="num">5</td><td class="num">1</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr>
+              <tr><td>6</td><td class="num">1</td><td class="num">6</td><td class="num">15</td><td class="num">20</td><td class="num">15</td><td class="num">6</td><td class="num">1</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr>
+              <tr><td>7</td><td class="num">1</td><td class="num">7</td><td class="num">21</td><td class="num">35</td><td class="num">35</td><td class="num">21</td><td class="num">7</td><td class="num">1</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr>
+              <tr><td>8</td><td class="num">1</td><td class="num">8</td><td class="num">28</td><td class="num">56</td><td class="num">70</td><td class="num">56</td><td class="num">28</td><td class="num">8</td><td class="num">1</td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr>
+              <tr><td>9</td><td class="num">1</td><td class="num">9</td><td class="num">36</td><td class="num">84</td><td class="num">126</td><td class="num">126</td><td class="num">84</td><td class="num">36</td><td class="num">9</td><td class="num">1</td><td class="num">&mdash;</td></tr>
+              <tr><td>10</td><td class="num">1</td><td class="num">10</td><td class="num">45</td><td class="num">120</td><td class="num">210</td><td class="num">252</td><td class="num">210</td><td class="num">120</td><td class="num">45</td><td class="num">10</td><td class="num">1</td></tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <!-- ===== AD BANNER BOTTOM ===== -->
