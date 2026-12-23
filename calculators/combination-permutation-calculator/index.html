@@ -154,43 +154,54 @@
       <p class="page-subtitle">Calculate nCr (combinations) and nPr (permutations) with the formula shown.</p>
 
       <!-- ===== Calculator ===== -->
-      <section class="card tool-card" aria-label="Combination and permutation calculator">
+      <div class="ci-layout">
+        <section class="ci-card" aria-labelledby="cp-in">
+          <h2 id="cp-in" class="ci-h">Your numbers</h2>
+          <div class="ci-fields">
+            <div class="ci-field">
+              <label for="cp-n">n (Total Items)</label>
+              <input id="cp-n" class="text-input" type="number" min="0" step="1" value="10" aria-label="Total items n" />
+            </div>
+            <div class="ci-field">
+              <label for="cp-r">r (Items Chosen)</label>
+              <input id="cp-r" class="text-input" type="number" min="0" step="1" value="3" aria-label="Items chosen r" />
+            </div>
+          </div>
+          <div class="ci-actions">
+            <button id="cp-btn" class="btn btn-primary" type="button">Calculate</button>
+            <button id="cp-clear" class="btn btn-secondary" type="button">Clear</button>
+          </div>
+          <p class="tool-status" id="cp-status" role="status"></p>
+          <div class="ci-keyfigs">
+            <dl>
+              <div class="ci-kf">
+                <dt>C(n, r) combinations</dt>
+                <dd id="cp-kf-c">&mdash;</dd>
+              </div>
+              <div class="ci-kf">
+                <dt>P(n, r) permutations</dt>
+                <dd id="cp-kf-p">&mdash;</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
 
-        <div class="tz-grid">
-          <div>
-            <label class="result-label" for="cp-n">n (Total Items)</label>
-            <input id="cp-n" class="text-input" type="number" min="0" step="1" value="10" aria-label="Total items n" />
+        <section class="ci-card" aria-labelledby="cp-out-label">
+          <p id="cp-out-label" class="ci-sub">Combinations C(n, r)</p>
+          <p id="cp-big" class="ci-balance" aria-live="polite">&mdash;</p>
+          <div class="ci-stats">
+            <div><span class="ci-key ci-key-i" aria-hidden="true"></span><span class="ci-stat-l">Permutations P(n, r)</span><p id="cp-npr-stat" class="ci-stat-v ci-int">&mdash;</p></div>
+            <div><span class="ci-key ci-key-c" aria-hidden="true"></span><span class="ci-stat-l">Digits in the result</span><p id="cp-digits" class="ci-stat-v">&mdash;</p></div>
           </div>
-          <div>
-            <label class="result-label" for="cp-r">r (Items Chosen)</label>
-            <input id="cp-r" class="text-input" type="number" min="0" step="1" value="3" aria-label="Items chosen r" />
+          <div class="cp-formulas" id="cp-formulas"></div>
+          <svg id="cp-chart" class="ci-chart" viewBox="0 0 600 200" preserveAspectRatio="none" role="img" aria-label="The chart of C(n, k) appears after you calculate."></svg>
+          <div class="ci-axis"><span id="cp-x0"></span><span id="cp-x1"></span></div>
+          <div class="ci-tablebar cp-copyrow">
+            <button id="cp-copy" class="btn btn-secondary" type="button">Copy result</button>
           </div>
-        </div>
-
-        <div class="tool-actions" style="margin-top:16px;">
-          <button id="cp-btn" class="btn btn-primary" type="button">Calculate</button>
-          <button id="cp-clear" class="btn btn-secondary" type="button">Clear</button>
-        </div>
-
-        <div class="vr-output-grid" id="cp-results" hidden>
-          <div class="vr-card">
-            <div class="vr-card-label">Combinations (nCr)</div>
-            <div class="vr-card-value" id="cp-ncr">—</div>
-            <div class="vr-card-sub" id="cp-ncr-detail"></div>
-          </div>
-          <div class="vr-card vr-card--accent">
-            <div class="vr-card-label">Permutations (nPr)</div>
-            <div class="vr-card-value" id="cp-npr">—</div>
-            <div class="vr-card-sub" id="cp-npr-detail"></div>
-          </div>
-          <div class="vr-card vr-card--wide">
-            <div class="vr-card-label">Formula</div>
-            <div class="vr-formula" id="cp-formula"></div>
-          </div>
-        </div>
-
-        <p class="tool-status" id="cp-status" role="status"></p>
-      </section>
+          <p id="cp-copy-status" class="ci-copystatus" role="status"></p>
+        </section>
+      </div>
 
       <!-- ===== Popular combinations ===== -->
       <section class="card market-card" aria-label="Popular combinations">

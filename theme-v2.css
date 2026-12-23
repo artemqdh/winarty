@@ -670,6 +670,14 @@ html.v2 .tp-tips{margin-top:56px}
 }
 
 /* ==========================================================================
+   Combination & permutation calculator — reuses the shared ci-* styles and
+   adds only the formula box, copy row and chart axis tweaks.
+   ========================================================================== */
+html.v2 .cp-formulas{margin:0 0 20px;padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);font:14px/1.7 ui-monospace,Menlo,Consolas,monospace;color:var(--text);overflow-x:auto}
+html.v2 .cp-copyrow{margin-top:16px}
+html.v2 .cp-formulas:empty{display:none}
+
+/* ==========================================================================
    Legacy content text — shared tool stylesheets hardcode dark-theme text
    colors (#94a3b8, #cbd5e1, #e2e8f0 ...). Map the recurring content-text
    selectors onto theme tokens so they stay readable in both themes.
