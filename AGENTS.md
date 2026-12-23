@@ -93,3 +93,4 @@ There is no build step. Verify like this:
 - The shared header and footer are applied by `scripts/_v2_apply.js` and `scripts/_v2_apply_topnav.js`. The `_gen_*` page generators still emit the old header, footer and head markup, so never run one without asking, and if asked, convert its output afterwards. Do not run scripts that write files unless the task says so.
 - Whenever tools are added, removed or renamed, regenerate `search-index.json` with `scripts/build-search-index.js`, and update `sitemap.xml`. Every sitemap URL must exist, return 200, not be redirected and not be noindex.
 - Before handing over page changes, run the content-unchanged check (`scripts/_v2_check.js`, comparing against a snapshot of the pre-change tree) when the task says content must not change.
+- When creating or editing a page's title, meta description or canonical, update its og:title, og:description and og:url to match. New pages need the full tag set from scripts/add-og-tags.js.
