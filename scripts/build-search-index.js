@@ -34,7 +34,7 @@ for (const [dir, cat] of Object.entries(CATS)) {
     const m = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i);
     if (!m) { console.error('NO H1:', dir + '/' + sub); continue; }
     const name = decode(m[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim());
-    out.push({ n: name, u: './' + dir + '/' + sub + '/index.html', c: cat });
+    out.push({ n: name, u: '/' + dir + '/' + sub + '/', c: cat });
   }
 }
 
