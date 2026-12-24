@@ -94,3 +94,23 @@ There is no build step. Verify like this:
 - Whenever tools are added, removed or renamed, regenerate `search-index.json` with `scripts/build-search-index.js`, and update `sitemap.xml`. Every sitemap URL must exist, return 200, not be redirected and not be noindex.
 - Before handing over page changes, run the content-unchanged check (`scripts/_v2_check.js`, comparing against a snapshot of the pre-change tree) when the task says content must not change.
 - When creating or editing a page's title, meta description or canonical, update its og:title, og:description and og:url to match. New pages need the full tag set from scripts/add-og-tags.js.
+
+## 9. Paused families (noindex, follow)
+
+The owner has approved pausing these programmatic variant families from search: their pages keep `<meta name="robots" content="noindex, follow">` and are absent from `sitemap.xml`, but stay reachable for visitors. Never pause the family hub or any page not listed here, and never add paused pages back to the sitemap without the owner's say-so.
+
+- calculators/sales-tax-calculator/<state pages>
+- calculators/vat-calculator/<country pages>
+- calculators/tire-size-calculator/<variants>
+- calculators/resistor-color-code/<variants>
+- calculators/ohms-law-calculator/<variants>
+- calculators/clothing-size-converter/<variants>
+- calculators/video-resolution-converter/<variants>
+- calculators/time-zone-converter/<variants>
+- calculators/aspect-ratio-calculator/<variants>
+- developer-tools/css-unit-converter/<variants>
+- developer-tools/number-base-converter/<variants>
+- design-tools/color-format-converter/<variants>
+- calculators/unit-converter/ number-specific temperature pages matching `^-?\d+[cf]-to-[cf]$` only (not celsius-to-fahrenheit, fahrenheit-to-celsius, or named pairs)
+
+To restore a family: run `node scripts/pause-variants.js --undo` (removes the robots meta and re-inserts the saved sitemap entries), or remove the meta tag and re-add the URLs by hand.
